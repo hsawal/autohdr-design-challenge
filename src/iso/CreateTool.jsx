@@ -32,7 +32,7 @@ export function CreateToolPage() {
   const ex = pairs.find((g) => g.id === pick) || null;
   const catDef = CATEGORIES[type].find((c) => c.id === cat) || CATEGORIES[type][0];
   const dirty = Boolean(pick || name || blurb || inputs.length > 1);
-  const origin = useMemo(() => { const p = prevHash(); return p && !p.startsWith("#/create-tool") ? p : "#/upload"; }, []);
+  const origin = useMemo(() => { const p = prevHash(); return p && !p.startsWith("#/create-tool") ? p : "#/tools"; }, []);
   useEffect(() => {
     if (!dirty) { setLeaveGuard(null); return; }
     setLeaveGuard((next) => { if (next.startsWith("#/create-tool")) return true; setAsk(next); return false; });

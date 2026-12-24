@@ -22,7 +22,8 @@ export function StatCard({ label, value, digits = 0, prefix = "", delta, rating,
     <>
       <span className="iso-kpi__row">
         {rating ? <Rating value={value} size="lg" /> : <b className="ds-mono">{num}</b>}
-        {delta ? <span className="iso-kpi__delta ds-mono">{delta}</span> : null}
+        {delta ? (typeof delta === "string" ? <span className="iso-kpi__delta ds-mono">{delta}</span>
+          : <span className="iso-kpi__delta ds-mono" data-dir={delta.dir}><span className="iso-kpi__dlong">{delta.long}</span><span className="iso-kpi__dshort">{delta.short}</span></span>) : null}
       </span>
       <span className="iso-kpi__label">{label}{tip && <span className="iso-kpi__tip" title={tip}><Icon icon={Info} size={14} aria-hidden="true" /><span className="iso-sr">{tip}</span></span>}</span>
     </>

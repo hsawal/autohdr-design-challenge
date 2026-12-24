@@ -34,7 +34,7 @@ function seed() {
   };
 }
 
-// A whole shoot that is not posted yet, for Post to feed: the kit's The Lookout shoot, 10 photos and 4 videos, as Harold's drafts.
+// A whole shoot of drafts, for Post to feed: the kit's The Lookout shoot, 10 photos and 4 videos, as Harold's drafts.
 function lookoutShoot() {
   const sh = (window.KIT?.shoots || []).find((x) => x.name === "The Lookout");
   if (!sh) return [];

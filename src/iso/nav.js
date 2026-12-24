@@ -44,7 +44,7 @@ export const prevHash = () => stack[stack.length - 2]?.hash || null;
 
 const TOP = { feed: "Your feed", explore: "Explore", tools: "Tools", leaderboard: "Leaderboard", gallery: "Your gallery", upload: "Upload" };
 export const TOP_LEVEL = new Set(Object.keys(TOP));
-export const SUBPAGES = new Set(["post", "shoot", "tool", "madewith", "profile", "activity", "notfound"]);
+export const SUBPAGES = new Set(["post", "shoot", "tool", "madewith", "profile", "activity", "galleryitem", "notfound"]);
 export const TASKS = new Set(["edit", "publish", "upload", "createtool"]);
 
 function postTitle(id) {

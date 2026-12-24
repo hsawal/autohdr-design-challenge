@@ -191,7 +191,7 @@ export function ProgressBar({ videoRef, timeline, duration }) {
 
 // Feed media. Photo: hold to see the before. Video: hold to pause on the input photo playing now.
 // The frame keeps the asset's own ratio. Captions are not drawn on it.
-export function HoldMedia({ item, active = true, className, onRatio }) {
+export function HoldMedia({ item, active = true, className, onRatio, belowFrame }) {
   const vref = useRef(null);
   const [vr, setVr] = useState(null); // the video reports its own ratio
   const ratio = vr || item.ratio || (item.video ? 16 / 9 : 3 / 2);
@@ -247,6 +247,7 @@ export function HoldMedia({ item, active = true, className, onRatio }) {
         )}
       </div>
       {item.video && <ProgressBar videoRef={vref} timeline={timeline} duration={item.duration} />}
+      {belowFrame}
       {canHold && <p className="iso-hold__hint">{item.video ? "Hold to see the input photo playing now" : "Hold to see the before"}</p>}
     </div>
   );

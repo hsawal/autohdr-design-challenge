@@ -128,7 +128,7 @@ export function ActivityRow({ x, onOpen }) {
           <span className="ds-mono">{when(x.t)}</span>
         </span>
       </span>
-      {x.kind === "follow" ? <Follow handle={x.by} size="sm" className="iso-actrow__follow" label="Follow back" />
+      {x.kind === "follow" ? <Follow handle={x.by} size="xs" className="iso-actrow__follow" label="Follow back" />
         : thumb ? <img className="iso-actrow__thumb" src={thumb} alt="" loading="lazy" decoding="async" draggable="false" /> : null}
     </li>
   );

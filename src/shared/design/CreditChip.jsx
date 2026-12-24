@@ -10,7 +10,7 @@ export function CreditChip({ tool, creator, from, href, className }) {
   return (
     <span className={cn("ds-credit ds-glass", className)}>
       <ToolGlyph type={tool.type} />
-      <span className="ds-credit__text">
+      <span className="ds-credit__text" title={`Made with ${tool.name}${creator ? ` · by ${creator}` : ""}`}>
         Made with <a className="ds-credit__tool" href={to}>{tool.name}</a>
         {creator && <> · by <span className="ds-credit__by">{creator}</span></>}
       </span>

@@ -19,6 +19,7 @@ ISO Room by AutoHDR is a photography-first creative app for real estate photogra
 | `--mint-hi` | `#96effe` | Text link hover only |
 | `--mint-ink` | `#04161a` | Text and icons on mint fills |
 | `--danger` | `#f13030` | Destructive actions and errors |
+| `--success` | `#3ddc84` | green = positive movement only (rank up, shown as plain text, 11.8:1 on black). Not for buttons, toasts or decoration. |
 
 Why this palette: AutoHDR's brand is mint on black. Pure black is kept for the photo canvas because photographers judge images on it. Chrome is lifted onto white-alpha surfaces so UI never competes with the photo. Mint stays scarce so it always means "this is the thing."
 
@@ -121,7 +122,7 @@ Editorial serif: Instrument Serif (bundled), titles only; Geist for UI; Geist Mo
 | **Rising** | A photographer whose first post was in the last 90 days | new creator, newcomer |
 | **Weekly challenge** | This week's themed prompt, Monday 12:00 AM to Sunday 11:59 PM CT, up to 3 entries, rating until Monday night, winners Tuesday 9 AM CT | Daily challenge, contest, quest |
 | **Credits** | What a tool costs to run, written "5 credits" (short form "5 cr" only on cards) | tokens, coins |
-| **Not posted** | Results in your gallery nobody else can see yet | not shared, drafts |
+| **Draft** (plural **Drafts**) | A result in your gallery nobody else can see yet. The opposite state is **Posted** | Not posted, not shared, unposted |
 | **Rating** | 1 to 5 stars, shown as an average: "4.5 avg rating" | score |
 
 ### Tool categories (from the starter kit, its capitalization wins)
@@ -174,3 +175,7 @@ When a term could confuse a first-time visitor, explain it once in a tooltip or 
 - Prompt chips such as "Remove cars" stay.
 - The pinned "your rank" bar on the Leaderboard is removed; your own card or row keeps its mint "yours" style.
 - Marcus Reed is pinned at #1 on the Tool creators board in every period, with set points just above @autohdr.
+- Phone feed (Harold, Dec 23): each post is a strict vertical stack (media at its own ratio, dots, caption, rail) and never overlaps the next. There's no pinned Recreate bar. Recreate is the first rail button, the only mint-filled one, with its recreation count under it. The rail has no avatar. The caption avatar opens the profile and carries the follow + badge. The tool disc stays at the end of the rail. Desktop is unchanged.
+- Phone feed cards: one compact card (This week, Weekly challenge or Rate, in turn) after every 8th post, on its own screen, never drawn over a post.
+- Small in→out thumb pairs have no hover split. This covers Tools spec cards, Tool creators rows and the Create tool preview. Hover only brightens the card border and reveals "Use tool ›". The larger before/after splits (Post page, Explore tiles, recreation cards, the editor) stay.
+- Feed (Harold, Dec 23): one For You / Following tab bar for the whole feed, a solid strip above the scroller. Desktop centers it on the current media, 24px above it. Each post snaps directly under it, with the next post peeking 64px (desktop) or 40px (phones) at the bottom.

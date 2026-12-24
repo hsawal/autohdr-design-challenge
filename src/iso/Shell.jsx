@@ -18,14 +18,14 @@ const NAV = [
   { id: "explore", label: "Explore", icon: Compass, href: "#/explore", match: ["explore"] },
   { id: "tools", label: "Tools", icon: LayoutGrid, href: "#/tools", match: ["tools", "tool", "madewith"] },
   { id: "leaderboard", label: "Leaderboard", icon: Trophy, href: "#/leaderboard", match: ["leaderboard"], live: true },
-  { id: "gallery", label: "Your gallery", icon: Images, href: "#/gallery", match: ["gallery", "publish"] },
+  { id: "gallery", label: "Your gallery", icon: Images, href: "#/gallery", match: ["gallery", "galleryitem", "publish"] },
 ];
 const TABS = [
   { id: "feed", label: "Feed", icon: Play, href: "#/feed", match: ["feed", "explore", "post", "shoot", "profile"] },
   { id: "tools", label: "Tools", icon: LayoutGrid, href: "#/tools", match: ["tools", "tool", "madewith"] },
   { id: "upload", label: "Upload", plus: true, href: "#/upload", match: ["upload"] },
   { id: "ranks", label: "Leaderboard", icon: Trophy, href: "#/leaderboard", match: ["leaderboard"] },
-  { id: "gallery", label: "Gallery", icon: Images, href: "#/gallery", match: ["gallery", "publish"] },
+  { id: "gallery", label: "Gallery", icon: Images, href: "#/gallery", match: ["gallery", "galleryitem", "publish"] },
 ];
 
 export function Wordmark({ compact }) {

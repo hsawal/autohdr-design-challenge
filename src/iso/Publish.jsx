@@ -158,7 +158,7 @@ export function PublishPage({ route }) {
   const drafts = gallery.filter((g) => g.status !== "published");
   const want = route.query.get("item");
   const wantShoot = route.query.get("shoot");
-  // A link to an item that isn't an unposted draft here (already posted, or from another browser) starts at step 1.
+  // A link to an item that isn't a draft here (already posted, or from another browser) starts at step 1.
   const wantItem = drafts.find((g) => g.id === want);
   const [kind, setKind] = useState(wantShoot ? "shoot" : wantItem ? (wantItem.video ? "video" : "photo") : null);
   const [step, setStep] = useState(wantItem || wantShoot ? 3 : 1);
@@ -203,7 +203,7 @@ export function PublishPage({ route }) {
   const quick = (g) => { setKind(g.video ? "video" : "photo"); setSel([g.id]); setShoot(""); setStep(2); };
 
   const titles = ["What do you want to post?", kind === "shoot" ? "Pick a shoot" : kind === "video" ? "Pick a video" : "Pick a photo", "Add a caption"];
-  const subs = ["Post to feed. Posts count toward this week's leaderboard.", kind === "shoot" ? "Shoots with two or more results not posted yet." : `Your ${kind === "video" ? "videos" : "photos"} that are not posted yet.`, "Check the preview, then post."];
+  const subs = ["Post to feed. Posts count toward this week's leaderboard.", kind === "shoot" ? "Shoots with two or more drafts." : `Your ${kind === "video" ? "video" : "photo"} drafts.`, "Check the preview, then post."];
   const noun = KINDS[kind]?.noun;
   const primary = step === 1 ? (kind ? `Choose ${noun}` : "Choose a format") : step === 2 ? "Add a caption" : "Post to feed";
   const canNext = step === 1 ? Boolean(kind) : chosen.length > 0;
@@ -215,7 +215,7 @@ export function PublishPage({ route }) {
   const hasWork = sel.length > 0 || caption.trim().length > 0;
   const cancel = () => (hasWork ? setDiscard(true) : (location.hash = origin));
   const summary = step === 1
-    ? (kind ? { thumb: samples[kind][0], text: KINDS[kind].label, sub: kind === "shoot" ? `${countText(samples.shoot)} from ${samples.shoot[0]?.property ?? ""}` : KINDS[kind].hint } : { text: "Pick what to post", sub: `${drafts.length} results not posted yet` })
+    ? (kind ? { thumb: samples[kind][0], text: KINDS[kind].label, sub: kind === "shoot" ? `${countText(samples.shoot)} from ${samples.shoot[0]?.property ?? ""}` : KINDS[kind].hint } : { text: "Pick what to post", sub: `${drafts.length} ${drafts.length === 1 ? "draft" : "drafts"}` })
     : chosen.length ? { thumb: chosen[0], text: kind === "shoot" ? shoot : chosen[0].property, sub: kind === "shoot" ? countText(chosen) : toolById.get(chosen[0].toolId)?.name } : { text: "Nothing picked yet", sub: subs[1] };
 
   return (
@@ -248,7 +248,7 @@ export function PublishPage({ route }) {
             ))}
           </div>
           <section className="iso-ready2" aria-label="Ready to post">
-            <div className="iso-ready2__head"><h2 className="iso-h3">Ready to post</h2><span className="iso-sub">{drafts.length} results not posted. Pick one to skip ahead.</span></div>
+            <div className="iso-ready2__head"><h2 className="iso-h3">Ready to post</h2><span className="iso-sub">{drafts.length} {drafts.length === 1 ? "draft" : "drafts"}. Pick one to skip ahead.</span></div>
             <ul className="iso-ready2__list">
               {[...videos.slice(0, 1), ...photos].slice(0, 4).map((g) => (
                 <li key={g.id}><button type="button" className="iso-ready2__item" onClick={() => quick(g)} aria-label={`Post ${g.property}, ${g.video ? "video" : "photo"}`}>
@@ -261,7 +261,7 @@ export function PublishPage({ route }) {
         </>
       ) : step === 2 ? (
         kind === "shoot" ? (
-          shoots.length === 0 ? <EmptyState title="No shoots to post" text="A shoot needs two or more results from one property that are not posted yet." /> :
+          shoots.length === 0 ? <EmptyState title="No shoots to post" text="A shoot needs two or more drafts from one property." /> :
           <ul className="iso-pgrid" role="radiogroup" aria-label="Shoots">{shoots.map(([n, l]) => <ShootTile key={n} name={n} items={l} on={shoot === n} onPick={() => setShoot(n)} />)}</ul>
         ) : pool.length === 0 ? (
           <EmptyState title={`No ${kind === "photo" ? "photos" : "videos"} to post`} text="Make one in Tools and it shows up here." />

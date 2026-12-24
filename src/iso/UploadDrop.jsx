@@ -22,7 +22,7 @@ export function readPhoto(src) {
   });
 }
 
-// ref exposes { accept(src), sample() } for the page buttons and recent shoots.
+// ref exposes { accept(src), sample(), fromFiles(files) } for the page buttons and recent shoots.
 export const HeroDrop = forwardRef(function HeroDrop({ value, onChange, samples = [], label = "Your photo" }, ref) {
   const reduce = useReducedMotion();
   const root = useRef(null);
@@ -52,7 +52,7 @@ export const HeroDrop = forwardRef(function HeroDrop({ value, onChange, samples 
     }
   }
   const sample = () => samples.length && accept(samples[next.current++ % samples.length]);
-  useImperativeHandle(ref, () => ({ accept, sample }));
+  useImperativeHandle(ref, () => ({ accept, sample, fromFiles }));
   const fromFiles = (files) => {
     const file = [...(files ?? [])].find((f) => f.type.startsWith("image/"));
     if (!file) { setError("Drop a photo file, like a JPEG or PNG."); return; }
@@ -107,7 +107,7 @@ export const HeroDrop = forwardRef(function HeroDrop({ value, onChange, samples 
         style={{ height: width ? width / ratio : undefined, aspectRatio: width ? undefined : "3 / 2" }}
         role="button"
         tabIndex={0}
-        aria-label={filled ? `${label}, ${value.w} by ${value.h}. Press Enter to replace it.` : `${label}. Drop a photo, or press Enter to pick one from your shoots.`}
+        aria-label={filled ? `${label}, ${value.w} by ${value.h}. Press Enter to replace it.` : `${label}. Drop photos, or press Enter to add one.`}
         onClick={sample}
         onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), sample())}
         onPointerMove={move}
@@ -123,8 +123,7 @@ export const HeroDrop = forwardRef(function HeroDrop({ value, onChange, samples 
         {!filled && (
           <span className="iso-hd__prompt">
             <span className="iso-hd__icon"><Icon icon={ImagePlus} size={24} /></span>
-            <span className="iso-hd__title">{drag ? "Drop it." : "Drop a photo"}</span>
-            <span className="iso-hd__hint">or click to pick one from your shoots</span>
+            <span className="iso-hd__title">{drag ? "Drop it." : "Drop photos or tap Add photos"}</span>
           </span>
         )}
 

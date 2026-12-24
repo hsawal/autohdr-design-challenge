@@ -198,7 +198,7 @@ function InputStage({ tool, specs, layout, slots, update, onPick, fromPost, read
         {!wide && !compact && tips}
         {compact && tips}
         <GenerateBar filled={filled} need={need} cost={tool.cost} credits={credits} running={running} onGenerate={onGenerate} sticky={compact}
-          secondary={!allSamples && specs.some((s) => s.example) ? <DsButton variant="secondary" className="iso-genbar__sec" onClick={onSamples} aria-label="Use example photos"><Icon icon={Layers} size={18} /><span className="iso-genbar__sectext">Use example photos</span></DsButton> : null} />
+          secondary={!allSamples && specs.some((s) => s.example) ? <DsButton variant="secondary" className="iso-genbar__sec" onClick={onSamples} aria-label="Use example photos"><Icon icon={Layers} size={18} /><span className="iso-genbar__sectext"><span className="iso-lbl-long">Use example photos</span><span className="iso-lbl-short">Examples</span></span></DsButton> : null} />
       </div>
       {wide && <aside className="iso-instage__side">{tips}</aside>}
     </div>

@@ -21,7 +21,7 @@
   --accent-hi: var(--color-blue, #96effe);
   --accent-tint: rgb(48 212 241 / 12%);
   --danger: var(--color-red, #f13030);
-  --success: var(--color-mint, #30d4f1); /* success is mint, no green */
+  --success: #3ddc84; /* green = positive movement only (rank up). 11.8:1 on black */
 
   /* Alpha helpers. Use these instead of new greys. */
   --white-4: rgb(255 255 255 / 4%);

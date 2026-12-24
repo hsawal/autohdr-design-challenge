@@ -1,7 +1,6 @@
 import React, { useMemo, useRef, useState } from "react";
-import { FitImg } from "./media";
 import { SwapGrid, useScrollAnchor } from "./motion";
-import { Award, BriefcaseBusiness, ChevronRight, Eye, Heart, Maximize2, MessageCircle, Repeat2, Send, Star, BarChart3, UserPlus } from "lucide-react";
+import { Award, BriefcaseBusiness, ChevronRight, Eye, Heart, MessageCircle, Repeat2, Send, Star, UserPlus } from "lucide-react";
 import { FeaturedBadges } from "./AchievementsUI";
 import { useAchievementsFor, TOTAL_BADGES } from "./achievements";
 import { DsButton, DsTabs, DsTabsList, DsTabsTrigger, Icon } from "@/shared/design";
@@ -12,30 +11,28 @@ import { AchievementsRow, StatCard, StatGrid, myPoints } from "./ProfileBits";
 import { actions, likesOf, useStore } from "./store";
 import { usePosts } from "./posts";
 import { shooterRows, myStats } from "./boards";
-import { Avatar, InfoPop, ToolChip, useCountUp } from "./ui";
+import { Avatar, HoldMedia, InfoPop, ToolChip, useCountUp } from "./ui";
 import { MediaTile } from "./tile";
 import { PostCard, postHref, EmptyState, recreationsOf, ViewAllLink } from "./Cards";
 
 // Same movement the Leaderboard shows for you, so the two never disagree.
-const moveText = (m) => (!m || m.isNew ? "" : m.n > 0 ? `↑ ${m.n} since last month` : m.n < 0 ? `↓ ${-m.n} since last month` : "");
+// Rank movement: the long phrase, plus a short one for cards too narrow to fit it on one line.
+const moveText = (m) => (!m || m.isNew || !m.n ? null
+  : { dir: m.n > 0 ? "up" : "down", long: `${m.n > 0 ? "↑" : "↓"} ${Math.abs(m.n)} since last month`, short: `${m.n > 0 ? "↑" : "↓"} ${Math.abs(m.n)} ${Math.abs(m.n) === 1 ? "spot" : "spots"}` });
 
+// A gallery tile: the thumbnail opens the detail view (posting happens there). A quiet corner badge
+// says Draft or Posted; the type icon stays in the other corner.
 function Tile({ g, post }) {
   const published = g.status === "published";
   const state = useStore();
   const tool = toolById.get(g.toolId);
-  const href = published ? `#/post/${g.postId}` : tool ? toolHref(tool) : "#/tools";
   return (
     <article className="iso-card iso-gtile">
-      <div className="iso-card__link iso-lift iso-gtile__media">
+      <a className="iso-card__link iso-lift iso-gtile__media" href={`#/gallery/${encodeURIComponent(g.id)}`} aria-label={`${g.property}, ${tool?.name || "result"}, ${published ? "Posted" : "Draft"}`}>
         <MediaTile type={g.video ? "video" : "photo"} still={g.poster || g.src} before={undefined} poster={g.poster} video={g.video} duration={g.duration} alt={g.alt || g.title}>
-          <span className="iso-gtile__status ds-mono" data-shared={published}>{published ? "Posted" : "Not posted"}</span>
+          <span className="iso-gbadge ds-mono" aria-hidden="true">{published ? "Posted" : "Draft"}</span>
         </MediaTile>
-        <div className="iso-gtile__acts">
-          {!published && <a className="iso-gtile__act iso-gtile__act--mint" href={`#/publish?item=${g.id}`}><Icon icon={Send} size={14} />Post</a>}
-          {published && <a className="iso-gtile__act" href={href}><Icon icon={BarChart3} size={14} />Stats</a>}
-          <a className="iso-gtile__act" href={href}><Icon icon={Maximize2} size={14} />Open</a>
-        </div>
-      </div>
+      </a>
       <div className="iso-card__cap">
         <span className="iso-card__title">{g.property}</span>
         <span className="iso-card__line">{tool?.name}</span>
@@ -47,6 +44,44 @@ function Tile({ g, post }) {
         )}
       </div>
     </article>
+  );
+}
+
+// The detail view of one result in Your gallery. Drafts get the one primary action, Post to feed.
+export function GalleryItemPage({ route }) {
+  const g = useStore((s) => s.gallery.find((x) => x.id === route.id));
+  const posts = usePosts();
+  const state = useStore();
+  if (!g) return <div className="iso-page"><EmptyState title="This result isn't in Your gallery" text="Results you make in Tools land in Your gallery." action={<DsButton variant="secondary" as="a" href="#/gallery">Back to Your gallery</DsButton>} /></div>;
+  const tool = toolById.get(g.toolId);
+  const posted = g.status === "published";
+  const post = posted ? posts.find((p) => p.id === g.postId) : null;
+  const item = { ...g, inputs: g.inputs || [], ratio: g.ratio || 1.5 };
+  return (
+    <div className="iso-page iso-gitem">
+      <div className="iso-gitem__grid">
+        <div className="iso-gitem__media"><HoldMedia item={item} /></div>
+        <div className="iso-gitem__side">
+          <span className="iso-gbadge iso-gbadge--inline ds-mono">{posted ? "Posted" : "Draft"}</span>
+          <h1 className="iso-h1">{g.property}</h1>
+          <p className="iso-sub">{g.video ? "Video" : "Photo"} · made <span className="ds-mono">{ago(g.createdAt)}</span>{!posted && " · only you can see it"}</p>
+          {tool && <div className="iso-gitem__tool"><ToolChip tool={tool} /></div>}
+          <div className="iso-gitem__acts">
+            {posted
+              ? <DsButton variant="primary" stars={false} as="a" href={`#/post/${g.postId}`}><Icon icon={ChevronRight} />Open post</DsButton>
+              : <DsButton variant="primary" stars={false} as="a" href={`#/publish?item=${encodeURIComponent(g.id)}`}><Icon icon={Send} />Post to feed</DsButton>}
+            {tool && <DsButton variant="secondary" as="a" href={toolHref(tool)}>Open {tool.name}</DsButton>}
+          </div>
+          {!posted && <p className="iso-upnote">Posts count toward this week's leaderboard.</p>}
+          {posted && post && (
+            <p className="iso-sub iso-gtile__stats ds-mono">
+              <span aria-label={`${post.views} views`}><Icon icon={Eye} size={14} />{compact(post.views || 0)}</span>
+              <span aria-label={`${likesOf(post, state)} likes`}><Icon icon={Heart} size={14} />{compact(likesOf(post, state))}</span>
+            </p>
+          )}
+        </div>
+      </div>
+    </div>
   );
 }
 
@@ -111,13 +146,6 @@ export function GalleryPage() {
 
       <ActivityStrip />
 
-      {drafts.length > 0 && (
-        <section className="iso-ready" aria-label="Ready to post">
-          <div className="iso-ready__stack">{drafts.slice(0, 3).map((g, i) => <span key={g.id} className="iso-fithost" style={{ "--i": i }}><FitImg src={g.src} frame={3 / 2} /></span>)}</div>
-          <p><b>{drafts.length} result{drafts.length > 1 ? "s" : ""} ready to post.</b> Posting today counts toward this week's leaderboard.</p>
-          <DsButton variant="primary" as="a" href="#/publish"><Icon icon={Send} />Post to feed</DsButton>
-        </section>
-      )}
 
       <div id="gallery-grid" className="iso-anchor" />
       <DsTabs slideId="gallery-tab" value={tab} onValueChange={(v) => anchor(() => setTab(v))}>
@@ -126,7 +154,7 @@ export function GalleryPage() {
           <DsTabsTrigger value="shoots">Shoots</DsTabsTrigger>
           <DsTabsTrigger value="photos">Photos</DsTabsTrigger>
           <DsTabsTrigger value="videos">Videos</DsTabsTrigger>
-          <DsTabsTrigger value="unshared"><span className="iso-tabtrig">Not posted {drafts.length > 0 && <span className="iso-count ds-mono">{drafts.length}</span>}</span></DsTabsTrigger>
+          <DsTabsTrigger value="unshared"><span className="iso-tabtrig">Drafts {drafts.length > 0 && <span className="iso-count ds-mono">{drafts.length}</span>}</span></DsTabsTrigger>
           <DsTabsTrigger value="recreations">Recreations of my work</DsTabsTrigger>
         </DsTabsList>
       </DsTabs>
@@ -148,7 +176,7 @@ export function GalleryPage() {
               <a className="iso-card__link iso-lift" href={x.items.every((g) => g.status === "published") && x.items[0].postId ? `#/post/${x.items[0].postId}` : `#/publish?shoot=${encodeURIComponent(x.name)}`}>
                 <MediaTile type="shoot" still={x.items[0].src} photos={x.items.map((g) => g.poster || g.src)} count={x.items.length} alt={x.name} />
               </a>
-              <div className="iso-card__cap"><span className="iso-card__title">{x.name}</span><span className="iso-card__line">{x.items.filter((g) => g.status !== "published").length} not posted</span></div>
+              <div className="iso-card__cap"><span className="iso-card__title">{x.name}</span><span className="iso-card__line">{((n) => (n ? `${n} ${n === 1 ? "draft" : "drafts"}` : "Posted"))(x.items.filter((g) => g.status !== "published").length)}</span></div>
             </article>
           ) : tab === "recreations" ? <PostCard post={x.p}><span className="iso-card__line">Recreation of your {x.of.property}</span></PostCard>
             : <Tile g={x.g} post={x.g.postId ? posts.find((p) => p.id === x.g.postId) : null} />} />

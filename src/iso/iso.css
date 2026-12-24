@@ -144,7 +144,7 @@ body { color: var(--text); }
 .iso-post__media .iso-post__arrow { position: absolute !important; top: 50%; transform: translateY(-50%); z-index: 6; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border-radius: 9999px; color: var(--text); cursor: pointer; opacity: 0; transition: opacity 200ms ease; }
 .iso-post__media:hover .iso-post__arrow, .iso-post__arrow:focus-visible { opacity: 1; }
 .iso-post__arrow--l { left: 10px; } .iso-post__arrow--r { right: 10px; }
-@media (hover: none) { .iso-post__arrow { opacity: 1 !important; } }
+
 .iso-dots { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--text-2); }
 .iso-dots button { width: 8px; height: 8px; padding: 0; border-radius: 9999px; border: 0; background: var(--line-strong); cursor: pointer; }
 .iso-dots button[data-on="true"] { background: var(--accent); }
@@ -186,7 +186,6 @@ body { color: var(--text); }
 .iso-rail__pop { position: absolute; right: 60px; top: -4px; z-index: 8; padding: 8px 10px; border-radius: 9999px; }
 .iso-rail__rec { padding: 0 20px !important; margin-top: 4px; }
 .iso-disc { display: block; flex: none; width: 48px; height: 48px; border-radius: 9999px; border: 6px solid #1d1d1d; background-size: cover; background-position: center; animation: iso-spin 6s linear infinite; transition: box-shadow 300ms ease; }
-.iso-recbar { display: none; }
 
 /* side panel */
 .iso-side { display: none; }
@@ -229,12 +228,11 @@ body { color: var(--text); }
   .iso-rail__avatar { margin: 0 0 14px; }
   .iso-rail__item { flex-direction: column; gap: 2px; min-width: 44px; }
   .iso-rail__btn { width: 44px; height: 44px; }
-  .iso-rail .iso-disc { width: 44px; height: 44px; border-width: 5px; }
+  .iso-rail .iso-disc { width: 44px; height: 44px; border-width: 5px; box-sizing: border-box; }
+  .iso-post__stage > .iso-rail { align-self: stretch; }
   .iso-rail__item > span:not(.ds-mono) { display: none; }
   .iso-rail__rec { display: none !important; }
   .iso-rail__pop { right: auto; left: 0; top: -56px; }
-  .iso-recbar { position: absolute; left: 0; right: 0; bottom: 0; z-index: 14; display: flex; padding: 10px 16px; border-width: 1px 0 0; border-radius: 0; }
-  .iso-recbar .ds-btn { width: 100%; }
 }
 
 /* ---------- Pages and cards ---------- */
@@ -367,7 +365,6 @@ body { color: var(--text); }
 .iso-collect__tile span { position: absolute; left: 4px; top: 4px; padding: 1px 6px; border-radius: 6px; background: rgb(0 0 0 / 65%); font-size: 13px; }
 .iso-tool__gen { display: flex; flex-direction: column; gap: 8px; padding: 14px; border-radius: 20px; }
 .iso-tool__gen .ds-btn { width: 100%; }
-.iso-tool__hint { margin: 0; text-align: center; font-size: 13px; color: var(--text-2); }
 .iso-recbanner { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 14px; background: var(--accent-tint); color: var(--accent); font-size: 14px; }
 .iso-recbanner svg { flex: none; }
 .iso-recbanner span { flex: 1; line-height: 1.4; }
@@ -388,7 +385,6 @@ body { color: var(--text); }
   .iso-tool__result .iso-cmp, .iso-tool__result .iso-vres__frame, .iso-tool__result .ds-gen__frame { border-radius: 0; }
   .iso-tool__result .iso-scrub { padding: 0 16px; }
 }
-@media (max-width: 599px) { .iso-tool__gen { position: fixed; left: 0; right: 0; bottom: 0; z-index: 35; border-radius: 0; border-width: 1px 0 0; padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px)); } }
 @media (min-width: 600px) { .iso-tool__gen { position: sticky; bottom: 0; } }
 
 /* ---------- Made with ---------- */
@@ -511,24 +507,8 @@ body { color: var(--text); }
 .iso-season { margin-left: auto; display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--text-2); }
 .iso-bar { width: 160px; height: 6px; border-radius: 6px; background: var(--white-8); overflow: hidden; }
 .iso-bar i { display: block; height: 100%; border-radius: 6px; background: var(--accent); }
-.iso-ready { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 16px; padding: 12px 16px; border: 1px solid var(--mint-50); border-radius: 20px; background: var(--accent-tint); }
-.iso-ready p { margin: 0; font-size: 14px; color: var(--text-2); }
-.iso-ready p b { color: var(--text); font-weight: 500; }
-.iso-ready__stack { display: flex; }
-.iso-ready__stack span { width: 64px; aspect-ratio: 3 / 2; margin-left: -16px; border: 2px solid #000; border-radius: 10px; overflow: hidden; background: #000; transition: transform 300ms var(--ease-out-back, ease); }
-.iso-ready__stack span:first-child { margin-left: 0; }
-.iso-ready:hover .iso-ready__stack span { transform: translateX(calc(var(--i) * 6px)) rotate(calc(var(--i) * 2deg)); }
-.iso-ready__stack img { width: 100%; height: 100%; object-fit: contain; display: block; }
 .iso-count { padding: 0 7px; border-radius: 9999px; background: var(--accent); color: #000; font-size: 13px; }
-.iso-gtile__status { position: absolute; left: 10px; top: 10px; z-index: 5; display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 9999px; background: rgb(0 0 0 / 65%); font-size: 13px; }
-.iso-gtile__status[data-shared="true"]::before { content: ""; width: 6px; height: 6px; border-radius: 9999px; background: var(--accent); }
-.iso-gtile__status[data-shared="false"] { background: var(--accent); color: #000; }
 .iso-gtile__media { position: relative; overflow: hidden; }
-.iso-gtile__acts { position: absolute; left: 8px; right: 8px; bottom: 8px; z-index: 6; display: flex; gap: 6px; transform: translateY(130%); transition: transform 350ms var(--ease-pop, ease); }
-.iso-gtile__media:hover .iso-gtile__acts, .iso-gtile__media:focus-within .iso-gtile__acts { transform: none; }
-@media (hover: none) { .iso-gtile__acts { transform: none; } }
-.iso-gtile__act { flex: 1; display: inline-flex; justify-content: center; align-items: center; gap: 6px; height: 36px; border-radius: 9999px; background: rgb(10 10 10 / 85%); border: 1px solid var(--line); font-size: 13px; font-weight: 500; }
-.iso-gtile__act--mint { background: var(--accent); color: #000; border-color: transparent; }
 .iso-pickshoots { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
 .iso-pickshoots button { display: flex; flex-direction: column; gap: 6px; width: 100%; padding: 12px; border: 1px solid var(--line); border-radius: 16px; background: transparent; color: var(--text); text-align: left; cursor: pointer; font: 400 14px/1.3 var(--font-helvetica-neue, Geist, sans-serif); }
 .iso-pickshoots button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-tint); }
@@ -547,7 +527,6 @@ body { color: var(--text); }
 .iso-typecard:hover { border-color: var(--line-strong); }
 .iso-typecard span { font-size: 13px; color: var(--text-2); }
 @media (max-width: 839px) {
-  .iso-ready { grid-template-columns: 1fr; }
   .iso-publish { grid-template-columns: 1fr; }
   .iso-season { margin-left: 0; width: 100%; }
 }
@@ -557,7 +536,6 @@ body { color: var(--text); }
 
 @media (prefers-reduced-motion: reduce) {
   .iso-disc, .iso-mwhead__disc, .iso-live i, .iso-pop,   .iso-lift, .iso-card__link, .iso-rail__btn, .iso-nav__item, .iso-nav__item svg, .iso-box,
-  .iso-gtile__acts, .iso-typecard, .iso-badges li, .iso-ready__stack span, .iso-star, .iso-scrub__seg, .iso-post__arrow { transition-duration: 0.01ms !important; }
   .iso-box:hover { transform: none; }
   /* DESIGN.md motion exception: the tool disc spins slowly (6s a turn), and stops under reduced motion. */
   .iso-disc, .iso-mwhead__disc { animation: none; }
@@ -572,19 +550,14 @@ body { color: var(--text); }
 @keyframes iso-ratepop { from { opacity: 0; transform: scale(0.85); } }
 @media (prefers-reduced-motion: reduce) { .iso-ratepop { animation: none; } .iso-ratepop__star { transition: none; } }
 
-/* Short phones: trim the caption so the rail never meets the Recreate bar. */
+/* Short phones: trim the caption so media, caption and rail still fit one screen. */
 @media (max-width: 599px) and (max-height: 700px) {
-  .iso-post { padding-top: 52px; padding-bottom: 84px; }
+  .iso-post { padding-top: 52px; }
   .iso-hold__hint, .iso-caption__credit { display: none; }
   .iso-caption__title { font-size: 15px; }
 }
 
-/* Phones: shoot arrows sit bottom left, away from the face-safe corner at the top right. */
-@media (max-width: 599px) {
-  .iso-post__media .iso-post__arrow { top: auto; bottom: 10px; transform: none; opacity: 1; width: 40px; height: 40px; }
-  .iso-post__arrow--l { left: 10px; }
-  .iso-post__arrow--r { left: 58px; right: auto; }
-}
+
 
 /* =====================================================================
    Responsive system (brand guidelines v4). Compact under 600, medium 600 to 839, expanded 840 and up.
@@ -622,7 +595,6 @@ body { color: var(--text); }
 .iso-search__row { min-height: 48px; }
 .iso-chiprow .ds-chip, .iso-filters .ds-chip { min-height: 32px; }
 .iso-variant { min-height: 44px; }
-.iso-gtile__act { height: 44px; }
 .iso-share__p { min-height: 44px; }
 .iso-link { min-height: 44px; }
 .iso-toggle a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px; }
@@ -698,9 +670,6 @@ body { color: var(--text); }
   .iso-badges { flex-wrap: nowrap; overflow-x: auto; margin: 0 -16px; padding: 0 16px 4px; scrollbar-width: none; scroll-snap-type: x proximity; }
   .iso-badges::-webkit-scrollbar { display: none; }
   .iso-badges li { flex: none; scroll-snap-align: start; }
-  .iso-gtile__acts { transform: none; }
-  .iso-ready { padding: 10px 12px; gap: 10px; }
-  .iso-ready__stack { display: none; }
 }
 
 /* ----- Publish: one decision per screen ----- */
@@ -723,7 +692,7 @@ body { color: var(--text); }
 }
 
 /* ----- Inline card in the compact feed ----- */
-.iso-post--card { align-items: flex-start; padding: 64px 16px 96px; }
+.iso-post--card { align-items: flex-start; padding: 64px 16px 24px; }
 .iso-side--inline { display: flex !important; flex-direction: column; gap: 14px; width: 100%; max-width: 560px; padding: 0; border: 0; overflow: visible; }
 
 /* ----- Feed: repost line ----- */
@@ -1530,10 +1499,6 @@ a.iso-lbname:hover, .iso-lbhero__name a:hover { text-decoration: underline; }
 @media (max-width: 599px) { .iso-edtop__costword { display: none; } }
 /* Feed tabs ride inside the media column, so they are centered on the media and 24px above it. */
 .iso-post__col { position: relative; }
-.iso-post__tabs { position: absolute; z-index: 12; bottom: 100%; left: 50%; transform: translateX(-50%); margin-bottom: 24px; height: 44px; }
-.iso-post__tabs .iso-feedtabs { position: relative; top: auto; left: auto; transform: none; transition: none; }
-@media (min-width: 600px) { .iso-feed__top[data-inpost] .iso-feedtabs { display: none; } }
-@media (max-width: 599px) { .iso-post__tabs { display: none; } }
 /* Sidebar Upload: icon and label centered as a group, flat fill, even 1px border, no shadow. */
 .iso-app .iso-nav__upload { justify-content: center; padding: 0 12px; border: 1px solid var(--line-strong); background: rgb(255 255 255 / 7%); box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
 .iso-app .iso-nav__upload:hover { border-color: var(--accent); background: var(--accent-tint); }
@@ -1644,9 +1609,6 @@ a.iso-lbname:hover, .iso-lbhero__name a:hover { text-decoration: underline; }
 .iso-spec__none { position: absolute; inset: 0; display: grid; place-items: center; border: 1px dashed var(--line-strong); border-radius: 8px; color: var(--text-3); }
 .iso-spec__tl { position: absolute; left: 4px; bottom: 4px; z-index: 2; padding: 0 4px; border-radius: 4px; background: rgb(0 0 0 / 70%); font-size: 12px; line-height: 16px; color: var(--text); }
 /* Hover: the output shows its before on the left half, a 1px line between */
-.iso-spec__was { position: absolute; inset: 0; z-index: 1; opacity: 0; clip-path: inset(0 50% 0 0); transition: opacity 150ms ease-out; }
-.iso-spec__cut { position: absolute; top: 0; bottom: 0; left: 50%; z-index: 1; width: 1px; margin-left: -0.5px; background: #fff; box-shadow: 0 0 0 1px rgb(0 0 0 / 45%); opacity: 0; transition: opacity 150ms ease-out; }
-.iso-spec:hover .iso-spec__was, .iso-spec:hover .iso-spec__cut { opacity: 1; }
 .iso-spec__clip { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; object-fit: cover; }
 .iso-spec__play { position: absolute; right: 4px; top: 4px; z-index: 2; display: inline-flex; align-items: center; gap: 2px; padding: 0 4px; border-radius: 4px; background: rgb(0 0 0 / 70%); font-size: 12px; line-height: 16px; color: var(--text); }
 /* Video inputs: up to five numbered photos, fanned in order */
@@ -1707,7 +1669,7 @@ a.iso-lbname:hover, .iso-lbhero__name a:hover { text-decoration: underline; }
   .iso-flows__list { scroll-padding-inline: 16px; }
   .iso-flow { flex: 0 0 86%; }
 }
-@media (prefers-reduced-motion: reduce) { .iso-spec, .iso-spec__was, .iso-spec__use, .iso-job { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .iso-spec, .iso-spec__use, .iso-job { transition: none; } }
 /* 44px targets on phones: the Ask field input and the tool page's creator link */
 @media (max-width: 599px) { .iso-askfield__box { height: 46px; } .iso-app .iso-credit__who { min-height: 44px; } }
 @media (pointer: coarse), (max-width: 599px) { .iso-bench__seg { height: 52px; } }
@@ -2168,10 +2130,7 @@ html[data-modality="pointer"] .iso-cpane__close:focus-visible { outline: none; }
   .iso-islots[data-layout="row"] .iso-islots__arrow { align-self: start; height: 20px; margin-top: calc(28px + (100cqw - (var(--n) - 1) * 36px) / var(--n) / 3 - 10px); }
 }
 @media (max-width: 599px) {
-  .iso-genbar__sectext { display: none; }
-  .iso-genbar__sec { width: 48px; padding: 0; justify-content: center; flex: none; }
   .iso-genbar__acts { flex-wrap: nowrap; }
-  .iso-genbar__credits { position: absolute; right: 16px; top: 16px; }
   .iso-instage .iso-genbar { position: sticky; }
   .ds-ed[data-stage="refine"] .ds-ed__canvas { height: calc(60dvh - var(--ed-top) - 64px - env(safe-area-inset-bottom, 0px)); }
 }
@@ -2192,7 +2151,6 @@ html[data-modality="pointer"] .iso-cpane__close:focus-visible { outline: none; }
 .iso-tcrow:has(.iso-spec__link:focus-visible) { outline: 2px solid var(--mint-50); outline-offset: 2px; }
 .iso-tcrow__pair { display: flex; align-self: start; }
 .iso-tcrow__pair .iso-spec__dip { height: auto; }
-.iso-tcrow:hover .iso-spec__was, .iso-tcrow:hover .iso-spec__cut, .iso-tccard__tool:hover .iso-spec__was, .iso-tccard__tool:hover .iso-spec__cut { opacity: 1; }
 .iso-tcrow__pair--sm { --th: 48px; }
 .iso-tcrow__body { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; min-width: 0; }
 .iso-tcrow__top { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 0; max-width: 100%; min-width: 0; }
@@ -2547,7 +2505,7 @@ a.iso-toolchip.iso-toolchip svg { flex: none; width: 16px; height: 16px; }
 .iso-statgrid { margin: 0 0 4px; }
 .iso-achrow + .iso-statgrid { margin-top: -4px; }
 .iso-statgrid .iso-kpi__row { max-width: 100%; min-width: 0; }
-.iso-statgrid .iso-kpi__delta { max-width: 100%; height: auto; min-height: 22px; padding: 2px 8px; white-space: normal; line-height: 18px; box-sizing: border-box; }
+.iso-statgrid .iso-kpi__delta { max-width: 100%; }
 @media (max-width: 599px) { .iso-achrow__next { align-items: flex-end; } .iso-achrow__next .iso-infoghost { margin-bottom: 14px; } }
 .iso-app .iso-caption__who > a, .iso-app a.iso-whoa.iso-whoa { padding-block: 14px; margin-block: -14px; }
 .iso-app .iso-caption .iso-caption__who > a { padding-block: 15px !important; margin-block: -15px !important; }
@@ -2789,3 +2747,225 @@ a.iso-toolchip.iso-toolchip svg { flex: none; width: 16px; height: 16px; }
 .iso-ct__form > .iso-textbtn { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; }
 /* Tool page credit: handle over role, not run together. */
 .iso-credit__who.iso-cmeta__who > span:not(.iso-ava) { display: flex; flex-direction: column; gap: 2px; }
+
+/* Profile header. Desktop: Follow at full size on the right. Phones: avatar left; name, handle and a
+   36px Follow 8px under the handle on the right; bio 12px below. */
+@media (min-width: 600px) { .iso-ghead__follow.ds-follow--chip { --inset: 0px; padding: 0 16px; font-size: 14px; } }
+@media (max-width: 599px) {
+  .iso-ghead:has(> .iso-ghead__follow) { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 16px; row-gap: 0; align-items: center; }
+  .iso-ghead:has(> .iso-ghead__follow) > .iso-ava { grid-row: 1 / span 2; }
+  .iso-ghead:has(> .iso-ghead__follow) > .iso-ghead__who { grid-column: 2; align-self: end; margin: 0; }
+  .iso-ghead > .iso-ghead__follow { grid-column: 2; justify-self: start; align-self: start; margin-top: 4px; }
+  .iso-ghead:has(> .iso-ghead__follow) + .iso-pbio { margin-top: -8px; }
+}
+
+/* Leaderboard period row on phones: "Resets Jan 1", a chip-style period picker (36px shape, 44px hit,
+   14px icon, 13px text) and a 36px ghost info button (44px hit), all on one line. */
+@media (max-width: 599px) {
+  .iso-lbbar__period { align-self: stretch; justify-content: flex-end; gap: 4px; }
+  .iso-lbbar__meta { margin-right: 4px; }
+  .iso-lbbar__pick.ds-picker__trigger { position: relative; isolation: isolate; height: 44px; gap: 6px; padding: 0 12px; border: 0; background: none; font-size: 13px; }
+  .iso-lbbar__pick.ds-picker__trigger::before { content: ""; position: absolute; inset: 4px 0; z-index: -1; border: 1px solid var(--line-strong); border-radius: 999px; background: rgb(255 255 255 / 7%); transition: background-color 150ms ease-out; }
+  .iso-lbbar__pick.ds-picker__trigger:hover::before { background: rgb(255 255 255 / 11%); }
+  .iso-lbbar__pick.ds-picker__trigger[aria-expanded="true"]::before { border-color: var(--mint-50); }
+  .iso-lbbar__pick.ds-picker__trigger svg { width: 14px; height: 14px; }
+  .iso-lbbar__period .iso-lbinfo__btn { position: relative; width: 44px; height: 44px; border: 0; background: none; }
+  .iso-lbbar__period .iso-lbinfo__btn svg { width: 18px; height: 18px; }
+  .iso-lbbar__period .iso-lbinfo__btn::before { content: ""; position: absolute; inset: 4px; border-radius: 10px; transition: background-color 150ms ease-out; }
+  .iso-lbbar__period .iso-lbinfo__btn:hover::before, .iso-lbbar__period .iso-lbinfo__btn[aria-expanded="true"]::before { background: rgb(255 255 255 / 8%); }
+}
+
+/* Rank movement is plain inline text, not a pill: green when up (--success, movement only), grey when down.
+   Cards too narrow for "since last month" on one line show "↑ 4 spots". */
+.iso-kpi:has(.iso-kpi__delta[data-dir]) { container-type: inline-size; }
+.iso-kpi__delta[data-dir] { height: auto; padding: 0; border-radius: 0; background: none; white-space: nowrap; line-height: 18px; }
+.iso-kpi__delta[data-dir="up"] { color: var(--success); }
+.iso-kpi__delta[data-dir="down"] { color: var(--text-2); }
+.iso-kpi__dshort { display: none; }
+@container (max-width: 170px) { .iso-kpi__dlong { display: none; } .iso-kpi__dshort { display: inline; } }
+
+/* Headings never end on a single word. */
+h1, h2, h3, .iso-h1, .iso-h2, .iso-h3 { text-wrap: balance; }
+
+/* Made with header on phones: a 64px disc on its own row, then the info at full width, so the
+   title and byline aren't squeezed beside the disc. */
+@media (max-width: 599px) {
+  .iso-mwhead { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .iso-mwhead__disc { width: 64px; height: 64px; border-width: 6px; box-sizing: border-box; }
+}
+
+/* =====================================================================
+   Phone feed: a strict vertical stack. Media at its own ratio, then the dots, the caption and the
+   rail. Each post grows to fit, so nothing is drawn over the next post. The media is narrowed (keeping
+   its ratio) until caption and rail fit on one screen.
+   ===================================================================== */
+@media (max-width: 599px) {
+  .iso-post { height: auto; min-height: 100%; padding: 56px 0 16px; box-sizing: border-box; }
+  .iso-post__stage { gap: 12px; }
+  .iso-post__col { gap: 8px; }
+  .iso-post__media { width: min(100%, calc((100dvh - var(--tabs-h, 64px) - 56px - var(--below, 248px)) * var(--ratio, 1.5))); margin-inline: auto; }
+  .iso-post:has(.iso-dots) { --below: 276px; }
+  /* Rail: Recreate takes the avatar's slot at the start; the caption avatar carries the follow +. */
+  .iso-rail > .iso-rail__avatar { display: none; }
+  .iso-rail__recbtn.iso-rail__recbtn { background: var(--accent); border-color: transparent; color: var(--mint-ink, #04161a); text-decoration: none; }
+  .iso-rail__recbtn.iso-rail__recbtn:hover { transform: none; background: #2cc2dd; }
+  .iso-rail__recbtn .btn-stars__content { display: grid; place-items: center; }
+  .iso-rail__recbtn .btn-stars__field { position: absolute; inset: 0; }
+  .iso-rail__recbtn:focus-visible { outline: 2px solid var(--mint-50); outline-offset: 2px; }
+  /* Compact card: its own short screen. */
+  .iso-post--card { min-height: 100%; height: auto; align-items: center; padding: 56px 16px 16px; }
+  .iso-fcard { width: 100%; }
+  .iso-fcard__rank { display: inline-block; margin-right: 12px; }
+}
+@media (min-width: 600px) {
+  .iso-rail__recitem, .iso-caption__follow { display: none !important; }
+  .iso-post--card { display: none; }
+}
+/* Caption avatar: opens the profile; on phones it carries the rail's follow badge and its animation. */
+.iso-caption__ava { position: relative; display: inline-flex; flex: none; }
+.iso-caption__ava > a { position: relative; display: inline-flex; border-radius: 9999px; }
+.iso-caption__ava > a::before { content: ""; position: absolute; inset: -6px; border-radius: 9999px; }
+.iso-caption__ava > .iso-caption__follow { z-index: 2; }
+.iso-caption__ava > .iso-caption__follow.iso-rail__follow { position: absolute !important; right: -6px; bottom: -6px; left: auto; display: grid; place-items: center; width: 18px !important; height: 18px !important; padding: 0; border: 2px solid #000; border-radius: 9999px; background: #fff; color: #000; cursor: pointer; transition: background-color 180ms ease-out, opacity 250ms ease-out; }
+.iso-caption__follow.iso-rail__follow svg { width: 11px; height: 11px; }
+.iso-caption__follow.iso-rail__follow::after { inset: -13px; }
+.iso-caption__follow.iso-rail__follow[data-on] { background: var(--accent); color: var(--mint-ink, #04161a); cursor: default; animation: iso-follow-pop 320ms cubic-bezier(0.34, 1.56, 0.64, 1); }
+@media (prefers-reduced-motion: reduce) { .iso-caption__follow.iso-rail__follow { animation: none !important; transition: opacity 150ms linear; } }
+
+/* Shoot carousel. Touch: no chevrons, swipe and dots. Pointer: chevrons inside the media at
+   mid-height on a 60% black circle with a white icon. Dots sit 8px under the media. */
+.iso-post__media .iso-post__arrow.iso-post__arrow { top: 50%; bottom: auto; transform: translateY(-50%); width: 40px; height: 40px; background: rgb(0 0 0 / 60%); border: 0; color: #fff; }
+.iso-post__arrow--l.iso-post__arrow--l { left: 10px; right: auto; }
+.iso-post__arrow--r.iso-post__arrow--r { right: 10px; left: auto; }
+@media (hover: none), (pointer: coarse) { .iso-post__media .iso-post__arrow.iso-post__arrow { display: none; } }
+.iso-post__media .iso-dots { margin-top: 8px; }
+.iso-post__media .iso-hold__hint { margin-top: 8px; }
+
+/* Tools header: Ask field and a secondary "Create a tool" on one row (it wraps under on narrow phones). */
+.iso-toolshead__acts { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.iso-toolshead__acts > .iso-askfield { flex: 1 1 220px; margin-bottom: 0; }
+.iso-toolshead__create { flex: none; }
+@media (min-width: 840px) { .iso-toolshead__acts { flex: 0 1 600px; flex-wrap: nowrap; margin-bottom: -10px; } }
+
+/* Common workflows under 1200px: one slim row under the categories that opens a bottom sheet. */
+.iso-flowsrow { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface-2, rgb(255 255 255 / 4%)); color: var(--text); font: inherit; font-size: 14px; text-align: left; cursor: pointer; transition: border-color 150ms ease-out; }
+.iso-flowsrow:hover { border-color: var(--line-strong); }
+.iso-flowsrow:focus-visible { outline: 2px solid var(--mint-50); outline-offset: 2px; }
+.iso-flowsrow > svg:first-child { color: var(--text-2); }
+.iso-flowsrow .ds-mono { color: var(--text-3); }
+.iso-flowsrow__chev { margin-left: auto; color: var(--text-3); }
+.iso-bench__body:has(> .iso-flowsrow) { grid-template-rows: auto auto 1fr; }
+.iso-flows--sheet .iso-flows__list { grid-template-columns: minmax(0, 1fr); }
+
+/* Upload: when "What happens next" stacks under the CTA group, a 1px divider with 32px either side
+   separates them. */
+@media (max-width: 839px) {
+  .iso-upgrid { gap: 32px; }
+  .iso-upmain { padding-bottom: 32px; border-bottom: 1px solid var(--line); }
+}
+.iso-addphotos .btn-stars__content, .iso-addphotos .ds-btn__content { gap: 8px; }
+.iso-addmenu { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; min-width: 240px; }
+.iso-addmenu .ds-opt svg { color: var(--text-2); flex: none; }
+.iso-addmenu .ds-opt:disabled { opacity: 0.4; cursor: default; }
+.iso-addmenu__back { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; }
+
+/* The workflows sheet is portaled outside .iso-app, so its steps get the same row styling here. */
+.iso-flows--sheet .iso-flow__step { flex: 1; display: flex; align-items: center; gap: 8px; min-width: 0; min-height: 44px; padding: 8px; box-sizing: border-box; border: 1px solid var(--line); border-radius: 10px; background: var(--surface-2, rgb(255 255 255 / 7%)); color: var(--text); text-decoration: none; transition: border-color 150ms ease-out; }
+.iso-flows--sheet .iso-flow__step { flex-direction: row; align-items: center; gap: 8px; color: var(--text); text-decoration: none; }
+.iso-flows--sheet .iso-flow__step:hover { border-color: var(--line-strong); }
+.iso-flows--sheet .iso-flow__name { font-size: 13px; }
+
+/* Gallery status badge: small and quiet in the top-left corner (20px, 12px text, neutral dark glass).
+   The type icon keeps the other corner. Draft = only you can see it; Posted = on the feed. */
+.iso-gbadge { position: absolute; left: 10px; top: 10px; z-index: 5; display: inline-flex; align-items: center; height: 20px; padding: 0 7px; box-sizing: border-box; border: 1px solid rgb(255 255 255 / 14%); border-radius: 6px; background: rgb(0 0 0 / 60%); color: var(--text); font-size: 12px; line-height: 1; letter-spacing: 0; pointer-events: none; }
+.iso-gbadge--inline { position: static; align-self: flex-start; }
+.iso-gtile__media { position: relative; display: block; overflow: hidden; }
+
+/* Gallery detail view: media left, details and the one primary action right; stacked on phones. */
+.iso-gitem__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+@media (min-width: 840px) { .iso-gitem__grid { grid-template-columns: minmax(0, 3fr) minmax(280px, 2fr); gap: 32px; align-items: start; } }
+.iso-gitem__media .iso-hold__frame { border-radius: 14px; }
+.iso-gitem__side { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.iso-gitem__side .iso-h1, .iso-gitem__side .iso-sub { margin: 0; }
+.iso-gitem__tool { display: flex; }
+.iso-gitem__acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+@media (max-width: 599px) { .iso-gitem__acts > .ds-btn { flex: 1 1 100%; } .iso-gitem .iso-hold__frame { border-radius: 12px; } }
+
+/* =====================================================================
+   Phone sticky bottom bars (Tool page, editor Generate, Publish, Made with). One rule for all:
+   a solid surface-1 fill (rgb 10 10 10 is the 4% white surface composited on black) and a 1px line
+   on top, so nothing shows through; one compact row about 60px tall plus the safe area, buttons side
+   by side 8px apart with the primary last; and matching bottom padding on the page.
+   ===================================================================== */
+.iso-lbl-short { display: none; }
+@media (min-width: 600px) { .iso-tool__gen--use .iso-tool__use { order: -1; } .iso-tool__sharebtn { display: none; } }
+@media (max-width: 599px) {
+  .iso-lbl-long { display: none; }
+  .iso-lbl-short { display: inline; }
+  .iso-tool__sharebtn { margin-left: auto; }
+  .iso-credit__share { display: none !important; }
+
+  .iso-tool__gen, .iso-genbar[data-sticky], .iso-instage .iso-genbar, .iso-pubbar, .iso-mwbar {
+    background: rgb(10 10 10) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+    border: 0 !important; border-top: 1px solid var(--line) !important; border-radius: 0 !important; box-shadow: none !important;
+  }
+  /* Tool page */
+  .iso-tool:has(.iso-tool__gen) { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+  .iso-tool__gen { position: fixed; left: 0; right: 0; bottom: 0; z-index: 35; flex-direction: row !important; align-items: center; justify-content: flex-end; gap: 8px !important; min-height: 60px; padding: 8px 16px calc(8px + env(safe-area-inset-bottom, 0px)) !important; box-sizing: border-box; }
+  .iso-tool__gen .ds-btn { width: auto !important; }
+  .iso-tool__gen .iso-tool__use { flex: 1 1 auto; min-width: 0; height: 44px; }
+  .iso-tool__gen .iso-tool__ex { flex: none; height: 40px; padding: 0 12px; border: 0 !important; background: none !important; color: var(--text); }
+  .iso-tool__gen .iso-tool__ex .ds-btn__content { display: inline-flex; align-items: center; gap: 6px; }
+  /* Editor Generate bar: Examples (ghost) then Generate, no second row. */
+  .iso-instage .iso-genbar, .iso-genbar[data-sticky] { flex-wrap: nowrap; gap: 8px; min-height: 60px; padding: 8px 16px calc(8px + env(safe-area-inset-bottom, 0px)) !important; box-sizing: border-box; }
+  .iso-instage .iso-genbar .iso-genbar__ready, .iso-genbar[data-sticky] .iso-genbar__ready { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .iso-genbar__credits { display: none; }
+  .iso-genbar__acts { width: 100%; flex-wrap: nowrap; justify-content: flex-end; gap: 8px; margin: 0; }
+  .iso-genbar__sec { flex: none; height: 40px; padding: 0 12px; border: 0 !important; background: none !important; }
+  .iso-genbar__go { flex: 1 1 auto; min-width: 0; height: 44px; }
+  /* Publish */
+  .iso-pubbar { min-height: 60px; padding: 8px 16px calc(8px + env(safe-area-inset-bottom, 0px)) !important; box-sizing: border-box; }
+  /* Made with */
+  .iso-mwbar { min-height: 60px; padding: 8px 16px !important; box-sizing: border-box; align-items: center; }
+  .iso-mw { padding-bottom: 84px; }
+}
+@media (max-width: 599px) { :is(.iso-tool__gen, .iso-genbar, .iso-pubbar, .iso-mwbar) .ds-btn { height: 44px; min-height: 44px; } :is(.iso-tool__gen, .iso-genbar) :is(.iso-tool__ex, .iso-genbar__sec).ds-btn { height: 40px; min-height: 40px; } }
+@media (max-width: 339px) { .iso-tool__gen .iso-tool__ex .iso-lbl-short, .iso-genbar__sec .iso-lbl-short { display: none; } }
+
+/* Editor header under 400px: numbers only in the step indicator (labels stay for screen readers),
+   so it fits between Exit and the history buttons. The stage title below names the step. */
+@media (max-width: 399px) {
+  .iso-edtop__steps .iso-stagesteps__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .iso-edtop__steps .iso-stagesteps__item[data-on] .iso-stagesteps__n { color: var(--text); }
+}
+
+/* Phone bars, continued: the Weekly challenge entry sheet's bar and the design system's thumb bar are
+   solid too; the 40px ghost Examples buttons keep a 44px tap area. */
+@media (max-width: 599px) {
+  .iso-wch__bar, .ds-thumb-bar { background: rgb(10 10 10) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+  :is(.iso-tool__ex, .iso-genbar__sec).ds-btn { position: relative; overflow: visible; }
+  :is(.iso-tool__ex, .iso-genbar__sec).ds-btn::before { content: ""; position: absolute; inset: -2px 0; }
+}
+
+/* =====================================================================
+   Feed column: one tab bar, posts scroll under it. The bar is a solid --bg strip in the layout
+   (80px on desktop: the 44px tabs sit 12px from the top and end 24px above the media; 56px on
+   phones, with search). The scroller fills the rest. Each post is shorter than the scroller by
+   --peek, so it snaps directly under the tabs with the next post peeking at the bottom.
+   ===================================================================== */
+.iso-feed__main { display: flex; flex-direction: column; --bar: 80px; --peek: 64px; }
+.iso-feed__top { position: relative; top: auto; left: auto; right: auto; flex: none; height: var(--bar); z-index: 12; background: var(--bg, #000); pointer-events: auto; }
+.iso-feed__top .iso-feedtabs { top: 12px; }
+.iso-feed__main > .iso-feedscroll { flex: 1 1 auto; height: auto; min-height: 0; }
+.iso-post { height: calc(100% - var(--peek)); padding-top: 0; box-sizing: border-box; }
+.iso-post--empty { height: 100%; }
+@media (max-width: 599px) {
+  .iso-feed__main { --bar: 56px; --peek: 40px; }
+  .iso-feed__top .iso-feedtabs, .iso-feed__top .iso-feed__search { top: 6px; }
+  .iso-post { height: auto; min-height: calc(100% - var(--peek)); padding-top: 0; }
+  .iso-post--card { min-height: calc(100% - var(--peek)); padding-top: 16px; }
+}
+
+/* Media caps with the bar and the peek: the caption and rail still fit above the peek. */
+@media (min-width: 600px) { .iso-post__col { width: min(100%, 920px, calc((100dvh - var(--bar, 80px) - var(--peek, 64px) - 236px) * var(--ratio, 1.5))); } }
+@media (max-width: 599px) { .iso-post__media { width: min(100%, calc((100dvh - var(--tabs-h, 64px) - var(--bar, 56px) - var(--peek, 40px) - var(--below, 248px)) * var(--ratio, 1.5))); } }

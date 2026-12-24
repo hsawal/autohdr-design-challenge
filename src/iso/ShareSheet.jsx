@@ -103,7 +103,7 @@ function ShareBody({ post, onClose, initialFocus, pane }) {
           toast(added ? `Reposted to Your feed, with credit to ${post.handle}` : "Removed from Your feed");
           onClose();
         }}>
-          <span className="iso-share__ic"><Icon icon={Repeat2} /></span>{reposted ? "In Your feed" : "Repost to Your feed"}
+          <span className="iso-share__ic"><Icon icon={Repeat2} /></span>{reposted ? "Reposted" : "Repost"}
         </button>
         <button type="button" className="iso-share__o" onClick={async () => { await copy(url); toast("Link copied. Anyone can open it, no sign in"); onClose(); }}>
           <span className="iso-share__ic"><Icon icon={Link2} /></span>Copy link

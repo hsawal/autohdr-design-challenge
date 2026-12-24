@@ -119,14 +119,13 @@ function Creative({ ad, small }) {
 }
 
 // A full feed post. The action rail has only Learn more and Hide ad.
-export function AdScreen({ item, index, tabs, onHide }) {
+export function AdScreen({ item, index, onHide }) {
   const ad = item.creative;
   const toast = useToast();
   return (
     <section className="iso-post iso-post--ad" data-index={index} aria-label={`Sponsored by ${ad.advertiser}`}>
       <div className="iso-post__stage">
         <div className="iso-post__col" style={{ "--ratio": ad.ratio }}>
-          {tabs && <div className="iso-post__tabs">{tabs}</div>}
           <div className="iso-post__media iso-ad__media">
             <Creative ad={ad} />
             <span className="iso-ad__label"><span className="iso-ad__label-wide">Sponsored</span><span className="iso-ad__label-short">Ad</span></span>

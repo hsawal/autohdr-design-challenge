@@ -297,11 +297,13 @@ function ToolPageInner({ tool, route }) {
   const syncable = isVideo && tool.timeline && !collection;
   const mentionSlots = slots.map((s, i) => ({ id: `s${i}`, index: i + 1, label: s.name, thumb: files[i]?.src || s.example }));
 
+  const shareTool = async () => { const url = shareUrl(toolHref(tool)); try { await navigator.clipboard.writeText(url); } catch { /* the toast still confirms */ } toast("Link to this tool copied"); };
   return (
     <div className="iso-tool">
       <div className="iso-tool__topbar">
         <a className="iso-iconbtn" href={`#/tools/${tool.type}`} aria-label={`Back to ${TYPE_BY_ID[tool.type].label}`}><Icon icon={ArrowLeft} /></a>
         <span className="iso-typelabel"><ToolGlyph type={tool.type} size={16} />{TYPE_BY_ID[tool.type].label}</span>
+        <button type="button" className="iso-iconbtn iso-tool__sharebtn" aria-label="Share tool" onClick={shareTool}><Icon icon={Send} size={20} /></button>
       </div>
 
       <div className="iso-tool__grid">
@@ -314,7 +316,7 @@ function ToolPageInner({ tool, route }) {
             <div className="iso-tool__after">
               <ResultActions feedback={fb} onFeedback={setFb}
                 onRegenerate={() => start()} onShare={() => { location.hash = `#/publish?item=${result.id}`; }} onDownload={() => { if (downloadFile(result.video || result.src, `${tool.name} result`)) toast("Downloaded"); }} />
-              <a className="iso-link" href="#/gallery"><Icon icon={CircleCheck} size={16} /> Saved to Your gallery, not posted yet</a>
+              <a className="iso-link" href="#/gallery"><Icon icon={CircleCheck} size={16} /> Saved to Your gallery as a draft</a>
             </div>
           )}
           {variantRow(members, variant, setVariant)}
@@ -337,7 +339,7 @@ function ToolPageInner({ tool, route }) {
               <span>Used {stats.usesToday} {stats.usesToday === 1 ? "time" : "times"} today</span>
             </div>
             <a className="iso-link" href={madeWithHref(tool)}>View examples</a>
-            <button type="button" className="iso-textbtn iso-credit__share" onClick={async () => { const url = shareUrl(toolHref(tool)); try { await navigator.clipboard.writeText(url); } catch { /* fall back below */ } toast("Link to this tool copied"); }}><Icon icon={Send} size={16} />Share tool</button>
+            <button type="button" className="iso-textbtn iso-credit__share" onClick={shareTool}><Icon icon={Send} size={16} />Share tool</button>
           </div>
           <Reviews tool={tool} focus={route.query?.get("at") === "reviews"} />
         </div>
@@ -369,13 +371,13 @@ function ToolPageInner({ tool, route }) {
               </ol>
             )}
           </section>
+          {/* Desktop: a stacked panel. Phones: one solid row, Examples then the primary last (rightmost). */}
           <div className="iso-tool__gen iso-tool__gen--use">
-            <a className="ds-btn ds-btn--primary btn-stars iso-tool__use" href={editHref(tool, prefill.from)}>
+            <a className="ds-btn ds-btn--secondary ds-glass iso-tool__ex" href={editHref(tool, prefill.from, true)} aria-label="Use example photos"><span className="ds-btn__content"><Icon icon={Layers} size={18} /><span className="iso-lbl-long">Use example photos</span><span className="iso-lbl-short">Examples</span></span></a>
+            <a className="ds-btn ds-btn--primary btn-stars iso-tool__use" href={editHref(tool, prefill.from)} aria-label={`Use this tool, ${tool.cost} ${tool.cost === 1 ? "credit" : "credits"}`} title={`Opens the editor. You have ${credits} credits.`}>
               <span className="btn-stars__field" aria-hidden="true" />
-              <span className="btn-stars__content">Use this tool<span className="ds-cost ds-mono">{tool.cost} {tool.cost === 1 ? "credit" : "credits"}</span></span>
+              <span className="btn-stars__content"><span className="iso-lbl-long">Use this tool</span><span className="iso-lbl-short">Use tool</span><span className="ds-cost ds-mono"><span className="iso-lbl-long">{tool.cost} {tool.cost === 1 ? "credit" : "credits"}</span><span className="iso-lbl-short">{tool.cost} cr</span></span></span>
             </a>
-            <a className="ds-btn ds-btn--secondary ds-glass" href={editHref(tool, prefill.from, true)}><span className="ds-btn__content" style={{ display: "inline-flex", alignItems: "center", gap: 8 }}><Icon icon={Layers} size={18} />Use example photos</span></a>
-            <p className="iso-tool__hint">Opens the editor. {credits} credits left.</p>
           </div>
         </aside>
       </div>

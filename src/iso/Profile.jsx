@@ -53,7 +53,7 @@ export function ProfilePage({ route }) {
           <h1 className="iso-h1">{person?.name || name}</h1>
           <p className="iso-sub">{handle} {isRising(name) && mine.length > 0 && <RisingBadge />}</p>
         </div>
-        {handle !== ME.handle && <Follow handle={handle} />}
+        {handle !== ME.handle && <Follow handle={handle} size="chip" className="iso-ghead__follow" />}
       </header>
       {person && (person.bio || person.city) && (
         <div className="iso-pbio">
@@ -78,7 +78,7 @@ export function ProfilePage({ route }) {
       <AchievementsSection handle={handle} />
       {(made.length > 0 || handle === ME.handle) && <><div className="iso-sechead"><h2 className="iso-h2 iso-anchor" id="tools">Tools</h2>{handle === ME.handle && <a className="iso-link" href="#/create-tool">Create a tool<Icon icon={ChevronRight} size={16} /></a>}</div>{made.length ? <div className="iso-specgrid">{made.map((t) => <ToolCard key={t.id} tool={t} />)}</div> : <p className="iso-sub">Tools you publish show up here, and in Tools for everyone.</p>}</>}
       {mine.length > 0 && <><h2 className="iso-h2 iso-anchor" id="posts">Posts</h2><div className="iso-grid">{mine.map((p) => <PostCard key={p.id} post={p} showShooter={false} />)}</div></>}
-      {!mine.length && !made.length && <EmptyState title="Nothing here yet" text="This photographer has not posted yet. Their posts will show here." />}
+      {!mine.length && !made.length && <EmptyState title="Nothing here yet" text="This photographer hasn't posted yet. Their posts will show here." />}
     </div>
   );
 }

@@ -19,7 +19,7 @@ import { burst } from "./reactionFx";
 //
 //   following  bool     onChange(next)  called with the new state
 //   handle     "@x"     used in labels and the confirm
-//   size       "default" | "sm"
+//   size       "default" | "sm" | "chip" (36px shape, 44px hit) | "xs" (28px shape, 44px hit)
 //   preview    "unfollow" forces the hover state (design-system showcase only)
 const reduced = () => typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -75,7 +75,7 @@ export function FollowButton({ following, onChange, handle = "", size = "default
       <button
         ref={setRef}
         type="button"
-        className={cn("ds-follow", size === "sm" && "ds-follow--sm", className)}
+        className={cn("ds-follow", size === "sm" && "ds-follow--sm", (size === "chip" || size === "xs") && "ds-follow--chip", size === "xs" && "ds-follow--xs", className)}
         data-on={following || undefined}
         data-unf={showUnf || undefined}
         data-dir={dir || undefined}
@@ -90,12 +90,12 @@ export function FollowButton({ following, onChange, handle = "", size = "default
       >
         <span className="ds-follow__fill" aria-hidden="true" />
         <span className="ds-follow__labels" aria-hidden="true">
-          <span className="ds-follow__l ds-follow__l--off"><Icon icon={UserPlus} size={size === "sm" ? 16 : 18} />{offLabel}</span>
+          <span className="ds-follow__l ds-follow__l--off"><Icon icon={UserPlus} size={size === "xs" ? 14 : size === "default" ? 18 : 16} />{offLabel}</span>
           <span className="ds-follow__l ds-follow__l--on">
-            <svg className="ds-follow__check" viewBox="0 0 24 24" width={size === "sm" ? 16 : 18} height={size === "sm" ? 16 : 18} fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" /></svg>
+            <svg className="ds-follow__check" viewBox="0 0 24 24" width={size === "xs" ? 14 : size === "default" ? 18 : 16} height={size === "xs" ? 14 : size === "default" ? 18 : 16} fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" pathLength="1" /></svg>
             Following
           </span>
-          <span className="ds-follow__l ds-follow__l--unf"><Icon icon={UserMinus} size={size === "sm" ? 16 : 18} />Unfollow</span>
+          <span className="ds-follow__l ds-follow__l--unf"><Icon icon={UserMinus} size={size === "xs" ? 14 : size === "default" ? 18 : 16} />Unfollow</span>
         </span>
       </button>
       {confirm && (

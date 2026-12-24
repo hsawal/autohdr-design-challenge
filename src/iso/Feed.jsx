@@ -107,11 +107,11 @@ function RatePop({ anchor, vertical, value, onPick, onClose }) {
 }
 
 // Recreate opens the tool. The icon spins first, so the link waits a moment unless reduced motion is on.
-function RecreateLink({ tool, post, className, children }) {
+function RecreateLink({ tool, post, className, children, label }) {
   const fx = useReactionFx();
   const href = editHref(tool, post.origId || post.id);
   return (
-    <a className={className} href={href} onClick={(e) => {
+    <a className={className} href={href} aria-label={label} onClick={(e) => {
       if (e.button || e.metaKey || e.ctrlKey || e.shiftKey || reduced()) return;
       e.preventDefault();
       fx.spin(e.currentTarget);
@@ -123,12 +123,37 @@ function RecreateLink({ tool, post, className, children }) {
   );
 }
 
+// The follow badge on an avatar, TikTok style: a white + at rest. Following morphs it to a check on a
+// mint fill with a pop, then it fades out after 1.2s. Once you follow someone the + is gone; unfollow
+// from their profile or the Post page. Used on the rail avatar (desktop) and the caption avatar (phones).
+function FollowBadge({ post, className }) {
+  const toast = useToast();
+  const followed = useStore((s) => !!s.follows[post.handle]);
+  const [justFollowed, setJustFollowed] = useState(false);
+  const [fading, setFading] = useState(false);
+  const timers = useRef([]);
+  useEffect(() => () => timers.current.forEach(clearTimeout), []);
+  if (post.mine || (followed && !justFollowed)) return null;
+  const onFollow = () => {
+    if (followed) return;
+    actions.setFollow(post.handle, true);
+    toast(`Following ${post.handle}. Their posts now show in Following.`);
+    setJustFollowed(true);
+    timers.current.push(setTimeout(() => setFading(true), 1200), setTimeout(() => { setJustFollowed(false); setFading(false); }, 1200 + (reduced() ? 150 : 250)));
+  };
+  return (
+    <button type="button" className={cn("iso-rail__follow iso-abs", className)} data-on={followed || undefined} data-fade={fading || undefined} aria-pressed={followed} aria-label={followed ? `Following ${post.handle}` : `Follow ${post.handle}`} onClick={onFollow} disabled={followed}>
+      <Icon icon={Plus} size={14} strokeWidth={2} className="iso-rail__plus" />
+      <Icon icon={Check} size={14} strokeWidth={2.25} className="iso-rail__check" />
+    </button>
+  );
+}
+
 export function Rail({ post, item, className, pulse }) {
   const toast = useToast();
   const share = useShare();
   const fx = useReactionFx();
   const liked = useStore((s) => !!s.liked[post.id]);
-  const followed = useStore((s) => !!s.follows[post.handle]);
   const state = useStore();
   const rating = ratingOf(post, state);
   const mine = state.rated[post.id] || 0;
@@ -138,7 +163,7 @@ export function Rail({ post, item, className, pulse }) {
   const commentsOn = cctx ? cctx.isOpen("comments", post.id) : comments;
   const shareOn = cctx ? cctx.isOpen("share", post.id) : false;
   const railRef = useRef(null), likeRef = useRef(null), likeCount = useRef(null), rateRef = useRef(null), rateCount = useRef(null);
-  const commentRef = useRef(null), shareRef = useRef(null), followRef = useRef(null);
+  const commentRef = useRef(null), shareRef = useRef(null);
   const tool = item?.tool;
   const vertical = () => getComputedStyle(railRef.current).flexDirection === "column";
 
@@ -158,30 +183,19 @@ export function Rail({ post, item, className, pulse }) {
     toast(`You rated this ${n} star${n > 1 ? "s" : ""}`);
     setTimeout(() => setRateOpen(false), 180);
   };
-  // TikTok-style: the + morphs to a check on a mint fill with a pop, then fades out after 1.2s.
-  // Once you follow someone the + is gone; unfollow from their profile or the Post page.
-  const [justFollowed, setJustFollowed] = useState(false);
-  const [fading, setFading] = useState(false);
-  const followTimers = useRef([]);
-  useEffect(() => () => followTimers.current.forEach(clearTimeout), []);
-  const onFollow = () => {
-    if (followed) return;
-    actions.setFollow(post.handle, true);
-    toast(`Following ${post.handle}. Their posts now show in Following.`);
-    setJustFollowed(true);
-    followTimers.current.push(setTimeout(() => setFading(true), 1200), setTimeout(() => { setJustFollowed(false); setFading(false); }, 1200 + (reduced() ? 150 : 250)));
-  };
   return (
     <div ref={railRef} className={cn("iso-rail", className)}>
+      {/* Desktop: the avatar heads the rail. Phones: the caption avatar carries it, and Recreate takes this slot. */}
       <div className="iso-rail__avatar">
         <a href={`#/${post.handle}`} aria-label={`Open ${post.handle}`}><Avatar name={post.author} handle={post.handle} src={post.avatar} size={48} /></a>
-        {!post.mine && (!followed || justFollowed) && (
-          <button ref={followRef} type="button" className="iso-rail__follow iso-abs" data-on={followed || undefined} data-fade={fading || undefined} aria-pressed={followed} aria-label={followed ? `Following ${post.handle}` : `Follow ${post.handle}`} onClick={onFollow} disabled={followed}>
-            <Icon icon={Plus} size={14} strokeWidth={2} className="iso-rail__plus" />
-            <Icon icon={Check} size={14} strokeWidth={2.25} className="iso-rail__check" />
-          </button>
-        )}
+        <FollowBadge post={post} />
       </div>
+      {tool && (
+        <div className="iso-rail__item iso-rail__recitem">
+          <RecreateLink tool={tool} post={post} className="iso-rail__btn iso-rail__recbtn btn-stars" label={`Recreate with ${tool.name}, ${tool.cost} ${tool.cost === 1 ? "credit" : "credits"}`}><Icon icon={Repeat2} size={22} /></RecreateLink>
+          <span className="ds-mono" aria-label={`${post.recreations || 0} recreations`}>{compact(post.recreations || 0)}</span>
+        </div>
+      )}
       <div className="iso-rail__item">
         <button ref={likeRef} type="button" className="iso-rail__btn" data-on={liked} aria-pressed={liked} aria-label={liked ? "Unlike" : "Like"} onClick={onLike}>
           <Icon icon={Heart} size={22} />
@@ -221,7 +235,10 @@ function Caption({ post, item }) {
     <div className="iso-caption">
       {post.repostedBy && <p className="iso-caption__repost"><Icon icon={Repeat2} size={14} />Reposted by <a href={`#/${post.repostedBy}`}>{post.repostedBy}</a></p>}
       <div className="iso-caption__who">
-        <Avatar name={post.author} handle={post.handle} src={post.avatar} size={32} />
+        <span className="iso-caption__ava">
+          <a href={`#/${post.handle}`} aria-label={`Open ${post.handle}`} tabIndex={-1}><Avatar name={post.author} handle={post.handle} src={post.avatar} size={32} /></a>
+          <FollowBadge post={post} className="iso-caption__follow" />
+        </span>
         <a href={`#/${post.handle}`}><b>{post.handle}</b></a>
         {isRising(post.author) && !post.mine && <RisingBadge />}
         <span className="iso-caption__time">{ago(post.publishedAt)}</span>
@@ -233,7 +250,7 @@ function Caption({ post, item }) {
   );
 }
 
-function PostScreen({ post, active, idx, setIdx, index, tabs }) {
+function PostScreen({ post, active, idx, setIdx, index }) {
   const item = post.items[Math.min(idx, post.items.length - 1)];
   const [nr, setNr] = useState({});
   const ratio = nr[item.id] || item.ratio || (item.video ? 16 / 9 : 3 / 2);
@@ -244,11 +261,17 @@ function PostScreen({ post, active, idx, setIdx, index, tabs }) {
   const [pulse, setPulse] = useState(0);
   const likeAt = (x, y) => { actions.like(post.id); fx.bigHeart(x, y); setPulse((n) => n + 1); };
   const step = (d) => setIdx(post.id, (idx + d + post.items.length) % post.items.length);
+  // Dots sit 8px under the photo, above the hold hint and clear of the caption.
+  const dots = multi ? (
+    <div className="iso-dots ds-mono" role="tablist" aria-label="Photos in this shoot" onPointerUp={(e) => e.stopPropagation()} onDoubleClick={(e) => e.stopPropagation()} onTouchEnd={(e) => e.stopPropagation()}>
+              {post.items.slice(0, 14).map((it, n) => <button key={it.id} type="button" role="tab" aria-selected={n === idx} aria-label={`Photo ${n + 1}`} data-on={n === idx} onClick={() => setIdx(post.id, n)} />)}
+              <span>{pad2(idx + 1)} / {pad2(post.items.length)}</span>
+            </div>
+  ) : null;
   return (
     <section className="iso-post" data-index={index} aria-label={post.property}>
       <div className="iso-post__stage">
         <div className="iso-post__col" style={{ "--ratio": ratio }}>
-          {tabs && <div className="iso-post__tabs">{tabs}</div>}
           <div
             className="iso-post__media"
             onDoubleClick={(e) => likeAt(e.clientX, e.clientY)}
@@ -261,7 +284,7 @@ function PostScreen({ post, active, idx, setIdx, index, tabs }) {
             onTouchStart={(e) => (touch.current = e.touches[0].clientX)}
             onTouchEnd={(e) => { if (multi && touch.current != null) { const dx = e.changedTouches[0].clientX - touch.current; if (Math.abs(dx) > 60) step(dx < 0 ? 1 : -1); } touch.current = null; }}
           >
-            <HoldMedia key={item.id} item={item} active={active} onRatio={(r) => setNr((m) => (m[item.id] === r ? m : { ...m, [item.id]: r }))} />
+            <HoldMedia key={item.id} item={item} active={active} belowFrame={dots} onRatio={(r) => setNr((m) => (m[item.id] === r ? m : { ...m, [item.id]: r }))} />
             {multi && (
               <>
                 <button type="button" className="iso-post__arrow iso-post__arrow--l ds-glass iso-abs" aria-label="Previous photo" onClick={() => step(-1)}><Icon icon={ChevronLeft} /></button>
@@ -269,17 +292,41 @@ function PostScreen({ post, active, idx, setIdx, index, tabs }) {
               </>
             )}
           </div>
-          {multi && (
-            <div className="iso-dots ds-mono" role="tablist" aria-label="Photos in this shoot">
-              {post.items.slice(0, 14).map((it, n) => <button key={it.id} type="button" role="tab" aria-selected={n === idx} aria-label={`Photo ${n + 1}`} data-on={n === idx} onClick={() => setIdx(post.id, n)} />)}
-              <span>{pad2(idx + 1)} / {pad2(post.items.length)}</span>
-            </div>
-          )}
           <Caption post={post} item={item} />
         </div>
         <Rail post={post} item={item} pulse={pulse} />
       </div>
     </section>
+  );
+}
+
+// One compact card for the phone feed: This week's top 3, the Weekly challenge or Rate, in turn.
+// It is its own short screen in the feed, never drawn over a post.
+function CompactCard({ slot }) {
+  const rows = useShooterBoard("week");
+  const posts = usePosts();
+  const entered = useStore((s) => s.challenge);
+  const pairs = useStore((s) => s.pairs);
+  const kind = ["week", "challenge", "rate"][slot % 3];
+  return (
+    <aside className="iso-fcard" aria-label={kind === "week" ? "This week" : kind === "challenge" ? "Weekly challenge" : "Rate"}>
+      {kind === "week" ? (
+        <a className="iso-box iso-fcard__box" href="#/leaderboard">
+          <Icon icon={TrendingUp} />
+          <span><b>This week</b><br />{rows.slice(0, 3).map((r, i) => <span key={r.handle} className="iso-fcard__rank"><span className="ds-mono">#{i + 1}</span> {r.handle}</span>)}</span>
+        </a>
+      ) : kind === "challenge" ? (
+        <a className="iso-box iso-fcard__box" href="#/leaderboard?tab=challenge">
+          <Icon icon={Timer} />
+          <span><b>Weekly challenge</b><br />{weekly.prompt}<br /><span className="ds-mono iso-box__mint">{weeklyCount(posts, entered).toLocaleString("en-US")}</span> entries · Closes in <span className="ds-mono">{left(weekly.closes - nowClock())}</span></span>
+        </a>
+      ) : (
+        <a className="iso-box iso-fcard__box" href="#/leaderboard?tab=rate">
+          <Icon icon={Swords} />
+          <span><b>Rate 10 pairs</b><br />Pick the better shot, earn <span className="ds-mono">5</span> credits<br /><span className="ds-mono">{pairs % 10}/10</span> this round</span>
+        </a>
+      )}
+    </aside>
   );
 }
 
@@ -355,11 +402,11 @@ export function FeedPage({ route, openSearch }) {
     if (following) return forceEmpty ? [] : all.filter((p) => follows[p.handle] || p.mine || p.repostedBy).sort((a, b) => b.publishedAt - a.publishedAt);
     return orderForYou(all);
   }, [all, following, follows, forceEmpty]);
-  // On compact screens the side panel content shows up as an inline card every sixth post.
+  // On compact screens one compact card (This week, Weekly challenge or Rate, in turn) follows every eighth post.
   // For You carries a sample sponsored post after post 3, then every 9 posts. Hide ad removes it for the session.
   const [adsHidden, setAdsHidden] = useState(false);
   const items = useMemo(() => {
-    const base = compact && !forceEmpty ? list.flatMap((p, i) => (i % 6 === 5 ? [p, { card: true, id: "card-" + i }] : [p])) : list;
+    const base = compact && !forceEmpty ? list.flatMap((p, i) => (i % 8 === 7 ? [p, { card: true, id: "card-" + i, slot: Math.floor(i / 8) }] : [p])) : list;
     return following || forceEmpty || adsHidden ? base : withAds(base);
   }, [list, compact, forceEmpty, following, adsHidden]);
   const [active, setActive] = useState(0);
@@ -457,8 +504,6 @@ export function FeedPage({ route, openSearch }) {
   }, [panel, panelMode, closePanel]);
   useEffect(() => { setPanel(null); }, [following, forceEmpty]);
   const pPost = panel ? all.find((p) => p.id === panel.id) || null : null;
-  const currentItem = current?.items[Math.min(shootIdx[current?.id] || 0, (current?.items.length || 1) - 1)];
-  const toolForRec = currentItem?.tool;
   const suggestions = useMemo(() => [...new Map(all.map((p) => [p.handle, p])).values()].filter((p) => !p.mine && !follows[p.handle]).slice(0, 6), [all, follows]);
 
   return (
@@ -466,7 +511,8 @@ export function FeedPage({ route, openSearch }) {
     <div className="iso-feed">
       <div className="iso-feed__body">
         <div className="iso-feed__main" ref={mainRef}>
-        <div className="iso-feed__top" data-inpost={(items.length > 0 && !items[active]?.card) || undefined}>
+        {/* One tab bar for the whole feed: a solid strip above the scroller; posts scroll and snap under it. */}
+        <div className="iso-feed__top">
           <button type="button" className="iso-iconbtn iso-feed__search" aria-label="Search and explore" onClick={openSearch}><Icon icon={Search} /></button>
           <FeedTabs following={following} />
         </div>
@@ -486,21 +532,16 @@ export function FeedPage({ route, openSearch }) {
             </section>
           )}
           {items.map((p, i) => (
-            p.card ? <section key={p.id} className="iso-post iso-post--card" data-index={i}>{Math.abs(i - active) <= 1 && <SidePanel inline />}</section>
-            : p.ad ? <AdScreen key={p.id} item={p} index={i} tabs={<FeedTabs following={following} layoutId={`feed-tab-${p.id}`} />} onHide={() => setAdsHidden(true)} />
+            p.card ? <section key={p.id} className="iso-post iso-post--card" data-index={i}><CompactCard slot={p.slot} /></section>
+            : p.ad ? <AdScreen key={p.id} item={p} index={i} onHide={() => setAdsHidden(true)} />
             : Math.abs(i - active) <= 1
-              ? <PostScreen key={p.id} post={p} index={i} active={i === active} idx={Math.min(shootIdx[p.id] || 0, p.items.length - 1)} setIdx={setIdx} tabs={<FeedTabs following={following} layoutId={`feed-tab-${p.id}`} />} />
+              ? <PostScreen key={p.id} post={p} index={i} active={i === active} idx={Math.min(shootIdx[p.id] || 0, p.items.length - 1)} setIdx={setIdx} />
               : <section key={p.id} className="iso-post" data-index={i} aria-hidden="true" />
           ))}
         </div>
         </div>
         <SidePanel open={panelMode && panel && current ? { kind: panel.kind, post: current, onClose: closePanel, closeRef } : null} />
       </div>
-      {toolForRec && (
-        <div className="iso-recbar ds-glass">
-          <RecreateLink tool={toolForRec} post={current} className="ds-btn ds-btn--primary btn-stars"><Icon icon={Repeat2} />Recreate<span className="ds-cost ds-mono">{toolForRec.cost}</span></RecreateLink>
-        </div>
-      )}
       {!panelMode && pPost && (compact
         ? (panel.kind === "share"
           ? <ShareBottomSheet post={pPost} open onOpenChange={(v) => !v && closePanel()} />

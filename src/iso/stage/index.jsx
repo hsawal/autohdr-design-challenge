@@ -130,8 +130,12 @@ export function GenerateBar({ filled, need, cost, credits, running = false, onGe
       <div className="iso-genbar__acts">
         <span className="iso-genbar__credits ds-mono">You have {credits} credits</span>
         {secondary}
-        <DsButton variant="primary" className="iso-genbar__go" onClick={onGenerate} disabled={!ready || running} busy={running} aria-keyshortcuts="Meta+Enter" aria-label={`Generate, ${cost} ${cost === 1 ? "credit" : "credits"}`}>
-          {running ? "Generating" : <>Generate<span className="ds-mono"> · {cost} {cost === 1 ? "credit" : "credits"}</span></>}
+        <DsButton variant="primary" className="iso-genbar__go" onClick={onGenerate} disabled={!ready || running} busy={running} aria-keyshortcuts="Meta+Enter" aria-label={`Generate, ${cost} ${cost === 1 ? "credit" : "credits"}`} title={`You have ${credits} credits`}>
+          {running ? "Generating" : <>
+            <span className="iso-lbl-long">Generate<span className="ds-mono"> · {cost} {cost === 1 ? "credit" : "credits"}</span></span>
+            {/* Phones: one compact row, so the disabled button carries the readiness line. */}
+            <span className="iso-lbl-short">{ready ? <>Generate<span className="ds-mono"> · {cost} cr</span></> : <>Add <span className="ds-mono">{left}</span> more</>}</span>
+          </>}
         </DsButton>
       </div>
     </div>

@@ -1,10 +1,11 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
+import { useMediaQuery } from "@/shared/hooks/useMediaQuery";
 import {
   ArrowRight, ArrowUp, ChevronDown, ChevronRight, Clapperboard, CloudMoon, DoorOpen, Eraser, Film, House, Image as ImageIcon, Images, Layers, LayoutGrid,
-  ListOrdered, Music, Palette, Play, Sofa, Sun, Tag, Trees, Video,
+  ListOrdered, Music, Palette, Play, Plus, Route, Sofa, Sun, Tag, Trees, Video,
   Sparkles, // the only Sparkles in the app, per DESIGN.md: small and grey in the Ask ISO Room field
 } from "lucide-react";
-import { DsButton, DsTabs, DsTabsList, DsTabsTrigger, Icon, Loader, Segmented, ToolGlyph } from "@/shared/design";
+import { DsButton, DsTabs, DsTabsList, DsTabsTrigger, Icon, Loader, Segmented, Sheet, ToolGlyph } from "@/shared/design";
 import { Suggestions, Suggestion } from "@/shared/design/ai";
 import { TYPES, TYPE_BY_ID, editHref, findTool, oneLiner, toolHref, toolStats, tools } from "./data";
 import { cn } from "@/shared/utils/cn";
@@ -111,9 +112,8 @@ export function Diptych({ t, hover }) {
     <span className="iso-spec__dip" aria-hidden="true">
       <Thumb src={m.before} label="In" empty={bringOf(t)[0]?.icon} />
       <Icon icon={ChevronRight} size={16} className="iso-spec__arrow" />
-      <Thumb src={m.after} label="Out" className={m.before ? "iso-spec__th--split" : undefined}>
-        {m.before && <><span className="iso-spec__was iso-fithost"><FitImg src={m.before} alt="" frame={1} /></span><i className="iso-spec__cut" /></>}
-      </Thumb>
+      {/* Small in→out pairs have no hover split (Harold). The In thumb already shows the before. */}
+      <Thumb src={m.after} label="Out" />
     </span>
   );
 }
@@ -150,11 +150,12 @@ const FLOWS = [
   { title: "Vacant listing", steps: ["model-de-clutter", "model-staging", "film-smooth-living"] },
   { title: "Curb appeal", steps: ["model-grass", "model-autoremove", "preset-golden-edge"] },
 ];
-function Workflows() {
-  const flows = FLOWS.map((f) => ({ ...f, tools: f.steps.map((id) => findTool(id)).filter(Boolean) })).filter((f) => f.tools.length > 1);
+const flowList = () => FLOWS.map((f) => ({ ...f, tools: f.steps.map((id) => findTool(id)).filter(Boolean) })).filter((f) => f.tools.length > 1);
+function Workflows({ inSheet }) {
+  const flows = flowList();
   return (
-    <section className="iso-flows" aria-labelledby="iso-flows-h">
-      <h2 id="iso-flows-h" className="iso-flows__h">Common workflows</h2>
+    <section className={cn("iso-flows", inSheet && "iso-flows--sheet")} aria-labelledby={inSheet ? undefined : "iso-flows-h"} aria-label={inSheet ? "Common workflows" : undefined}>
+      {!inSheet && <h2 id="iso-flows-h" className="iso-flows__h">Common workflows</h2>}
       <ol className="iso-flows__list">
         {flows.map((f) => (
           <li key={f.title} className="iso-flow">
@@ -180,6 +181,22 @@ function Workflows() {
         ))}
       </ol>
     </section>
+  );
+}
+
+// Under 1200px the workflows collapse to one slim row under the categories; it opens a bottom sheet.
+function WorkflowsRow() {
+  const [open, setOpen] = useState(false);
+  const n = flowList().length;
+  return (
+    <>
+      <button type="button" className="iso-flowsrow" aria-haspopup="dialog" onClick={() => setOpen(true)}>
+        <Icon icon={Route} size={18} /><span>Common workflows <span className="ds-mono">({n})</span></span><Icon icon={ChevronRight} size={16} className="iso-flowsrow__chev" />
+      </button>
+      <Sheet open={open} onOpenChange={setOpen} title="Common workflows" description="The order a listing usually goes through. Each step opens its tool." fit>
+        <Workflows inSheet />
+      </Sheet>
+    </>
   );
 }
 
@@ -308,7 +325,10 @@ export function ToolsPage({ route }) {
   const jobsSentinel = useRef(null);
   const mainRef = useRef(null);
   const stuck = useStuck(jobsSentinel, jobsRef);
-  const pickJob = (id) => (stuck ? (fn) => { fn(); scrollUnder(jobsRef.current, mainRef.current); } : anchor)(() => {
+  const wide = useMediaQuery("(min-width: 1200px)");
+  const phone = useMediaQuery("(max-width: 599px)");
+  // On phones the picked category's results always come into view under the sticky chips.
+  const pickJob = (id) => (stuck || phone ? (fn) => { fn(); scrollUnder(jobsRef.current, mainRef.current); } : anchor)(() => {
     setCatId(id);
     history.replaceState(history.state, "", `#/tools/${type}${id ? `?cat=${id}` : ""}`);
     // Keep the picked chip in view when the categories are a horizontal scroller.
@@ -327,7 +347,10 @@ export function ToolsPage({ route }) {
           <h1 className="iso-h1">Tools</h1>
           <p className="iso-tools__stat ds-mono">{tools.length} tools · {TYPES.length} types · {minCost} to {maxCost} credits</p>
         </header>
-        <AskField onWords={setWords} />
+        <div className="iso-toolshead__acts">
+          <AskField onWords={setWords} />
+          <DsButton variant="secondary" as="a" href="#/create-tool" className="iso-toolshead__create"><Icon icon={Plus} size={18} />Create a tool</DsButton>
+        </div>
       </div>
       <div className="iso-bench">
         <div ref={rowRef} className="iso-bench__types">
@@ -335,7 +358,7 @@ export function ToolsPage({ route }) {
             <DsTabsList aria-label="Tool type" className="iso-bench__tabs">{typeOptions.map((o) => <DsTabsTrigger key={o.value} value={o.value}>{o.label}</DsTabsTrigger>)}</DsTabsList>
           </DsTabs>
         </div>
-        <Workflows />
+        {wide && <Workflows />}
         <div className="iso-bench__body">
           <div ref={jobsSentinel} className="iso-sticky__sentinel iso-jobs__sentinel" aria-hidden="true" />
           <nav ref={jobsRef} className="iso-jobs" aria-label="Categories" data-stuck={stuck || undefined}>
@@ -349,6 +372,7 @@ export function ToolsPage({ route }) {
               ))}
             </ul>
           </nav>
+          {!wide && <WorkflowsRow />}
           <div ref={mainRef} className="iso-bench__main">
             {words && <p className="iso-sub iso-bench__note">Showing tools that match your description. <button type="button" className="iso-textbtn" onClick={() => setWords(null)}>Clear</button></p>}
             {words && <AlsoIn words={words} type={type} />}

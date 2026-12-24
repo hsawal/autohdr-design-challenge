@@ -35,7 +35,7 @@ export function parseHash(hash = location.hash) {
   else if (a === "explore") route = { name: "explore" };
   else if (a === "tools") route = { name: "tools", type: TYPES.includes(b) ? b : null };
   else if (a === "leaderboard") route = { name: "leaderboard" };
-  else if (a === "gallery") route = { name: "gallery" };
+  else if (a === "gallery") route = b ? { name: "galleryitem", id: b } : { name: "gallery" };
   else if (a === "activity") route = { name: "activity" };
   else if (a === "create-tool") route = { name: "createtool" };
   else if (a === "upload") route = { name: "upload" };

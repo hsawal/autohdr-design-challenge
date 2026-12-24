@@ -2,9 +2,10 @@ import React, { useEffect, useMemo, useRef, useState } from "react";
 import { X } from "lucide-react";
 import { ConfirmDialog } from "./Confirm";
 import { setLeaveGuard } from "./nav";
-import { Images, Upload as UploadIcon } from "lucide-react";
+import { ArrowLeft, ChevronDown, GalleryHorizontalEnd, Images, Upload as UploadIcon } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { DsButton, Icon, PickerTray, SplitWipe, ToolGlyph } from "@/shared/design";
+import { useStore } from "./store";
 import { FitImg } from "./media";
 import { TYPES, findTool, oneLiner, pickShoots, toolHref, tools } from "./data";
 import { matchIntent } from "./intent";
@@ -75,6 +76,52 @@ function SuggestRow({ tool, i, reduce }) {
   );
 }
 
+// One primary "Add photos" dropdown: From device (the file picker; the file stays in this browser),
+// From your shoots, From your gallery. Shoots and gallery open a photo grid in the same tray.
+function AddPhotos({ zone, replace }) {
+  const file = useRef(null);
+  const gallery = useStore((s) => s.gallery).filter((g) => !g.video && g.src).slice(0, 24);
+  const [view, setView] = useState("menu");
+  const grid = (photos, close) => (
+    <div className="ds-shoots__grid">
+      {photos.map((p) => (
+        <button key={p.src} type="button" className="ds-shoots__photo iso-fithost" aria-label={p.alt} onClick={() => { close(); setView("menu"); zone.current?.accept(p.src); }}>
+          <FitImg src={p.src} frame={3 / 2} />
+        </button>
+      ))}
+    </div>
+  );
+  return (
+    <>
+      <input ref={file} type="file" accept="image/*" hidden onChange={(e) => { zone.current?.fromFiles(e.target.files); e.target.value = ""; }} />
+      <PickerTray title={view === "shoots" ? "Your shoots" : view === "gallery" ? "Your gallery" : "Add photos"} fit
+        trigger={({ ref, props, open }) => (
+          <DsButton ref={ref} variant="primary" stars={false} className="iso-addphotos" aria-haspopup="dialog" aria-expanded={open} {...props} onClick={(e) => { setView("menu"); props.onClick?.(e); }}>
+            <Icon icon={UploadIcon} />{replace ? "Replace photo" : "Add photos"}<Icon icon={ChevronDown} size={16} />
+          </DsButton>
+        )}>
+        {({ close }) => view === "menu" ? (
+          <ul className="iso-addmenu" role="list">
+            <li><button type="button" className="ds-opt" onClick={() => { close(); file.current?.click(); }}><Icon icon={UploadIcon} size={18} /><span>From device</span></button></li>
+            <li><button type="button" className="ds-opt" onClick={() => setView("shoots")}><Icon icon={Images} size={18} /><span>From your shoots</span></button></li>
+            <li><button type="button" className="ds-opt" onClick={() => setView("gallery")} disabled={!gallery.length}><Icon icon={GalleryHorizontalEnd} size={18} /><span>From your gallery</span></button></li>
+          </ul>
+        ) : (
+          <div className="ds-shoots">
+            <button type="button" className="iso-textbtn iso-addmenu__back" onClick={() => setView("menu")}><Icon icon={ArrowLeft} size={16} />Back</button>
+            {view === "shoots" ? pickShoots.map((s) => (
+              <div key={s.id} className="ds-shoots__group">
+                <p className="ds-shoots__name">{s.name}</p>
+                {grid(s.photos.map((p) => ({ src: p.src, alt: p.alt || `Photo from ${s.name}` })), close)}
+              </div>
+            )) : grid(gallery.map((g) => ({ src: g.src, alt: g.alt || g.property })), close)}
+          </div>
+        )}
+      </PickerTray>
+    </>
+  );
+}
+
 export function UploadPage() {
   const reduce = useReducedMotion();
   const zone = useRef(null);
@@ -107,26 +154,7 @@ export function UploadPage() {
           <div className="iso-upmain">
             <HeroDrop ref={zone} value={photo} onChange={choose} samples={samples} />
             <div className="iso-upacts">
-              <DsButton variant="primary" onClick={() => zone.current?.sample()}><Icon icon={UploadIcon} />{photo ? "Replace photo" : "Upload a photo"}</DsButton>
-              <DsButton variant="ghost" as="a" href="#/create-tool" className="iso-up__create">Create a tool</DsButton>
-              <PickerTray label="Pick from your shoots" title="Your shoots" icon={Images}>
-                {({ close }) => (
-                  <div className="ds-shoots">
-                    {pickShoots.map((s) => (
-                      <div key={s.id} className="ds-shoots__group">
-                        <p className="ds-shoots__name">{s.name}</p>
-                        <div className="ds-shoots__grid">
-                          {s.photos.map((p) => (
-                            <button key={p.src} type="button" className="ds-shoots__photo iso-fithost" aria-label={p.alt || `Photo from ${s.name}`} onClick={() => { close(); zone.current?.accept(p.src); }}>
-                              <FitImg src={p.src} frame={3 / 2} />
-                            </button>
-                          ))}
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                )}
-              </PickerTray>
+              <AddPhotos zone={zone} replace={Boolean(photo)} />
             </div>
             <p className="iso-upnote">Private until you post it. RAW, JPEG, HEIC and DNG up to 200 MB.</p>
           </div>
@@ -134,7 +162,7 @@ export function UploadPage() {
           <aside className="iso-next" aria-label="What happens next">
             <h2 className="iso-next__h">What happens next</h2>
             <ol className="iso-steps">
-              {["Drop a photo", "Pick a look", "Generate"].map((s, i) => (
+              {["Add photos", "Pick a look", "Generate"].map((s, i) => (
                 <li key={s} data-on={i + 1 === step} data-done={i + 1 < step}><span className="ds-mono">{String(i + 1).padStart(2, "0")}</span>{s}</li>
               ))}
             </ol>

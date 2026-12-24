@@ -12,7 +12,7 @@ Walked in headless Chrome at 1440 and 390 on the demo clock (Wed Dec 23, 2026, 1
 | P4 Compete and progress | 15 | 15 | Weekly challenge enter + 10 Rate pairs + rank checks |
 | P5 Social loop | 11 | 11 | Activity → recreation → follow back → reply → share |
 | C1 How are my tools doing | 4 | 4 | |
-| C2 Publish a new tool | Not possible | 5 | Built: Create a tool |
+| C2 Publish a new tool | Not possible | 5 | Built: Create a tool. Entry moved from Upload to the Tools header (Dec 23), still 5 clicks: Tools, Create a tool, Add an example, Add the details, Publish |
 | C3 Engage with my tool's users | Not possible to reply to reviews | 3 to a posted reply | |
 | C4 Climb the Tool creators board | 2, no next step shown | 2, with next step | |
 | C5 Promote my tool | 4 (share only from Made with) | 2 | Share tool on the Tool page |
@@ -71,9 +71,9 @@ Steps: `C1_01` Activity (tool usage items) · `C1_02` profile with stat cards ·
 
 ## C2. Publish a new tool
 
-Steps after: `C2_01` Upload · `C2_02` Create a tool · `C2_03` step 1 inputs · `C2_04` step 2 example in and out · `C2_05`–`C2_06` step 3 name, type, starter category, credits, blurb (65 or fewer) with the live spec card · `C2_07` published Tool page · `C2_08` profile tools · `C2_09` in Tools · `C2_10` Activity "You published Hill Country Dusk".
+Steps after: `C2_01` Upload (since Dec 23: Tools) · `C2_02` Create a tool · `C2_03` step 1 inputs · `C2_04` step 2 example in and out · `C2_05`–`C2_06` step 3 name, type, starter category, credits, blurb (65 or fewer) with the live spec card · `C2_07` published Tool page · `C2_08` profile tools · `C2_09` in Tools · `C2_10` Activity "You published Hill Country Dusk".
 
-1. [HIGH] Navigation. No way to publish a tool. Fix: Create a tool (Upload and your profile's Tools section), a 3-step form with a live spec-card preview, Cancel with "Discard this tool?". Publishing creates the tool card, Tool page and an Activity item, saved in isoroom.v1. New tools show "New" instead of a rating and "No reviews yet". Before `C2_02_before_1440.png` (no entry), after `C2_06_after_1440.png` and `C2_07_after_1440.png`.
+1. [HIGH] Navigation. No way to publish a tool. Fix: Create a tool (the Tools header, a secondary button next to Ask, and your profile's Tools section; it was on Upload until Dec 23), a 3-step form with a live spec-card preview, Cancel with "Discard this tool?". Publishing creates the tool card, Tool page and an Activity item, saved in isoroom.v1. New tools show "New" instead of a rating and "No reviews yet". Before `C2_02_before_1440.png` (no entry), after `C2_06_after_1440.png` and `C2_07_after_1440.png`.
 
 ## C3. Engage with my tool's users
 
@@ -120,3 +120,9 @@ Do-not-reverse list honored: Harold #8 this month, Marcus pinned #1 on Tool crea
 - Back controls name their destination and restore scroll and filters.
 - Tool pages make inputs, outputs and order obvious: numbered slots, example in and out, the starter input mode for video presets.
 - Copy audit, byline check, 44px targets and no sideways scroll pass on every route at 1440 and 390.
+
+## Update, Dec 23: drafts and the gallery
+
+- "Not posted" is now **Draft** everywhere: the Gallery tab is "Drafts", shoot cards say "3 drafts", and Publish says "18 drafts".
+- Gallery tiles no longer carry Post and Open buttons. Tapping a tile opens its detail view (`#/gallery/<id>`), which has the one primary action, Post to feed, for drafts. It opens Publish at step 3, so P2 still reaches a post in the same number of steps.
+- The "results ready to post" callout on Gallery is gone. The Drafts tab and the detail view cover it.
