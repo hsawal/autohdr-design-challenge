@@ -4,6 +4,7 @@ import { FitImg } from "./media";
 import { SwapGrid, useScrollAnchor } from "./motion";
 import { ArrowUpRight, Repeat2, Send } from "lucide-react";
 import { DsButton, DsTabs, DsTabsList, DsTabsTrigger, Icon, RankBadge, ToolGlyph, useToast } from "@/shared/design";
+import { ToolLogo } from "./toolLogos";
 import { TYPE_BY_ID, editHref, findTool, madeWithFor, toolHref, toolStats, originalPost, postScore, handleOf } from "./data";
 import { actions, useStore } from "./store";
 import { PostCard, EmptyState } from "./Cards";
@@ -47,7 +48,7 @@ function MadeWithInner({ tool }) {
       <header className="iso-mwhead">
         <div className="iso-mwhead__disc" style={{ backgroundImage: `url(${tool.poster || tool.after})` }} role="img" aria-label={`${tool.name} artwork`} />
         <div className="iso-mwhead__info">
-          <span className="iso-typelabel"><ToolGlyph type={tool.type} size={16} />{metaLine(tool, TYPE_BY_ID[tool.type].single)}</span>
+          <span className="iso-typelabel"><ToolLogo tool={tool} size={24} />{metaLine(tool, TYPE_BY_ID[tool.type].single)}</span>
           <h1 className="iso-h1">{tool.name}</h1>
           <p className="iso-mwhead__by">By <a href={`#/${tool.creatorHandle}`} className="iso-cmeta__who"><Avatar name={tool.creator} handle={tool.creatorHandle} size={24} /><span>{tool.creatorHandle}</span></a> <Follow handle={tool.creatorHandle} size="sm" className="iso-mwhead__follow" />{rank && <> <RankBadge rank={rank} /> <span className="iso-mwhead__rank">tool creator this month</span></>}</p>
           <p className="iso-mwhead__stats ds-mono"><span>{st.usedIn.toLocaleString("en-US")} uses</span><span>{st.recreated.toLocaleString("en-US")} recreations</span><span><Stars value={tool.rating} size={14} /> {tool.rating.toFixed(1)}</span></p>

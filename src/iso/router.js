@@ -36,7 +36,7 @@ export function parseHash(hash = location.hash) {
   else if (a === "tools") route = { name: "tools", type: TYPES.includes(b) ? b : null };
   else if (a === "leaderboard") route = { name: "leaderboard" };
   else if (a === "gallery") route = b ? { name: "galleryitem", id: b } : { name: "gallery" };
-  else if (a === "activity") route = { name: "activity" };
+  else if (a === "activity") route = { name: "feed", sub: null, openActivity: true }; // old links: the feed with Activity open
   else if (a === "create-tool") route = { name: "createtool" };
   else if (a === "upload") route = { name: "upload" };
   else if (a === "publish") route = { name: "publish" };

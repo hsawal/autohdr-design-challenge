@@ -9,7 +9,7 @@ import { tools, TYPE_BY_ID, shooterNames, handleOf, toolHref, ME } from "./data"
 import { PEOPLE } from "./people";
 import { usePosts } from "./posts";
 import { Avatar } from "./ui";
-import { ActivityBell } from "./Activity";
+import { ActivityBell, openActivity } from "./Activity";
 import { SUBPAGES, backFor, labelOf } from "./nav";
 import { usePost } from "./posts";
 
@@ -207,6 +207,13 @@ export function Shell({ route, children, onSearch }) {
   const desktop = useMediaQuery("(min-width: 600px)");
   const on = (item) => item.match.includes(route.name);
   // Subpages get a back control that names where it goes. Top-level pages and task pages do not.
+  // Old #/activity links land on the feed with the Activity popover (or sheet) open.
+  useEffect(() => {
+    if (!route.openActivity) return;
+    history.replaceState(history.state, "", "#/feed");
+    const t = setTimeout(openActivity, 350);
+    return () => clearTimeout(t);
+  }, [route.openActivity]);
   const sub = SUBPAGES.has(route.name);
   const back = sub ? backFor(route) : null;
   const post = usePost(route.name === "post" || route.name === "shoot" ? route.id : null);

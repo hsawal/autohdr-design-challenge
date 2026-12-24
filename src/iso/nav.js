@@ -44,7 +44,7 @@ export const prevHash = () => stack[stack.length - 2]?.hash || null;
 
 const TOP = { feed: "Your feed", explore: "Explore", tools: "Tools", leaderboard: "Leaderboard", gallery: "Your gallery", upload: "Upload" };
 export const TOP_LEVEL = new Set(Object.keys(TOP));
-export const SUBPAGES = new Set(["post", "shoot", "tool", "madewith", "profile", "activity", "galleryitem", "notfound"]);
+export const SUBPAGES = new Set(["post", "shoot", "tool", "madewith", "profile", "galleryitem", "notfound"]);
 export const TASKS = new Set(["edit", "publish", "upload", "createtool"]);
 
 function postTitle(id) {
@@ -67,7 +67,6 @@ export function labelOf(hash) {
   }
   if (a.startsWith("@")) return a;
   if (a === "post" || a === "shoot") return postTitle(b) || "the post";
-  if (a === "activity") return "Activity";
   if (a === "publish") return "Post to feed";
   if (a === "create-tool") return "Create a tool";
   if (TYPE_BY_ID[a]) { const t = findTool(b); if (!t) return null; return c === "made-with" ? `Made with ${t.name}` : t.name; }
@@ -77,7 +76,7 @@ export function labelOf(hash) {
 // Where a subpage goes when there is no in-app history (a deep link, a fresh tab).
 export function parentOf(route) {
   switch (route.name) {
-    case "post": case "shoot": case "activity": case "notfound": return "#/feed";
+    case "post": case "shoot": case "notfound": return "#/feed";
     case "tool": { const t = findTool(route.id); return t ? `#/tools/${t.type}` : "#/tools"; }
     case "madewith": { const t = findTool(route.id); return t ? `#/${t.type}/${t.id}` : "#/tools"; }
     case "profile": return "#/leaderboard";

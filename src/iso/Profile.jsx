@@ -59,7 +59,7 @@ export function ProfilePage({ route }) {
         <div className="iso-pbio">
           {person.bio && <p className="iso-pbio__text">{person.bio}</p>}
           <ul className="iso-pbio__facts">
-            {person.city && <li><Icon icon={MapPin} size={16} />{person.city}</li>}
+            {person.city && <li className="iso-locmeta" title={person.city}><Icon icon={MapPin} size={16} /><span>{person.city}</span></li>}
             {person.since && <li>Shooting since <span className="ds-mono">{person.since}</span></li>}
             {person.gear && <li><Icon icon={Camera} size={16} />{person.gear}</li>}
           </ul>

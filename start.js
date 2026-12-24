@@ -2,7 +2,7 @@
 // Old starter routes are rewritten inside the app (src/iso/router.js). This works in a downloaded kit too.
 (() => {
   // Build version, written by build.cjs. Every bundle URL carries it so a stale cache cannot hide a change.
-  const V = "32c340c926";
+  const V = "d185a8ee9e";
   // Direct opens of the extracted kit should match the guided preview.
   if (!location.hash && !location.search) history.replaceState(null, "", "#/feed");
   function view() {

@@ -80,7 +80,7 @@ export function ApplySheet() {
               <div className="iso-apply__body">
                 <Drawer.Title className="iso-apply__title">{ad.headline}</Drawer.Title>
                 <p className="iso-apply__role"><Icon icon={BriefcaseBusiness} size={16} />{ad.role}</p>
-                <p className="iso-apply__market"><Icon icon={MapPin} size={16} />{ad.market}</p>
+                <p className="iso-apply__market iso-locmeta" title={ad.market}><Icon icon={MapPin} size={16} /><span>{ad.market}</span></p>
                 <section className="iso-apply__sec" aria-labelledby="iso-apply-port">
                   <h3 id="iso-apply-port" className="iso-apply__h">Your ISO Room portfolio</h3>
                   <p className="iso-apply__hint">Attached for you: your top {top.length} posts and a link to {ME.handle}.</p>

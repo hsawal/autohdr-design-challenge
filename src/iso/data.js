@@ -142,6 +142,7 @@ export function makeCreatedTool(d) {
     inputs: d.inputs.map((i, n) => ({ name: i.name, description: i.description || "", kind: "photo", example: n === 0 ? d.before : undefined })),
     collection: false, collectionExamples: [], requirements: [], timeline: undefined, duration: undefined, alt: `${d.name}, example result`,
     members: [], comparison: false, asset: null, dataTool: null, inputMode: undefined, labels: [], recreated: 0, publishedAt: d.publishedAt,
+    categoryId: d.categoryId, logoSeed: d.logoSeed || 0,
   };
 }
 export function registerTool(d) {

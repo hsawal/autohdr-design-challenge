@@ -55,17 +55,18 @@ Steps: `P4_01` Leaderboard → Weekly challenge brief (Week of Dec 21 · Day 3 o
 
 1. [LOW] Feedback. After entering, the Streak badge earns at 2 weeks and the toast says "You're in. 10 credits added". Counts update on the brief, Gallery and profile. No change.
 2. Works: one primary per view, brief explains rules, prizes and timeline, Exit round confirm on Rate.
+3. Update, Dec 23: the separate "Top entries so far" strip is gone. The Entries grid opens on Top rated with #1 to #3 pills on the top three tiles, and "Rate entries ›" sits in the grid header. P4 is still 15 clicks.
 
 ## P5. Social loop
 
-Steps: `P5_02` Activity · `P5_03` "@lucas.cole recreated your Barton Creek House" → the recreation · `P5_04` the recreator's profile · `P5_05` Follow · `P5_06` back · `P5_07`–`P5_09` comments, reply · `P5_10`–`P5_11` share, copy link · `P5_12` the shared link signed out.
+Steps: `P5_02` Activity (the bell's popover on desktop, its sheet on phones; there's no Activity page since Dec 23) · `P5_03` "@lucas.cole recreated your Barton Creek House" → the recreation · `P5_04` the recreator's profile · `P5_05` Follow · `P5_06` back · `P5_07`–`P5_09` comments, reply · `P5_10`–`P5_11` share, copy link · `P5_12` the shared link signed out.
 
 1. [LOW] Mobile. In the scripted run the Activity sheet looked like it stayed open after a row was clicked. With a real tap it closes, so this was a test artifact. No change.
 2. Works: comment deep link scrolls to the comment, signed-out link opens the post with the back control going to Your feed.
 
 ## C1. How are my tools doing (@theo.vance)
 
-Steps: `C1_01` Activity (tool usage items) · `C1_02` profile with stat cards · `C1_03` my tools · `C1_04` Tool page · `C1_05` reviews.
+Steps: `C1_01` Activity popover from the bell, or Gallery's "See all activity" (tool usage items; no separate page since Dec 23) · `C1_02` profile with stat cards · `C1_03` my tools · `C1_04` Tool page · `C1_05` reviews.
 
 1. Works: uses, ratings, recreations and reviews agree between the profile cards, spec cards and the Tool page.
 
@@ -126,3 +127,8 @@ Do-not-reverse list honored: Harold #8 this month, Marcus pinned #1 on Tool crea
 - "Not posted" is now **Draft** everywhere: the Gallery tab is "Drafts", shoot cards say "3 drafts", and Publish says "18 drafts".
 - Gallery tiles no longer carry Post and Open buttons. Tapping a tile opens its detail view (`#/gallery/<id>`), which has the one primary action, Post to feed, for drafts. It opens Publish at step 3, so P2 still reaches a post in the same number of steps.
 - The "results ready to post" callout on Gallery is gone. The Drafts tab and the detail view cover it.
+
+## Update, Dec 23: Activity, tool cards
+
+- Activity lives only in the bell's popover (desktop) or sheet (phones). "See all activity" in Gallery opens it in place, the popover footer is "Mark all read", and old `#/activity` links land on the feed with Activity open. C1 and P5 keep their click counts, since the page step became the popover.
+- Tool cards show a generated tool logo, the tool creator ("Created by") and the numbers. The whole card opens the Tool page. The "Use tool" shortcut on cards is gone. From a card, the editor opens through the Tool page's Use tool. The Tool page keeps the real example in and out.

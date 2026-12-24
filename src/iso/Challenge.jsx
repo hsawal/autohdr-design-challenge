@@ -82,7 +82,6 @@ export function WeeklyChallenge() {
   const entries = useMemo(() => weekEntries(posts, entered), [posts, entered]);
   const total = entryCount(posts, entered);
   const people = photographerCount(posts, entered);
-  const top5 = useMemo(() => byRank(entries).slice(0, 5), [entries]);
   const grid = useMemo(() => (sort === "top" ? byRank(entries) : [...entries].sort((a, b) => b.publishedAt - a.publishedAt)), [entries, sort]);
   const past = useMemo(() => pastChallenges(posts), [posts]);
   const mine = entered.map((id) => gallery.find((g) => g.id === id)).filter(Boolean);
@@ -128,17 +127,6 @@ export function WeeklyChallenge() {
           <DsButton variant="secondary" as="a" href={`#/tools/${C.cat.type}?cat=${C.cat.id}`}>Use a tool for this</DsButton>
         </div>
       </section>
-
-      {top5.length > 0 && (
-        <section className="iso-wch__sec" aria-labelledby="iso-wch-top">
-          <div className="iso-sechead"><h3 id="iso-wch-top" className="iso-h3">Top entries so far</h3><a className="iso-link" href="#/leaderboard?tab=rate&challenge=1">Rate entries<Icon icon={ChevronRight} size={16} /></a></div>
-          <ol className="iso-wch__top5">
-            {top5.map((p, i) => (
-              <li key={p.id}><a href={postHref(p)} className="iso-wch__t5"><span className="iso-fithost iso-wch__t5img"><FitImg src={p.items[0]?.poster || p.items[0]?.src} alt={p.property || p.title} frame={3 / 2} /><span className="iso-wch__t5n ds-mono">#{i + 1}</span></span><span className="iso-wch__t5who">{p.handle}</span></a></li>
-            ))}
-          </ol>
-        </section>
-      )}
 
       <div className="iso-wch__pair">
         <section className="iso-wch__card" aria-labelledby="iso-wch-how">
@@ -188,7 +176,7 @@ export function WeeklyChallenge() {
             <a className="iso-link" href="#/leaderboard?tab=rate&challenge=1">Rate entries<Icon icon={ChevronRight} size={16} /></a>
           </div>
         </div>
-        {grid.length === 0 ? <EmptyState title="No entries yet" text="Entries show up here as photographers post them this week." /> : <div className="iso-grid">{grid.slice(0, 24).map((p) => <PostCard key={p.id} post={p} />)}</div>}
+        {grid.length === 0 ? <EmptyState title="No entries yet" text="Entries show up here as photographers post them this week." /> : <div className="iso-grid">{grid.slice(0, 24).map((p, i) => <PostCard key={p.id} post={p} rank={sort === "top" && i < 3 ? i + 1 : undefined} />)}</div>}
       </section>
 
       <section className="iso-wch__sec" aria-labelledby="iso-wch-past">

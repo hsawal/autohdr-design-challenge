@@ -13,6 +13,8 @@ import { matchIntent } from "./intent";
 import { ALL_LABEL, CATEGORIES, catsOf, featuredFor, inCat, inputModeOf, metaLine, tagsOf } from "./categories";
 import { Avatar, Rating } from "./ui";
 import { FitImg } from "./media";
+import { ToolLogo } from "./toolLogos";
+import { compact as compactN } from "./data";
 import { diptychOf } from "./boards";
 import { AnimatePresence, motion } from "framer-motion";
 import { scrollUnder, useScrollAnchor, useStuck } from "./motion";
@@ -65,80 +67,39 @@ function bringBase(t) {
   }
   return out.slice(0, 3);
 }
-const TIME = { "photo-models": "~10s", "photo-presets": "~20s", "video-presets": "~2 min", "video-templates": "~3 min" };
-const clock = (s) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, "0")}`;
 
-// Input and output of the same example. Video tools show their ordered inputs and the clip.
-function specMedia(t) {
-  if (t.type.startsWith("video")) {
-    const ins = (t.collection ? t.collectionExamples.map((x) => x.src) : t.inputs.map((i) => i.example)).filter(Boolean);
-    return { video: true, ins: ins.slice(0, 5), total: t.collection ? t.collectionExamples.length : ins.length, poster: t.poster, clip: t.video, duration: t.duration };
-  }
-  const d = diptychOf(t);
-  if (d && !d.video) return { before: d.before, after: d.src };
-  return { after: t.after || t.poster };
-}
-
-function Thumb({ src, label, children, className, empty = ImageIcon }) {
+// "Created by [avatar] Name": its own link to the tool creator's profile, a separate focus target that
+// never triggers the card link around it. AutoHDR tools show the AutoHDR mark (its avatar) and "AutoHDR".
+export function CreatedBy({ tool, className }) {
   return (
-    <span className={cn("iso-spec__th iso-fithost", className)}>
-      {src ? <FitImg src={src} alt="" frame={1} /> : <span className="iso-spec__none" aria-hidden="true"><Icon icon={empty} size={18} /></span>}
-      {children}
-      {label && <span className="iso-spec__tl ds-mono">{label}</span>}
-    </span>
+    <a className={cn("iso-createdby", className)} href={`#/${tool.creatorHandle}`} onClick={(e) => e.stopPropagation()} aria-label={`Created by ${tool.creator}, open profile`}>
+      <span className="iso-createdby__lbl">Created by</span>
+      <Avatar name={tool.creator} handle={tool.creatorHandle} size={20} />
+      <span className="iso-createdby__name">{tool.creator}</span>
+    </a>
   );
 }
 
-export function Diptych({ t, hover }) {
-  const m = specMedia(t);
-  if (m.video) {
-    return (
-      <span className="iso-spec__dip" aria-hidden="true">
-        <span className="iso-spec__fan" style={{ "--n": m.ins.length }}>
-          {m.ins.map((src, i) => (
-            <span key={i} className="iso-spec__fanth iso-fithost" style={{ "--i": i }}><FitImg src={src} alt="" frame={1} /><span className="iso-spec__fann ds-mono">{i + 1}</span></span>
-          ))}
-          <span className="iso-spec__tl ds-mono">In{m.total > 1 ? ` ×${m.total}` : ""}</span>
-        </span>
-        <Icon icon={ChevronRight} size={16} className="iso-spec__arrow" />
-        <Thumb src={m.poster} label="Out">
-          {hover && m.clip && <video className="iso-spec__clip" src={m.clip} muted autoPlay loop playsInline />}
-          <span className="iso-spec__play ds-mono"><Icon icon={Play} size={12} />{m.duration ? clock(m.duration) : "Clip"}</span>
-        </Thumb>
-      </span>
-    );
-  }
-  return (
-    <span className="iso-spec__dip" aria-hidden="true">
-      <Thumb src={m.before} label="In" empty={bringOf(t)[0]?.icon} />
-      <Icon icon={ChevronRight} size={16} className="iso-spec__arrow" />
-      {/* Small in→out pairs have no hover split (Harold). The In thumb already shows the before. */}
-      <Thumb src={m.after} label="Out" />
-    </span>
-  );
-}
-
-// The spec card: in and out, what it does, what you bring, and the numbers. The whole card opens the
-// Tool page. "Use tool" opens the editor.
+// The spec card: the tool's logo, what it does, what you bring, who made it and the numbers. The whole
+// card opens the Tool page (focus ring for keyboard only). The editor is reached from the Tool page.
 export function ToolCard({ tool, from }) {
-  const [hover, setHover] = useState(false);
   const st = toolStats(tool);
   const bring = bringOf(tool);
+  const cat = catsOf(tool)[0];
   return (
-    <article className="iso-spec" onPointerEnter={(e) => e.pointerType === "mouse" && setHover(true)} onPointerLeave={() => setHover(false)}>
-      <Diptych t={tool} hover={hover} />
+    <article className="iso-spec">
+      <ToolLogo tool={tool} size={56} className="iso-spec__logo" />
       <div className="iso-spec__head">
         <h3 className="iso-spec__name"><a className="iso-spec__link" href={toolHref(tool, from)}>{tool.name}</a></h3>
-        <span className="iso-spec__type"><ToolGlyph type={tool.type} size={14} />{TYPE_BY_ID[tool.type].single}</span>
+        <span className="iso-spec__type"><ToolGlyph type={tool.type} size={14} />{TYPE_BY_ID[tool.type].single}{cat && <> · {cat.label}</>}</span>
         <p className="iso-spec__line" title={oneLiner(tool)}>{oneLiner(tool)}</p>
       </div>
       <ul className="iso-spec__bring" aria-label="You bring">
-        {bring.map((b) => <li key={b.label}><Icon icon={b.icon} size={14} />{b.label}</li>)}
+        {bring.map((b) => <li key={b.label} title={b.label}><Icon icon={b.icon} size={14} /><span>{b.label}</span></li>)}
       </ul>
       <footer className="iso-spec__foot">
-        <span className="iso-spec__stats ds-mono">{tool.ratingCount ? <Rating value={tool.rating} /> : <span className="iso-spec__new">New</span>} · {st.usedIn.toLocaleString("en-US")} uses · {tool.cost} cr · {TIME[tool.type]}</span>
-        <a className="iso-spec__by" href={`#/${tool.creatorHandle}`} title={tool.creatorHandle} aria-label={`Tool creator ${tool.creatorHandle}`}><Avatar name={tool.creator} handle={tool.creatorHandle} size={24} /></a>
-        <a className="iso-spec__use" href={editHref(tool, from)} aria-label={`Use ${tool.name}`}>Use tool<Icon icon={ChevronRight} size={14} /></a>
+        <CreatedBy tool={tool} />
+        <span className="iso-spec__stats ds-mono">{tool.ratingCount ? <Rating value={tool.rating} /> : <span className="iso-spec__new">New</span>}<i className="iso-spec__dot" aria-hidden="true">·</i>{compactN(st.usedIn)} uses<i className="iso-spec__dot" aria-hidden="true">·</i>{tool.cost} cr</span>
       </footer>
     </article>
   );
@@ -170,7 +131,7 @@ function Workflows({ inSheet }) {
                   {i > 0 && <li className="iso-flow__arrow" aria-hidden="true"><Icon icon={ChevronRight} size={16} className="iso-flow__chev" /><Icon icon={ChevronDown} size={16} className="iso-flow__chevdown" /></li>}
                   <li className="iso-flow__cell">
                     <a className="iso-flow__step" href={toolHref(t)} title={t.name}>
-                      <span className="iso-flow__ic"><ToolGlyph type={t.type} size={16} /></span>
+                      <ToolLogo tool={t} size={24} className="iso-flow__ic" />
                       <span className="iso-flow__txt"><span className="iso-flow__name">{t.name}</span><span className="iso-flow__cr ds-mono">{t.cost} cr</span></span>
                     </a>
                   </li>
@@ -280,7 +241,7 @@ function AskField({ onWords }) {
                 <div className="iso-askpop__head"><p className="iso-askpop__why">{reply.reason}</p><button type="button" className="iso-textbtn" onClick={clear}>Clear</button></div>
                 {reply.picks.length > 0 && (
                   <Suggestions>
-                    {reply.picks.map((t) => <Suggestion key={t.id} suggestion={t.name} href={toolHref(t)}><ToolGlyph type={t.type} />{t.name}</Suggestion>)}
+                    {reply.picks.map((t) => <Suggestion key={t.id} suggestion={t.name} href={toolHref(t)}><ToolLogo tool={t} size={20} />{t.name}<span className="iso-askpop__by">by {t.creator}</span></Suggestion>)}
                   </Suggestions>
                 )}
               </>

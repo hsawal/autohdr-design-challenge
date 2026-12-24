@@ -1627,15 +1627,8 @@ a.iso-lbname:hover, .iso-lbhero__name a:hover { text-decoration: underline; }
 .iso-spec__bring li svg { color: var(--text-3); }
 .iso-spec__foot { grid-area: foot; position: relative; display: flex; align-items: center; gap: 8px; min-width: 0; height: 24px; }
 .iso-spec__stats { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; color: var(--text-2); }
-.iso-spec__by { position: relative; z-index: 2; flex: none; display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; }
-.iso-spec__by:hover .iso-ava { box-shadow: 0 0 0 2px rgb(255 255 255 / 40%); }
 /* Ghost "Use tool" sits over the footer's right end. Hover or focus on desktop; always on touch. */
-.iso-spec__use { position: absolute; right: -4px; top: 50%; z-index: 3; display: inline-flex; align-items: center; gap: 2px; height: 32px; padding: 0 8px 0 12px; border-radius: 10px; background: #1f1f1f; border: 1px solid var(--line-strong); color: var(--text); font-size: 13px; font-weight: 500; text-decoration: none; transform: translateY(-50%); opacity: 0; pointer-events: none; transition: opacity 150ms ease-out; }
-.iso-spec:hover .iso-spec__use, .iso-spec__use:focus-visible { opacity: 1; pointer-events: auto; }
-.iso-spec__use:hover { border-color: var(--text-2); }
-.iso-spec__use:focus-visible { outline: 2px solid var(--mint-50); outline-offset: 2px; }
 @media (hover: none) {
-  .iso-spec__use { position: static; transform: none; opacity: 1; pointer-events: auto; height: 44px; margin-right: -4px; }
 }
 
 /* Workflows */
@@ -1669,7 +1662,7 @@ a.iso-lbname:hover, .iso-lbhero__name a:hover { text-decoration: underline; }
   .iso-flows__list { scroll-padding-inline: 16px; }
   .iso-flow { flex: 0 0 86%; }
 }
-@media (prefers-reduced-motion: reduce) { .iso-spec, .iso-spec__use, .iso-job { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .iso-spec, .iso-job { transition: none; } }
 /* 44px targets on phones: the Ask field input and the tool page's creator link */
 @media (max-width: 599px) { .iso-askfield__box { height: 46px; } .iso-app .iso-credit__who { min-height: 44px; } }
 @media (pointer: coarse), (max-width: 599px) { .iso-bench__seg { height: 52px; } }
@@ -2149,18 +2142,12 @@ html[data-modality="pointer"] .iso-cpane__close:focus-visible { outline: none; }
 .iso-tcrow { --th: 56px; position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; column-gap: 16px; padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: rgb(255 255 255 / 4%); transition: border-color 150ms ease-out; min-width: 0; }
 .iso-tcrow:hover, .iso-tcrow:focus-within { border-color: var(--line-strong); }
 .iso-tcrow:has(.iso-spec__link:focus-visible) { outline: 2px solid var(--mint-50); outline-offset: 2px; }
-.iso-tcrow__pair { display: flex; align-self: start; }
-.iso-tcrow__pair .iso-spec__dip { height: auto; }
-.iso-tcrow__pair--sm { --th: 48px; }
 .iso-tcrow__body { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; min-width: 0; }
 .iso-tcrow__top { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 0; max-width: 100%; min-width: 0; }
 .iso-tcrow__name { min-width: 0; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 16px; font-weight: 500; line-height: 20px; color: var(--text); }
 .iso-tcrow__bring { margin-top: 2px; flex-wrap: wrap; }
 .iso-tcrow__stats { display: flex; flex-wrap: wrap; gap: 0 6px; margin: 2px 0 0; font-size: 12px; line-height: 18px; color: var(--text-2); }
 .iso-tcrow__stats span { white-space: nowrap; }
-.iso-app .iso-tcrow__use { position: relative; z-index: 2; display: inline-flex; align-items: center; gap: 2px; height: 44px; padding: 0 8px 0 12px; border-radius: 10px; border: 1px solid var(--line-strong); color: var(--text); font-size: 13px; font-weight: 500; white-space: nowrap; transition: border-color 150ms ease-out; }
-.iso-app .iso-tcrow__use:hover { border-color: var(--text-2); }
-.iso-app .iso-tcrow__use:focus-visible { outline: 2px solid var(--mint-50); outline-offset: 2px; }
 
 /* #1: creator 40%, their tools 60% */
 .iso-tchero { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 32px; padding: 32px; border: 1px solid var(--line); border-radius: 20px; background: rgb(255 255 255 / 4%); }
@@ -2227,7 +2214,6 @@ html[data-modality="pointer"] .iso-cpane__close:focus-visible { outline: none; }
 }
 @media (max-width: 699px) {
   .iso-tcrow { grid-template-columns: auto minmax(0, 1fr); row-gap: 8px; column-gap: 12px; }
-  .iso-app .iso-tcrow__use { grid-column: 1 / -1; justify-self: end; }
 }
 @media (max-width: 599px) {
   .iso-tchero { padding: 16px; gap: 20px; border-radius: 16px; }
@@ -2237,7 +2223,7 @@ html[data-modality="pointer"] .iso-cpane__close:focus-visible { outline: none; }
   .iso-tcrun, .iso-tccard { padding: 12px; }
   .iso-tcstrip { gap: 12px; }
 }
-@media (prefers-reduced-motion: reduce) { .iso-tcrow, .iso-app .iso-tcrow__use, .iso-app .iso-tcquote, .iso-app .iso-tccard__tool { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .iso-tcrow, .iso-app .iso-tcquote, .iso-app .iso-tccard__tool { transition: none; } }
 .iso-app .iso-tchero__more { display: inline-flex !important; flex-direction: row !important; align-items: center; gap: 2px; white-space: nowrap; }
 .iso-tccard__foot { white-space: normal; overflow: visible; line-height: 18px; }
 @media (max-width: 599px) {
@@ -2417,9 +2403,6 @@ a.iso-toolchip.iso-toolchip svg { flex: none; width: 16px; height: 16px; }
 .iso-act-sheet .iso-act__scroll { padding: 4px 0 8px; }
 .iso-act-sheet .iso-act__foot { padding-bottom: max(8px, env(safe-area-inset-bottom)); }
 /* The page */
-.iso-actpage { max-width: 720px; margin-inline: auto; display: flex; flex-direction: column; gap: 16px; }
-.iso-actpage__head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
-.iso-actpage .iso-actrow__kind, .iso-actpage .iso-actrow__stack > * { box-shadow: 0 0 0 2px #000; }
 .iso-actstrip .iso-actlist { margin-top: 8px; }
 /* Opened from Activity: the comment it points to */
 .iso-cmt[data-focus] { background: rgb(255 255 255 / 6%); border-radius: 10px; transition: background-color 600ms ease-out; }
@@ -2586,11 +2569,6 @@ a.iso-toolchip.iso-toolchip svg { flex: none; width: 16px; height: 16px; }
 .iso-wch__rules summary::-webkit-details-marker { display: none; }
 .iso-wch__rules[open] summary svg { transform: rotate(180deg); }
 .iso-wch__rules ul { margin: 0; padding: 0 16px 16px 40px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: var(--text-2); }
-.iso-wch__top5 { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
-.iso-app .iso-wch__t5 { display: flex; flex-direction: column; gap: 6px; color: var(--text-2); font-size: 13px; }
-.iso-wch__t5img { position: relative; aspect-ratio: 3 / 2; border-radius: 12px; overflow: hidden; }
-.iso-wch__t5n { position: absolute; left: 8px; top: 8px; z-index: 2; padding: 0 6px; border-radius: 6px; background: rgb(0 0 0 / 60%); font-size: 12px; color: var(--text); }
-.iso-wch__t5who { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .iso-wch__past { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
 .iso-wch__pastbtn { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 64px; padding: 8px 12px 8px 8px; border: 1px solid var(--line); border-radius: 14px; background: rgb(255 255 255 / 4%); color: var(--text); font: inherit; text-align: left; cursor: pointer; transition: border-color 150ms ease-out; }
 .iso-wch__pastbtn:hover { border-color: var(--line-strong); }
@@ -2611,14 +2589,11 @@ a.iso-toolchip.iso-toolchip svg { flex: none; width: 16px; height: 16px; }
 .iso-chres__who b { font-weight: 500; font-size: 14px; }
 .iso-chres__who > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .iso-chres__prize { font-size: 12px; color: var(--text-2); }
-@media (max-width: 1099px) { .iso-wch__top5 { grid-template-columns: repeat(3, minmax(0, 1fr)); } .iso-wch__top5 li:nth-child(n+4) { display: none; } }
 @media (max-width: 839px) { .iso-wch__pair, .iso-wch__prizes { grid-template-columns: minmax(0, 1fr); } .iso-wch__stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 599px) {
   .iso-wch__head { padding: 16px; border-radius: 16px; }
   .iso-wch__title { font-size: 36px; }
   .iso-wch__head .iso-wch__acts > .ds-btn--primary { display: none; }
-  .iso-wch__top5 { display: flex; overflow-x: auto; scrollbar-width: none; margin: 0 -16px; padding: 0 16px; }
-  .iso-wch__top5 li, .iso-wch__top5 li:nth-child(n+4) { display: block; flex: 0 0 60%; }
   .iso-wch__bar { position: sticky; bottom: calc(var(--tabs-h) + 8px); z-index: 20; display: flex; padding: 8px; margin: 0 -8px; border-radius: 16px; background: rgb(0 0 0 / 80%); }
   .iso-wch__bar .ds-btn { flex: 1; justify-content: center; }
   .iso-chres li { grid-template-columns: 28px 64px minmax(0, 1fr); }
@@ -2762,12 +2737,8 @@ a.iso-toolchip.iso-toolchip svg { flex: none; width: 16px; height: 16px; }
 /* Leaderboard period row on phones: "Resets Jan 1", a chip-style period picker (36px shape, 44px hit,
    14px icon, 13px text) and a 36px ghost info button (44px hit), all on one line. */
 @media (max-width: 599px) {
-  .iso-lbbar__period { align-self: stretch; justify-content: flex-end; gap: 4px; }
+  .iso-lbbar__period { align-self: stretch; justify-content: flex-end; }
   .iso-lbbar__meta { margin-right: 4px; }
-  .iso-lbbar__pick.ds-picker__trigger { position: relative; isolation: isolate; height: 44px; gap: 6px; padding: 0 12px; border: 0; background: none; font-size: 13px; }
-  .iso-lbbar__pick.ds-picker__trigger::before { content: ""; position: absolute; inset: 4px 0; z-index: -1; border: 1px solid var(--line-strong); border-radius: 999px; background: rgb(255 255 255 / 7%); transition: background-color 150ms ease-out; }
-  .iso-lbbar__pick.ds-picker__trigger:hover::before { background: rgb(255 255 255 / 11%); }
-  .iso-lbbar__pick.ds-picker__trigger[aria-expanded="true"]::before { border-color: var(--mint-50); }
   .iso-lbbar__pick.ds-picker__trigger svg { width: 14px; height: 14px; }
   .iso-lbbar__period .iso-lbinfo__btn { position: relative; width: 44px; height: 44px; border: 0; background: none; }
   .iso-lbbar__period .iso-lbinfo__btn svg { width: 18px; height: 18px; }
@@ -2953,14 +2924,14 @@ h1, h2, h3, .iso-h1, .iso-h2, .iso-h3 { text-wrap: balance; }
    phones, with search). The scroller fills the rest. Each post is shorter than the scroller by
    --peek, so it snaps directly under the tabs with the next post peeking at the bottom.
    ===================================================================== */
-.iso-feed__main { display: flex; flex-direction: column; --bar: 80px; --peek: 64px; }
+.iso-feed__main { display: flex; flex-direction: column; --bar: 80px; --peek: 96px; }
 .iso-feed__top { position: relative; top: auto; left: auto; right: auto; flex: none; height: var(--bar); z-index: 12; background: var(--bg, #000); pointer-events: auto; }
 .iso-feed__top .iso-feedtabs { top: 12px; }
 .iso-feed__main > .iso-feedscroll { flex: 1 1 auto; height: auto; min-height: 0; }
 .iso-post { height: calc(100% - var(--peek)); padding-top: 0; box-sizing: border-box; }
 .iso-post--empty { height: 100%; }
 @media (max-width: 599px) {
-  .iso-feed__main { --bar: 56px; --peek: 40px; }
+  .iso-feed__main { --bar: 56px; --peek: 64px; }
   .iso-feed__top .iso-feedtabs, .iso-feed__top .iso-feed__search { top: 6px; }
   .iso-post { height: auto; min-height: calc(100% - var(--peek)); padding-top: 0; }
   .iso-post--card { min-height: calc(100% - var(--peek)); padding-top: 16px; }
@@ -2969,3 +2940,99 @@ h1, h2, h3, .iso-h1, .iso-h2, .iso-h3 { text-wrap: balance; }
 /* Media caps with the bar and the peek: the caption and rail still fit above the peek. */
 @media (min-width: 600px) { .iso-post__col { width: min(100%, 920px, calc((100dvh - var(--bar, 80px) - var(--peek, 64px) - 236px) * var(--ratio, 1.5))); } }
 @media (max-width: 599px) { .iso-post__media { width: min(100%, calc((100dvh - var(--tabs-h, 64px) - var(--bar, 56px) - var(--peek, 40px) - var(--below, 248px)) * var(--ratio, 1.5))); } }
+
+/* Location meta (pin + place) everywhere: one line, pin centered on the text, long names truncate. */
+.iso-locmeta.iso-locmeta { display: inline-flex; align-items: center; gap: 4px; max-width: 100%; min-width: 0; margin: 0; white-space: nowrap; line-height: 20px; vertical-align: middle; }
+.iso-locmeta > svg { display: block; flex: none; width: 14px; height: 14px; margin: 0 !important; color: var(--text-3); }
+.iso-locmeta > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+p.iso-locmeta { display: flex; }
+
+/* Peek: the next post shows dimmed under the current one; clicking it advances. At the end of the
+   feed a "caught up" line fills the peek instead. Reduced motion: no fade, the peek is static. */
+.iso-feedscroll > [data-index] { transition: opacity 200ms ease-out; }
+.iso-feedscroll:has(> [data-current]) > [data-index]:not([data-current]) { opacity: 0.5; cursor: pointer; }
+@media (prefers-reduced-motion: reduce) { .iso-feedscroll > [data-index] { transition: none; } }
+.iso-feedend { display: flex; align-items: center; justify-content: center; gap: 8px; height: var(--peek); margin: 0; font-size: 14px; color: var(--text-3); scroll-snap-align: end; }
+.iso-feedend a { display: inline-flex; align-items: center; gap: 2px; min-height: 44px; color: var(--accent); }
+.iso-feedend a:hover { color: var(--mint-hi, #96effe); }
+
+/* =====================================================================
+   Tool logos and the tool card (Harold, Dec 23). The card is one link (the name's ::after covers it),
+   with the logo on the left and, on the right: name, type and category chip, one line, You bring,
+   then "Created by" and the numbers. About 168px tall. 3 columns at 1200px and up, 2 from 600px,
+   1 on phones. Hover only brightens the border.
+   ===================================================================== */
+.iso-tlogo { display: block; flex: none; }
+.iso-spec.iso-spec { grid-template-columns: 56px minmax(0, 1fr); grid-template-areas: "logo head" "logo bring" "foot foot"; grid-template-rows: auto auto 1fr; column-gap: 16px; row-gap: 8px; height: 168px; padding: 16px; box-sizing: border-box; }
+.iso-spec__logo { grid-area: logo; align-self: start; }
+.iso-spec__foot.iso-spec__foot { align-self: end; justify-content: space-between; gap: 12px; height: 24px; }
+.iso-spec__foot .iso-spec__stats { flex: 0 1 auto; text-align: right; }
+.iso-createdby { position: relative; z-index: 2; display: inline-flex; align-items: center; gap: 6px; min-width: 0; min-height: 24px; font-size: 12px; color: var(--text-3); text-decoration: none; }
+.iso-createdby__lbl { flex: none; }
+.iso-createdby .iso-ava { flex: none; }
+.iso-createdby__name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--text-2); }
+.iso-createdby:hover .iso-createdby__name { color: var(--text); }
+.iso-createdby:focus-visible { outline: 2px solid var(--mint-50); outline-offset: 2px; border-radius: 6px; }
+@media (hover: none), (pointer: coarse) { .iso-createdby::after { content: ""; position: absolute; inset: -10px -4px; } }
+.iso-specgrid.iso-specgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1199px) { .iso-specgrid.iso-specgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 599px) { .iso-specgrid.iso-specgrid { grid-template-columns: minmax(0, 1fr); } .iso-spec.iso-spec { height: auto; min-height: 168px; } }
+.iso-flow__ic.iso-tlogo { width: 24px; height: 24px; border: 0; border-radius: 0; }
+.iso-askpop__by { margin-left: 6px; font-size: 12px; color: var(--text-3); }
+
+/* Tools 1200 to 1599px: the categories become the chip row (as under 1200px) so the 3 card columns
+   are wide enough for "Created by" and the numbers on one line. The side rail returns at 1600px. */
+@media (min-width: 1200px) and (max-width: 1599px) {
+  .iso-bench__body { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .iso-jobs { margin: 0 -32px; padding: 0 32px; overflow-x: auto; scrollbar-width: none; }
+  .iso-jobs::-webkit-scrollbar { display: none; }
+  .iso-jobs ul { flex-direction: row; gap: 8px; width: max-content; }
+  .iso-job { grid-template-columns: auto auto auto; width: auto; min-height: 40px; padding: 0 14px; border: 1px solid var(--line-strong); border-radius: 999px; }
+  .iso-job[data-on] { border-color: var(--accent); }
+  .iso-jobs { --sticky-top: 0px; position: sticky; top: var(--sticky-top); z-index: 20; padding-block: 8px; border-bottom: 1px solid transparent; transition: background-color 150ms ease-out, border-color 150ms ease-out; }
+  .iso-jobs[data-stuck] { background: rgb(0 0 0 / 72%); -webkit-backdrop-filter: blur(24px) saturate(1.3); backdrop-filter: blur(24px) saturate(1.3); border-bottom-color: var(--line); }
+}
+.iso-spec__dot { margin: 0 4px; font-style: normal; color: var(--text-3); }
+.iso-spec__foot.iso-spec__foot { gap: 8px; }
+.iso-createdby { gap: 4px; }
+@media (max-width: 1199px) { .iso-spec.iso-spec { padding: 12px; column-gap: 12px; } }
+/* Narrow cards (content under 320px): the avatar and full name carry "Created by" (kept in the aria-label). */
+.iso-spec.iso-spec { container-type: inline-size; }
+@container (max-width: 319px) { .iso-spec .iso-createdby__lbl { display: none; } }
+
+/* Tool creators rows and grid cards: the tool's 40px logo leads; no Use tool link (the row opens the Tool page). */
+.iso-tcrow.iso-tcrow { grid-template-columns: 40px minmax(0, 1fr); }
+.iso-tcrow__logo { align-self: start; }
+.iso-tccard__tool .iso-tcrow__logo { flex: none; }
+.iso-toolchip__logo { flex: none; }
+.iso-actrow__logo { flex: none; position: relative; z-index: 2; }
+.iso-edtop__logo { flex: none; }
+@media (max-width: 599px) { .iso-edtop__logo { display: none; } }
+.iso-tool__logo { margin-bottom: 8px; }
+.iso-typelabel .iso-tlogo { flex: none; }
+.iso-ct__logo { display: flex; align-items: center; gap: 12px; margin-top: 12px; }
+.iso-ct__logotext { flex: 1; min-width: 0; font-size: 13px; color: var(--text-3); }
+
+/* Leaderboard period row at every width: "Resets Jan 1", the period picker and the info button on one
+   flex row, 8px apart. The picker draws one flat border (its own); on phones it is a 36px pill with a
+   transparent 44px tap area that draws nothing. */
+.iso-lbbar__period.iso-lbbar__period { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; min-width: 0; }
+.iso-lbbar__period > * { flex: none; }
+.iso-lbbar__meta { margin: 0 !important; }
+.iso-lbbar__pick.ds-picker__trigger::before { content: none !important; }
+@media (max-width: 599px) {
+  .iso-lbbar__pick.ds-picker__trigger { position: relative; height: 36px; gap: 6px; padding: 0 12px; border: 1px solid var(--line-strong); border-radius: 999px; background: rgb(255 255 255 / 7%); font-size: 13px; }
+  .iso-lbbar__pick.ds-picker__trigger:hover { background: rgb(255 255 255 / 11%); }
+  .iso-lbbar__pick.ds-picker__trigger[aria-expanded="true"] { border-color: var(--mint-50); }
+  .iso-lbbar__pick.ds-picker__trigger::after { content: ""; position: absolute; inset: -4px 0; }
+}
+
+/* "See all activity" opens the popover or sheet: a text link styled button. */
+.iso-actstrip__all { display: inline-flex; align-items: center; gap: 2px; min-height: 44px; padding: 0; border: 0; background: none; font: inherit; font-weight: 500; cursor: pointer; }
+.iso-act__foot .iso-act__markall { min-height: 44px; }
+/* You bring chips never cut mid-word: later chips shrink with an ellipsis, the first stays whole. */
+.iso-spec .iso-spec__bring li { flex: 0 1 auto; min-width: 0; max-width: 100%; }
+.iso-spec .iso-spec__bring li:first-child { flex: none; }
+.iso-spec .iso-spec__bring li > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.iso-spec .iso-spec__bring li > svg { flex: none; }
+@media (max-width: 599px) { .iso-createdby::after { content: ""; position: absolute; inset: -10px -4px; } }

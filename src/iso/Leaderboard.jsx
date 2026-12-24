@@ -9,7 +9,8 @@ import { FitImg } from "./media";
 import { ArrowDown, ArrowUp, Calendar, Camera, ChevronRight, Crown, Flame, Info, MapPin, Sprout, Swords, Timer, Trophy, Wrench } from "lucide-react";
 import { ToolGlyph } from "@/shared/design";
 import { TYPE_BY_ID, ago, editHref, oneLiner, toolHref } from "./data";
-import { Diptych as SpecPair, bringOf } from "./Tools";
+import { bringOf } from "./Tools";
+import { ToolLogo } from "./toolLogos";
 import { RatingBars } from "./ToolPage";
 import { postHref } from "./Cards";
 import { Rating, Stars } from "./ui";
@@ -122,7 +123,7 @@ function Hero({ r, board, period }) {
           <h2 className="iso-lbhero__name"><Who r={r} /></h2>
           <p className="iso-lbhero__handle">{r.handle}</p>
           <FeaturedBadges handle={r.handle} className="iso-lbbadges" />
-          {metaOf(r, board) && <p className="iso-lbmeta">{board === "rising" ? <Icon icon={Sprout} size={16} /> : <Icon icon={MapPin} size={16} />}{metaOf(r, board)}</p>}
+          {metaOf(r, board) && <p className="iso-lbmeta iso-locmeta" title={metaOf(r, board)}>{board === "rising" ? <Icon icon={Sprout} size={16} /> : <Icon icon={MapPin} size={16} />}<span>{metaOf(r, board)}</span></p>}
         </div>
         {tagsOf(r, board).length > 0 && <ul className="iso-lbtags" aria-label={board === "tools" ? "Makes" : "Shoots"}>{tagsOf(r, board).map((t) => <li key={t}>{t}</li>)}</ul>}
         <p className="iso-lbhero__pts"><span className="ds-mono">{pts(r.score)}</span> points</p>
@@ -146,7 +147,7 @@ function Runner({ r, board, period }) {
         <h3 className="iso-lbname"><Who r={r} /></h3>
         <p className="iso-lbhandle">{r.handle}</p>
         <FeaturedBadges handle={r.handle} className="iso-lbbadges" />
-        {metaOf(r, board) && <p className="iso-lbmeta">{board === "rising" ? <Icon icon={Sprout} size={16} /> : <Icon icon={MapPin} size={16} />}<span>{metaOf(r, board)}</span></p>}
+        {metaOf(r, board) && <p className="iso-lbmeta iso-locmeta" title={metaOf(r, board)}>{board === "rising" ? <Icon icon={Sprout} size={16} /> : <Icon icon={MapPin} size={16} />}<span>{metaOf(r, board)}</span></p>}
         <p className="iso-lbpts"><span className="ds-mono">{pts(r.score)}</span> points</p>
         <FollowBtn handle={r.handle} size="sm" />
       </div>
@@ -166,7 +167,7 @@ function GridCard({ r, board, period }) {
       <div className="iso-lbcard__body">
         <p className="iso-lbcard__who"><Who r={r} className="iso-lbname" /><span className="iso-lbhandle">{r.handle}</span>{r.me && <span className="iso-you">You</span>}</p>
         <FeaturedBadges handle={r.handle} className="iso-lbbadges" />
-        {metaOf(r, board) && <p className="iso-lbmeta">{board === "rising" ? <Icon icon={Sprout} size={16} /> : <Icon icon={MapPin} size={16} />}<span>{metaOf(r, board)}</span></p>}
+        {metaOf(r, board) && <p className="iso-lbmeta iso-locmeta" title={metaOf(r, board)}>{board === "rising" ? <Icon icon={Sprout} size={16} /> : <Icon icon={MapPin} size={16} />}<span>{metaOf(r, board)}</span></p>}
         {tags.length > 0 && <ul className="iso-lbtags">{tags.map((t) => <li key={t}>{t}</li>)}</ul>}
       </div>
       <footer className="iso-lbcard__foot"><span className="iso-lbpts"><span className="ds-mono">{pts(r.score)}</span> points</span><Move m={moveOf(r)} /><FollowBtn handle={r.handle} size="sm" /></footer>
@@ -180,7 +181,7 @@ function ListRow({ r, board }) {
     <li className="iso-lbrow" data-me={r.me || undefined} data-me-anchor={r.me || undefined} tabIndex={r.me ? -1 : undefined}>
       <span className="iso-lbrow__rank ds-mono">#{r.rank}</span>
       <Avatar name={r.name} handle={r.handle} size={32} />
-      <span className="iso-lbrow__who"><Who r={r} className="iso-lbname" />{r.me && <span className="iso-you">You</span>}<span className="iso-lbrow__meta">{metaOf(r, board)}</span></span>
+      <span className="iso-lbrow__who"><Who r={r} className="iso-lbname" />{r.me && <span className="iso-you">You</span>}<span className="iso-lbrow__meta iso-locmeta" title={metaOf(r, board)}>{board === "rising" ? <Icon icon={Sprout} size={14} /> : <Icon icon={MapPin} size={14} />}<span>{metaOf(r, board)}</span></span></span>
       <span className="iso-lbpts"><span className="ds-mono">{pts(r.score)}</span><span className="iso-lbrow__unit"> points</span></span>
       <Move m={moveOf(r)} />
     </li>
@@ -209,13 +210,14 @@ function Pulse({ x }) {
   if (x.usesToday >= 10) return <span className="iso-tcpulse">Used {x.usesToday} times today</span>;
   return null;
 }
-// One tool as a compact spec row. The name opens the Tool page (the whole row is the target); "Use tool" opens the editor.
+// One tool as a compact spec row with its logo. The whole row opens the Tool page. Rows sit inside a
+// creator's own card, so they carry no "Created by" line.
 function SpecRow({ x, bring = true, pulse = true }) {
   const t = x.tool;
   const chips = bring ? bringOf(t) : [];
   return (
     <li className="iso-tcrow">
-      <span className="iso-tcrow__pair"><SpecPair t={t} /></span>
+      <ToolLogo tool={t} size={40} className="iso-tcrow__logo" />
       <div className="iso-tcrow__body">
         <p className="iso-tcrow__top">
           <a className="iso-spec__link iso-tcrow__name" href={toolHref(t, "leaderboard")}>{t.name}</a>
@@ -231,7 +233,6 @@ function SpecRow({ x, bring = true, pulse = true }) {
           <i aria-hidden="true">·</i><span>{t.cost} {plural(t.cost, "credit", "credits")}</span>
         </p>
       </div>
-      <a className="iso-tcrow__use" href={editHref(t, "leaderboard")} aria-label={`Use ${t.name}`}>Use tool<Icon icon={ChevronRight} size={14} /></a>
     </li>
   );
 }
@@ -337,7 +338,7 @@ function ToolGridCard({ r, rows }) {
         <Move m={moveOf(r)} />
       </header>
       <a className="iso-tccard__tool" href={toolHref(t, "leaderboard")}>
-        <span className="iso-tcrow__pair iso-tcrow__pair--sm"><SpecPair t={t} /></span>
+        <ToolLogo tool={t} size={40} className="iso-tcrow__logo" />
         <span className="iso-tccard__tname"><b>{t.name}</b><span>Top tool · <Rating value={t.rating} /></span></span>
         <Icon icon={ChevronRight} size={16} className="iso-tccard__chev" />
       </a>

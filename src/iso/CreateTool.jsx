@@ -1,5 +1,6 @@
+import { ToolLogo } from "./toolLogos";
 import React, { useEffect, useMemo, useState } from "react";
-import { Check, Minus, Plus, X } from "lucide-react";
+import { Check, Minus, Plus, Shuffle, X } from "lucide-react";
 import { DsButton, Icon, ToolGlyph, useToast } from "@/shared/design";
 import { cn } from "@/shared/utils/cn";
 import { CLOCK, ME, TYPES, TYPE_BY_ID, makeCreatedTool, registerTool, slug, toolHref } from "./data";
@@ -28,6 +29,7 @@ export function CreateToolPage() {
   const [cat, setCat] = useState(CATEGORIES["photo-presets"][0].id);
   const [cost, setCost] = useState(2);
   const [blurb, setBlurb] = useState("");
+  const [seed, setSeed] = useState(0); // Shuffle reseeds the logo accent
   const [ask, setAsk] = useState(null);
   const ex = pairs.find((g) => g.id === pick) || null;
   const catDef = CATEGORIES[type].find((c) => c.id === cat) || CATEGORIES[type][0];
@@ -42,11 +44,11 @@ export function CreateToolPage() {
   const id = `my-${slug(name || "new-tool")}-${(ME.handle.length + inputs.length + cost).toString(36)}`;
   const draft = makeCreatedTool({
     id, type, name: name || "Your tool name", blurb: blurb || "What your tool does, in one line.", creator: ME.name, creatorHandle: ME.handle, cost,
-    categories: [catDef.tags[0]], before: ex?.before, after: ex?.src, inputs, publishedAt: CLOCK,
+    categories: [catDef.tags[0]], categoryId: catDef.id, logoSeed: seed, before: ex?.before, after: ex?.src, inputs, publishedAt: CLOCK,
   });
   const ready = [inputs.every((i) => i.name.trim()), Boolean(ex), name.trim().length >= 2 && blurb.trim().length >= 8];
   const publish = () => {
-    const d = { id, type, name: name.trim(), blurb: blurb.trim(), creator: ME.name, creatorHandle: ME.handle, cost, categories: [catDef.tags[0]], before: ex.before, after: ex.src, inputs, publishedAt: CLOCK - 60000 };
+    const d = { id, type, name: name.trim(), blurb: blurb.trim(), creator: ME.name, creatorHandle: ME.handle, cost, categories: [catDef.tags[0]], categoryId: catDef.id, logoSeed: seed, before: ex.before, after: ex.src, inputs, publishedAt: CLOCK - 60000 };
     registerTool(d);
     actions.createTool(d);
     setLeaveGuard(null);
@@ -139,6 +141,11 @@ export function CreateToolPage() {
           <p className="iso-pub3__label">How it shows in Tools</p>
           <ToolCard tool={draft} />
           <p className="iso-ct__meta"><ToolGlyph type={type} size={14} />{TYPE_BY_ID[type].single} · {catDef.label}</p>
+          <div className="iso-ct__logo">
+            <ToolLogo tool={draft} size={56} />
+            <span className="iso-ct__logotext">The logo comes from the type, category and name.</span>
+            <DsButton variant="secondary" onClick={() => setSeed((n) => n + 1)} aria-label="Shuffle the logo color"><Icon icon={Shuffle} size={16} />Shuffle</DsButton>
+          </div>
         </aside>
       </div>
     </div>

@@ -1,10 +1,11 @@
-import React, { useMemo, useRef, useState } from "react";
+import { ToolLogo } from "./toolLogos";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Bell, BriefcaseBusiness, ChevronRight, Heart, MessageCircle, Repeat2, Send, Star, Timer, Trophy, UserPlus, Wrench, X } from "lucide-react";
 import { FloatingFocusManager, FloatingPortal, autoUpdate, flip, offset, shift, useDismiss, useFloating, useInteractions, useRole } from "@floating-ui/react";
 import { DsTabs, DsTabsList, DsTabsTrigger, Icon, Sheet } from "@/shared/design";
 import { useMediaQuery } from "@/shared/hooks/useMediaQuery";
 import { cn } from "@/shared/utils/cn";
-import { CLOCK, DAY, ME, ago, commentsFor, toolHref, toolStats, tools } from "./data";
+import { CLOCK, DAY, ME, ago, commentsFor, toolHref, toolStats, tools, findTool } from "./data";
 import { actions, useStore } from "./store";
 import { usePosts } from "./posts";
 import { recreationsOf } from "./Cards";
@@ -129,6 +130,7 @@ export function ActivityRow({ x, onOpen }) {
         </span>
       </span>
       {x.kind === "follow" ? <Follow handle={x.by} size="xs" className="iso-actrow__follow" label="Follow back" />
+        : x.kind === "tool" || x.kind === "toolpub" ? <ToolLogo tool={findTool(x.tool.id) || x.tool} size={40} className="iso-actrow__logo" />
         : thumb ? <img className="iso-actrow__thumb" src={thumb} alt="" loading="lazy" decoding="async" draggable="false" /> : null}
     </li>
   );
@@ -172,23 +174,32 @@ function Panel({ onClose, closeRef }) {
     <div className="iso-act">
       <header className="iso-act__head">
         <p className="iso-act__title">Activity</p>
-        <button type="button" className="iso-textbtn iso-act__markall" disabled={!unread} onClick={() => actions.readActivity(items.map((x) => x.id))}>Mark all read</button>
         {closeRef && <button ref={closeRef} type="button" className="iso-iconbtn iso-act__close" aria-label="Close activity" onClick={onClose}><Icon icon={X} /></button>}
       </header>
       <Filters value={filter} onChange={setFilter} />
       <div className="iso-act__scroll"><ActivityList items={items} filter={filter} onOpen={onClose} /></div>
-      <footer className="iso-act__foot"><a className="iso-link" href="#/activity" onClick={onClose}>See all activity<Icon icon={ChevronRight} size={16} /></a></footer>
+      <footer className="iso-act__foot"><button type="button" className="iso-textbtn iso-act__markall" disabled={!unread} onClick={() => actions.readActivity(items.map((x) => x.id))}>Mark all read</button></footer>
     </div>
   );
 }
 
 // ---------- entry point ----------
+// Activity lives only in the popover (desktop) or sheet (phones). Anything that used to link to a page
+// calls openActivity(); the bell that is on screen opens.
+export const OPEN_ACTIVITY = "iso:open-activity";
+// Deferred a tick so the click that asked for it doesn't count as a click outside the new popover.
+export function openActivity() { setTimeout(() => window.dispatchEvent(new CustomEvent(OPEN_ACTIVITY)), 0); }
 // The bell: a mint unread count, no pulse. Desktop opens a popover to the right of the sidebar, phones a sheet.
 export function ActivityBell({ className, variant = "nav" }) {
   const { unread } = useActivity();
   const desktop = useMediaQuery("(min-width: 600px)");
   const [open, setOpen] = useState(false);
   const [anchor, setAnchor] = useState(null);
+  useEffect(() => {
+    const on = () => { if (anchor && anchor.offsetParent !== null) setOpen(true); };
+    window.addEventListener(OPEN_ACTIVITY, on);
+    return () => window.removeEventListener(OPEN_ACTIVITY, on);
+  }, [anchor]);
   const label = unread ? `Activity, ${unread} unread` : "Activity";
   return (
     <>
@@ -225,22 +236,6 @@ export function ActivityPopover({ open, onOpenChange, anchor }) {
   );
 }
 
-// ---------- page ----------
-export function ActivityPage() {
-  const { items, unread } = useActivity();
-  const [filter, setFilter] = useState("all");
-  return (
-    <div className="iso-page iso-actpage">
-      <header className="iso-actpage__head">
-        <h1 className="iso-h1">Activity</h1>
-        <button type="button" className="iso-textbtn" disabled={!unread} onClick={() => actions.readActivity(items.map((x) => x.id))}>Mark all read</button>
-      </header>
-      <Filters value={filter} onChange={setFilter} />
-      <ActivityList items={items} filter={filter} />
-    </div>
-  );
-}
-
 // ---------- Gallery strip ----------
 export function ActivityStrip() {
   const { items } = useActivity();
@@ -249,7 +244,7 @@ export function ActivityStrip() {
     <section className="iso-actstrip" aria-labelledby="iso-actstrip-h">
       <div className="iso-sechead">
         <h2 id="iso-actstrip-h" className="iso-h3">Latest</h2>
-        <a className="iso-link" href="#/activity">See all activity<Icon icon={ChevronRight} size={16} /></a>
+        <button type="button" className="iso-link iso-actstrip__all" aria-haspopup="dialog" onClick={openActivity}>See all activity<Icon icon={ChevronRight} size={16} /></button>
       </div>
       <ActivityList items={items} limit={3} groups={false} />
     </section>

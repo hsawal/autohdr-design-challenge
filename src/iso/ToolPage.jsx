@@ -1,3 +1,4 @@
+import { ToolLogo } from "./toolLogos";
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { FitImg } from "./media";
 import { ArrowLeft, Camera, Check, CircleCheck, Coins, Film, Images, Layers, Repeat2, Send, ThumbsUp, X } from "lucide-react";
@@ -321,6 +322,7 @@ function ToolPageInner({ tool, route }) {
           )}
           {variantRow(members, variant, setVariant)}
           <header className="iso-tool__head">
+            <ToolLogo tool={tool} size={96} className="iso-tool__logo" />
             <p className="iso-tool__meta"><ToolGlyph type={tool.type} size={16} />{metaLine(tool, TYPE_BY_ID[tool.type].single)}</p>
             <h1 className="iso-h1">{tool.name}</h1>
             {inputModeOf(tool) && <p className="iso-spec__bring iso-tool__mode" aria-label="You bring"><span><Icon icon={Film} size={14} />{inputModeOf(tool)}</span></p>}

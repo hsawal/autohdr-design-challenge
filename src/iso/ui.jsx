@@ -3,6 +3,7 @@ import { Info, Star, Volume2, VolumeX, Sprout } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
 import { cn } from "@/shared/utils/cn";
 import { FollowButton, Icon, ToolGlyph, SplitWipe, useToast } from "@/shared/design";
+import { ToolLogo } from "./toolLogos";
 import { initials, compact, TYPE_BY_ID, avatarOf } from "./data";
 import { personByKey } from "./people";
 import { actions, useStore } from "./store";
@@ -267,7 +268,7 @@ export function ToolChip({ tool, className }) {
   if (!tool) return null;
   return (
     <a className={cn("iso-toolchip", className)} href={`#/${tool.type}/${tool.id}`} title={tool.name}>
-      <ToolGlyph type={tool.type} size={16} /><span className="iso-toolchip__label">{tool.name}</span>
+      <ToolLogo tool={tool} size={18} className="iso-toolchip__logo" /><span className="iso-toolchip__label">{tool.name}</span>
     </a>
   );
 }

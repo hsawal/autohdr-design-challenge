@@ -453,6 +453,11 @@ export function FeedPage({ route, openSearch }) {
     return () => window.removeEventListener("keydown", k);
   }, [items, active, shootIdx, setIdx]);
 
+  // The current post is full strength; the peeking neighbours are dimmed (CSS).
+  useEffect(() => {
+    scroller.current?.querySelectorAll(":scope > [data-index]").forEach((n) => n.toggleAttribute("data-current", Number(n.dataset.index) === active));
+  }, [active, items]);
+
   const current = items[active]?.card || items[active]?.ad ? null : items[active];
 
   // Center the tabs over the current post's media. Media width changes with each post's ratio,
@@ -516,7 +521,13 @@ export function FeedPage({ route, openSearch }) {
           <button type="button" className="iso-iconbtn iso-feed__search" aria-label="Search and explore" onClick={openSearch}><Icon icon={Search} /></button>
           <FeedTabs following={following} />
         </div>
-        <div className="iso-feedscroll" ref={scroller} tabIndex={-1}>
+        <div className="iso-feedscroll" ref={scroller} tabIndex={-1} onClickCapture={(e) => {
+          // The dimmed peek of the next (or previous) post: a click brings it up instead of acting on it.
+          const sec = e.target.closest?.("[data-index]");
+          if (!sec || Number(sec.dataset.index) === active) return;
+          e.preventDefault(); e.stopPropagation();
+          sec.scrollIntoView({ behavior: reduced() ? "auto" : "smooth" });
+        }}>
           {items.length === 0 && (
             <section className="iso-post iso-post--empty">
               <div className="iso-empty">
@@ -538,6 +549,7 @@ export function FeedPage({ route, openSearch }) {
               ? <PostScreen key={p.id} post={p} index={i} active={i === active} idx={Math.min(shootIdx[p.id] || 0, p.items.length - 1)} setIdx={setIdx} />
               : <section key={p.id} className="iso-post" data-index={i} aria-hidden="true" />
           ))}
+          {items.length > 0 && <p className="iso-feedend"><span>You're all caught up</span><span aria-hidden="true">·</span><a href="#/explore">Explore more<Icon icon={ChevronRight} size={16} /></a></p>}
         </div>
         </div>
         <SidePanel open={panelMode && panel && current ? { kind: panel.kind, post: current, onClose: closePanel, closeRef } : null} />

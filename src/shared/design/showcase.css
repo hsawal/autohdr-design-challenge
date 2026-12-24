@@ -71,3 +71,9 @@
 .dsx__back { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin: 0 0 8px -12px; padding: 0 12px; border-radius: 10px; color: var(--text-2, rgb(255 255 255 / 64%)); font-size: 14px; font-weight: 500; text-decoration: none; }
 .dsx__back:hover { color: var(--text, rgb(255 255 255 / 92%)); background: rgb(255 255 255 / 6%); }
 .dsx__back:focus-visible { outline: 2px solid rgb(48 212 241 / 60%); outline-offset: 2px; }
+
+.dsx-logos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 16px 12px; }
+.dsx-logos li { display: flex; flex-direction: column; align-items: center; gap: 6px; min-width: 0; text-align: center; }
+.dsx-logos__name { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; color: var(--text); }
+.dsx-logos__type { font-size: 12px; color: var(--text-3); }
+.dsx-logos__sizes { align-items: center; gap: 16px; margin-top: 16px; }

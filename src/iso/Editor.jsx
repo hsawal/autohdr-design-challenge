@@ -1,3 +1,4 @@
+import { ToolLogo } from "./toolLogos";
 import React, { Fragment, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { DndContext, KeyboardSensor, PointerSensor, TouchSensor, closestCenter, useSensor, useSensors } from "@dnd-kit/core";
@@ -397,6 +398,7 @@ function EditorInner({ tool, from, sample }) {
     <>
       <div className="iso-edtop__left">
         <button type="button" className="iso-edtop__exit" onClick={exit} aria-label="Exit editor"><Icon icon={X} size={20} /><span>Exit</span></button>
+        <ToolLogo tool={tool} size={24} className="iso-edtop__logo" />
         <span className="iso-edtop__name">{tool.name}</span>
         <span className="iso-edtop__type" title={metaLine(tool, TYPE_BY_ID[tool.type].single)}><ToolGlyph type={tool.type} size={16} />{[TYPE_BY_ID[tool.type].single, catsOf(tool)[0]?.label].filter(Boolean).join(" · ")}</span>
       </div>

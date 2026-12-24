@@ -1,7 +1,8 @@
 import { GenerateBar, InputSlot, StageSteps, TipsCard } from "@/iso/stage";
 import { Badge, BADGES } from "@/iso/badges";
 import { ActivityBell, ActivityList } from "@/iso/Activity";
-import { CLOCK } from "@/iso/data";
+import { CLOCK, tools as ALL_TOOLS, TYPE_BY_ID } from "@/iso/data";
+import { ToolLogo } from "@/iso/toolLogos";
 import React, { useEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowUpRight, Flame, Frame } from "lucide-react";
 import "./showcase.css";
@@ -90,6 +91,21 @@ function Follows() {
         <FollowButton handle="@ava.morgan" following={false} disabled />
       </div>
       <p className="dsx__code">Not following · Following · Unfollow (hover) · Small · Small following · Disabled</p>
+    </Section>
+  );
+}
+
+
+// Every tool's generated logo, plus one mark at each size.
+export function ToolLogosShowcase() {
+  return (
+    <Section id="tool-logos" title="Tool logos" note="One generated mark per tool. Shape by type (rounded square, circle, 4:3, squircle with a play notch), motif by starter category in 1.5px line work, a seeded muted accent and the initials. 56px on cards, 40px in rows, 24px in chips and the editor, 96px on the Tool page.">
+      <ul className="dsx-logos">
+        {ALL_TOOLS.map((t) => (
+          <li key={t.id}><ToolLogo tool={t} size={56} /><span className="dsx-logos__name">{t.name}</span><span className="dsx-logos__type">{TYPE_BY_ID[t.type]?.single}</span></li>
+        ))}
+      </ul>
+      <div className="dsx__row dsx-logos__sizes">{[96, 56, 40, 24, 18].map((n) => <ToolLogo key={n} tool={ALL_TOOLS[3]} size={n} title={`${ALL_TOOLS[3].name}, ${n}px`} />)}</div>
     </Section>
   );
 }
@@ -534,6 +550,7 @@ export function DesignSystem() {
         <Buttons />
         <Follows />
         <ActivityShowcase />
+        <ToolLogosShowcase />
         <Chips />
         <Slots />
         <Strip />
