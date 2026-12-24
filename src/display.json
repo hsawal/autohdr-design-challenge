@@ -1,0 +1,4997 @@
+[
+  {
+    "id": "model-iris",
+    "category": "photo",
+    "title": "Iris",
+    "author": "AutoHDR",
+    "credits": 1,
+    "rating": 4.5,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "model-iris",
+      "displayTitle": "Iris",
+      "creator": "AutoHDR",
+      "labels": [
+        "Flagship HDR"
+      ],
+      "members": [
+        {
+          "title": "Iris With Clouds",
+          "variantLabel": "With Clouds",
+          "text": "Our flagship HDR editing model",
+          "image": "./assets/images/models/raw-to-edit-cards/example-0616.jpg",
+          "beforeImage": "./assets/images/models/raw-to-edit-cards/example-0615.jpg",
+          "afterImage": "./assets/images/models/raw-to-edit-cards/example-0616.jpg",
+          "linkKey": "group-1",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-189.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-190.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-191.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-192.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-193.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-194.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-195.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-196.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-197.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-198.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-199.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-200.webp"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/photos/gallery-201.webp"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/photos/gallery-202.webp"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/photos/gallery-203.webp"
+            },
+            {
+              "id": "sample-16",
+              "image": "./assets/photos/gallery-204.webp"
+            },
+            {
+              "id": "sample-17",
+              "image": "./assets/photos/gallery-205.webp"
+            }
+          ],
+          "key": "model-iris-1",
+          "url": "#/photo-models/model-iris"
+        },
+        {
+          "title": "Iris Blue Sky",
+          "variantLabel": "Blue Sky",
+          "text": "Cloudless, blue sky replacement",
+          "image": "./assets/images/models/raw-to-edit-cards/example-0616.jpg",
+          "beforeImage": "./assets/images/models/raw-to-edit-cards/example-0615.jpg",
+          "afterImage": "./assets/images/models/raw-to-edit-cards/example-0616.jpg",
+          "linkKey": "group-2",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-329.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-330.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-331.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-332.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-333.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-334.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-335.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-336.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-337.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-338.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-339.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-340.webp"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/photos/gallery-341.webp"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/photos/gallery-342.webp"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/photos/gallery-343.webp"
+            },
+            {
+              "id": "sample-16",
+              "image": "./assets/photos/gallery-344.webp"
+            },
+            {
+              "id": "sample-17",
+              "image": "./assets/photos/gallery-345.webp"
+            },
+            {
+              "id": "sample-18",
+              "image": "./assets/photos/gallery-346.webp"
+            },
+            {
+              "id": "sample-19",
+              "image": "./assets/photos/gallery-347.webp"
+            },
+            {
+              "id": "sample-20",
+              "image": "./assets/photos/gallery-348.webp"
+            }
+          ],
+          "key": "model-iris-2",
+          "url": "#/photo-models/model-iris?variant=1"
+        },
+        {
+          "title": "Iris Original Sky",
+          "variantLabel": "Original Sky",
+          "text": "Preserves the original sky",
+          "image": "./assets/images/models/raw-to-edit-cards/example-0616.jpg",
+          "beforeImage": "./assets/images/models/raw-to-edit-cards/example-0615.jpg",
+          "afterImage": "./assets/images/models/raw-to-edit-cards/example-0616.jpg",
+          "linkKey": "group-3",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-439.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-440.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-441.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-442.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-443.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-444.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-445.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-446.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-447.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-448.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-449.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-450.webp"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/photos/gallery-451.webp"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/photos/gallery-452.webp"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/photos/gallery-453.webp"
+            },
+            {
+              "id": "sample-16",
+              "image": "./assets/photos/gallery-454.webp"
+            },
+            {
+              "id": "sample-17",
+              "image": "./assets/photos/gallery-455.webp"
+            },
+            {
+              "id": "sample-18",
+              "image": "./assets/photos/gallery-456.webp"
+            }
+          ],
+          "key": "model-iris-3",
+          "url": "#/photo-models/model-iris?variant=2"
+        },
+        {
+          "title": "Iris Fluffy Wispy Clouds",
+          "variantLabel": "Fluffy Wispy Clouds",
+          "text": "Fluffy and wispy clouds",
+          "image": "./assets/images/models/hover/example-0588.webp",
+          "beforeImage": "./assets/images/models/hover/example-0589.webp",
+          "afterImage": "./assets/images/models/hover/example-0588.webp",
+          "linkKey": "group-1",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-492.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-493.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-494.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-495.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-496.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-497.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-498.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-499.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-500.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-501.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-502.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-503.webp"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/photos/gallery-504.webp"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/photos/gallery-505.webp"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/photos/gallery-506.webp"
+            },
+            {
+              "id": "sample-16",
+              "image": "./assets/photos/gallery-507.webp"
+            },
+            {
+              "id": "sample-17",
+              "image": "./assets/photos/gallery-508.webp"
+            },
+            {
+              "id": "sample-18",
+              "image": "./assets/photos/gallery-509.webp"
+            },
+            {
+              "id": "sample-19",
+              "image": "./assets/photos/gallery-510.webp"
+            },
+            {
+              "id": "sample-20",
+              "image": "./assets/photos/gallery-511.webp"
+            },
+            {
+              "id": "sample-21",
+              "image": "./assets/photos/gallery-512.webp"
+            },
+            {
+              "id": "sample-22",
+              "image": "./assets/photos/gallery-513.webp"
+            },
+            {
+              "id": "sample-23",
+              "image": "./assets/photos/gallery-514.webp"
+            },
+            {
+              "id": "sample-24",
+              "image": "./assets/photos/gallery-515.webp"
+            },
+            {
+              "id": "sample-25",
+              "image": "./assets/photos/gallery-516.webp"
+            },
+            {
+              "id": "sample-26",
+              "image": "./assets/photos/gallery-517.webp"
+            }
+          ],
+          "key": "model-iris-4",
+          "url": "#/photo-models/model-iris?variant=3"
+        },
+        {
+          "title": "Iris Blue Sky",
+          "variantLabel": "Blue Sky",
+          "text": "Cloudless, blue sky replacement",
+          "image": "./assets/photos/cover-521.webp",
+          "beforeImage": "./assets/photos/cover-522.webp",
+          "afterImage": "./assets/photos/cover-521.webp",
+          "linkKey": "group-2",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-421.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-422.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-423.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-424.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-425.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-426.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-427.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-428.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-429.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-430.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-431.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-432.webp"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/photos/gallery-433.webp"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/photos/gallery-434.webp"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/photos/gallery-435.webp"
+            },
+            {
+              "id": "sample-16",
+              "image": "./assets/photos/gallery-436.webp"
+            },
+            {
+              "id": "sample-17",
+              "image": "./assets/photos/gallery-437.webp"
+            },
+            {
+              "id": "sample-18",
+              "image": "./assets/photos/gallery-438.webp"
+            }
+          ],
+          "key": "model-iris-5",
+          "url": "#/photo-models/model-iris?variant=4"
+        },
+        {
+          "title": "Iris Original Sky",
+          "variantLabel": "Original Sky",
+          "text": "Preserves the original sky",
+          "image": "./assets/photos/cover-523.webp",
+          "beforeImage": "./assets/photos/cover-524.webp",
+          "afterImage": "./assets/photos/cover-523.webp",
+          "linkKey": "group-3",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-457.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-458.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-459.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-460.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-461.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-462.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-463.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-464.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-465.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-466.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-467.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-468.webp"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/photos/gallery-469.webp"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/photos/gallery-470.webp"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/photos/gallery-471.webp"
+            },
+            {
+              "id": "sample-16",
+              "image": "./assets/photos/gallery-472.webp"
+            },
+            {
+              "id": "sample-17",
+              "image": "./assets/photos/gallery-473.webp"
+            },
+            {
+              "id": "sample-18",
+              "image": "./assets/photos/gallery-474.webp"
+            }
+          ],
+          "key": "model-iris-6",
+          "url": "#/photo-models/model-iris?variant=5"
+        },
+        {
+          "title": "Iris Fluffy",
+          "variantLabel": "Fluffy",
+          "text": "Fluffy clouds",
+          "image": "./assets/photos/cover-519.webp",
+          "beforeImage": "./assets/photos/cover-520.webp",
+          "afterImage": "./assets/photos/cover-519.webp",
+          "popupOnly": true,
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-475.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-476.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-477.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-478.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-479.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-480.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-481.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-482.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-483.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-484.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-485.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-486.webp"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/photos/gallery-487.webp"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/photos/gallery-488.webp"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/photos/gallery-489.webp"
+            },
+            {
+              "id": "sample-16",
+              "image": "./assets/photos/gallery-490.webp"
+            },
+            {
+              "id": "sample-17",
+              "image": "./assets/photos/gallery-491.webp"
+            }
+          ],
+          "key": "model-iris-7",
+          "url": "#/photo-models/model-iris?variant=6"
+        },
+        {
+          "title": "Iris Wispy",
+          "variantLabel": "Wispy",
+          "text": "Wispy clouds",
+          "image": "./assets/photos/cover-518.webp",
+          "beforeImage": "./assets/tours/example-1146.jpg",
+          "afterImage": "./assets/photos/cover-518.webp",
+          "popupOnly": true,
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-349.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-350.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-351.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-352.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-353.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-354.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-355.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-356.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-357.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-358.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-359.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-360.webp"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/photos/gallery-361.webp"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/photos/gallery-362.webp"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/photos/gallery-363.webp"
+            },
+            {
+              "id": "sample-16",
+              "image": "./assets/photos/gallery-364.webp"
+            },
+            {
+              "id": "sample-17",
+              "image": "./assets/photos/gallery-365.webp"
+            },
+            {
+              "id": "sample-18",
+              "image": "./assets/photos/gallery-366.webp"
+            }
+          ],
+          "key": "model-iris-8",
+          "url": "#/photo-models/model-iris?variant=7"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-ember",
+    "category": "photo",
+    "title": "Ember",
+    "author": "AutoHDR",
+    "credits": 1,
+    "rating": 3.1,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "model-ember",
+      "creator": "AutoHDR",
+      "labels": [
+        "RAW-to-edit",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Ember Golden Hour",
+          "variantLabel": "Golden Hour",
+          "text": "Golden sky with shining pavement",
+          "image": "./assets/images/models/raw-to-edit-cards/ember-golden-hour-after.jpg",
+          "beforeImage": "./assets/images/models/raw-to-edit-cards/ember-before.jpg",
+          "afterImage": "./assets/images/models/raw-to-edit-cards/ember-golden-hour-after.jpg",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-367.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-368.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-369.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-370.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-371.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-372.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-373.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-374.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-375.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-376.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-377.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-378.webp"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/photos/gallery-379.webp"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/photos/gallery-380.webp"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/photos/gallery-381.webp"
+            },
+            {
+              "id": "sample-16",
+              "image": "./assets/photos/gallery-382.webp"
+            },
+            {
+              "id": "sample-17",
+              "image": "./assets/photos/gallery-383.webp"
+            },
+            {
+              "id": "sample-18",
+              "image": "./assets/photos/gallery-384.webp"
+            }
+          ],
+          "key": "model-ember-1",
+          "url": "#/photo-models/model-ember"
+        },
+        {
+          "title": "Ember Twilight",
+          "variantLabel": "Twilight",
+          "text": "Pink cotton candy clouds",
+          "image": "./assets/images/models/raw-to-edit-cards/ember-twilight-after.jpg",
+          "beforeImage": "./assets/images/models/raw-to-edit-cards/ember-before.jpg",
+          "afterImage": "./assets/images/models/raw-to-edit-cards/ember-twilight-after.jpg",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-403.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-404.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-405.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-406.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-407.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-408.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-409.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-410.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-411.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-412.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-413.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-414.webp"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/photos/gallery-415.webp"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/photos/gallery-416.webp"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/photos/gallery-417.webp"
+            },
+            {
+              "id": "sample-16",
+              "image": "./assets/photos/gallery-418.webp"
+            },
+            {
+              "id": "sample-17",
+              "image": "./assets/photos/gallery-419.webp"
+            },
+            {
+              "id": "sample-18",
+              "image": "./assets/photos/gallery-420.webp"
+            }
+          ],
+          "key": "model-ember-2",
+          "url": "#/photo-models/model-ember?variant=1"
+        },
+        {
+          "title": "Ember Dusk",
+          "variantLabel": "Dusk",
+          "text": "Natural, late evening sky",
+          "image": "./assets/images/models/raw-to-edit-cards/ember-dusk-after.jpg",
+          "beforeImage": "./assets/images/models/raw-to-edit-cards/ember-before.jpg",
+          "afterImage": "./assets/images/models/raw-to-edit-cards/ember-dusk-after.jpg",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-385.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-386.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-387.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-388.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-389.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-390.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-391.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-392.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-393.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-394.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-395.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-396.webp"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/photos/gallery-397.webp"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/photos/gallery-398.webp"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/photos/gallery-399.webp"
+            },
+            {
+              "id": "sample-16",
+              "image": "./assets/photos/gallery-400.webp"
+            },
+            {
+              "id": "sample-17",
+              "image": "./assets/photos/gallery-401.webp"
+            },
+            {
+              "id": "sample-18",
+              "image": "./assets/photos/gallery-402.webp"
+            }
+          ],
+          "key": "model-ember-3",
+          "url": "#/photo-models/model-ember?variant=2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-ai-re-edit",
+    "category": "photo",
+    "title": "AI Re-edit",
+    "author": "AutoHDR",
+    "credits": 1,
+    "rating": 2.5,
+    "reviewCount": 10,
+    "isPreview": true,
+    "family": {
+      "key": "model-ai-re-edit",
+      "creator": "AutoHDR",
+      "labels": [
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "AI Re-edit",
+          "text": "Make any edit with AI",
+          "image": "./assets/images/listing/models/ai-re-edit.jpg",
+          "beforeImage": "./assets/images/marketing/home/post-processing/reedit-before.jpg",
+          "afterImage": "./assets/images/marketing/home/post-processing/reedit-after.webp",
+          "key": "model-ai-re-edit-1",
+          "url": "#/photo-models/model-ai-re-edit"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-luma",
+    "category": "photo",
+    "title": "Luma",
+    "author": "Wayne Capili",
+    "credits": 5,
+    "rating": 2.5,
+    "reviewCount": 10,
+    "isPreview": true,
+    "family": {
+      "key": "model-luma",
+      "creator": "Wayne Capili",
+      "labels": [
+        "RAW-to-edit",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Luma",
+          "text": "Natural light, expertly refined",
+          "image": "./assets/images/models/raw-to-edit-cards/luma-after.jpg",
+          "afterImage": "./assets/images/models/raw-to-edit-cards/luma-after.jpg",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/images/models/examples/luma/luma-01.jpg"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/images/models/examples/luma/luma-02.jpg"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/images/models/examples/luma/luma-03.jpg"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/images/models/examples/luma/luma-04.jpg"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/images/models/examples/luma/luma-05.jpg"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/images/models/examples/luma/luma-06.jpg"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/images/models/examples/luma/luma-07.jpg"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/images/models/examples/luma/luma-08.jpg"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/images/models/examples/luma/luma-09.jpg"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/images/models/examples/luma/luma-10.jpg"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/images/models/examples/luma/luma-11.jpg"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/images/models/examples/luma/luma-12.jpg"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/images/models/examples/luma/luma-13.jpg"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/images/models/examples/luma/luma-14.jpg"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/images/models/examples/luma/luma-15.jpg"
+            }
+          ],
+          "key": "model-luma-1",
+          "url": "#/photo-models/model-luma"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-pure",
+    "category": "photo",
+    "title": "Pure",
+    "author": "Tony Colangelo",
+    "credits": 5,
+    "rating": 4.9,
+    "reviewCount": 35,
+    "isPreview": true,
+    "family": {
+      "key": "model-pure",
+      "creator": "Tony Colangelo",
+      "labels": [
+        "RAW-to-edit",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Pure",
+          "text": "Luxurious light. Honest color.",
+          "image": "./assets/images/models/raw-to-edit-cards/pure-card-after.jpg",
+          "afterImage": "./assets/images/models/raw-to-edit-cards/pure-card-after.jpg",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/images/models/examples/pure/pure-01.jpg"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/images/models/examples/pure/pure-02.jpg"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/images/models/examples/pure/pure-03.jpg"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/images/models/examples/pure/pure-04.jpg"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/images/models/examples/pure/pure-05.jpg"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/images/models/examples/pure/pure-06.jpg"
+            }
+          ],
+          "key": "model-pure-1",
+          "url": "#/photo-models/model-pure"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-folio",
+    "category": "photo",
+    "title": "Folio",
+    "author": "Fraser Almeida",
+    "credits": 5,
+    "rating": 3.1,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "model-folio",
+      "creator": "Fraser Almeida",
+      "labels": [
+        "RAW-to-edit",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Folio",
+          "text": "Portfolio-Worthy. Light and Depth",
+          "image": "./assets/images/models/raw-to-edit-cards/folio-after.jpg",
+          "afterImage": "./assets/images/models/raw-to-edit-cards/folio-after.jpg",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/images/models/examples/folio/folio-01.jpg"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/images/models/examples/folio/folio-02.jpg"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/images/models/examples/folio/folio-03.jpg"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/images/models/examples/folio/folio-04.jpg"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/images/models/examples/folio/folio-05.jpg"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/images/models/examples/folio/folio-06.jpg"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/images/models/examples/folio/folio-07.jpg"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/images/models/examples/folio/folio-08.jpg"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/images/models/examples/folio/folio-09.jpg"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/images/models/examples/folio/folio-10.jpg"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/images/models/examples/folio/folio-11.jpg"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/images/models/examples/folio/folio-12.jpg"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/images/models/examples/folio/folio-13.jpg"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/images/models/examples/folio/folio-14.jpg"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/images/models/examples/folio/folio-15.jpg"
+            },
+            {
+              "id": "sample-16",
+              "image": "./assets/images/models/examples/folio/folio-16.jpg"
+            },
+            {
+              "id": "sample-17",
+              "image": "./assets/images/models/examples/folio/folio-17.jpg"
+            },
+            {
+              "id": "sample-18",
+              "image": "./assets/images/models/examples/folio/folio-18.jpg"
+            },
+            {
+              "id": "sample-19",
+              "image": "./assets/images/models/examples/folio/folio-19.jpg"
+            },
+            {
+              "id": "sample-20",
+              "image": "./assets/images/models/examples/folio/folio-20.jpg"
+            },
+            {
+              "id": "sample-21",
+              "image": "./assets/images/models/examples/folio/folio-21.jpg"
+            },
+            {
+              "id": "sample-22",
+              "image": "./assets/images/models/examples/folio/folio-22.jpg"
+            },
+            {
+              "id": "sample-23",
+              "image": "./assets/images/models/examples/folio/folio-23.jpg"
+            },
+            {
+              "id": "sample-24",
+              "image": "./assets/images/models/examples/folio/folio-24.jpg"
+            },
+            {
+              "id": "sample-25",
+              "image": "./assets/images/models/examples/folio/folio-25.jpg"
+            },
+            {
+              "id": "sample-26",
+              "image": "./assets/images/models/examples/folio/folio-26.jpg"
+            },
+            {
+              "id": "sample-27",
+              "image": "./assets/images/models/examples/folio/folio-27.jpg"
+            },
+            {
+              "id": "sample-28",
+              "image": "./assets/images/models/examples/folio/folio-28.jpg"
+            },
+            {
+              "id": "sample-29",
+              "image": "./assets/images/models/examples/folio/folio-29.jpg"
+            },
+            {
+              "id": "sample-30",
+              "image": "./assets/images/models/examples/folio/folio-30.jpg"
+            },
+            {
+              "id": "sample-31",
+              "image": "./assets/images/models/examples/folio/folio-31.jpg"
+            },
+            {
+              "id": "sample-32",
+              "image": "./assets/images/models/examples/folio/folio-32.jpg"
+            }
+          ],
+          "key": "model-folio-1",
+          "url": "#/photo-models/model-folio"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-pulse",
+    "category": "photo",
+    "title": "Pulse",
+    "author": "Brian Kitts",
+    "credits": 5,
+    "rating": 4.2,
+    "reviewCount": 15,
+    "isPreview": true,
+    "family": {
+      "key": "model-pulse",
+      "creator": "Brian Kitts",
+      "labels": [
+        "RAW-to-edit",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Pulse",
+          "text": "Warm tones, moody depth",
+          "image": "./assets/images/models/raw-to-edit-cards/pulse-after.jpg",
+          "afterImage": "./assets/images/models/raw-to-edit-cards/pulse-after.jpg",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/images/models/examples/pulse/pulse-01.jpg"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/images/models/examples/pulse/pulse-02.jpg"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/images/models/examples/pulse/pulse-03.jpg"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/images/models/examples/pulse/pulse-04.jpg"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/images/models/examples/pulse/pulse-05.jpg"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/images/models/examples/pulse/pulse-06.jpg"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/images/models/examples/pulse/pulse-07.jpg"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/images/models/examples/pulse/pulse-08.jpg"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/images/models/examples/pulse/pulse-09.jpg"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/images/models/examples/pulse/pulse-10.jpg"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/images/models/examples/pulse/pulse-11.jpg"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/images/models/examples/pulse/pulse-12.jpg"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/images/models/examples/pulse/pulse-13.jpg"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/images/models/examples/pulse/pulse-14.jpg"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/images/models/examples/pulse/pulse-15.jpg"
+            },
+            {
+              "id": "sample-16",
+              "image": "./assets/images/models/examples/pulse/pulse-16.jpg"
+            },
+            {
+              "id": "sample-17",
+              "image": "./assets/images/models/examples/pulse/pulse-17.jpg"
+            },
+            {
+              "id": "sample-18",
+              "image": "./assets/images/models/examples/pulse/pulse-18.jpg"
+            },
+            {
+              "id": "sample-19",
+              "image": "./assets/images/models/examples/pulse/pulse-19.jpg"
+            },
+            {
+              "id": "sample-20",
+              "image": "./assets/images/models/examples/pulse/pulse-20.jpg"
+            },
+            {
+              "id": "sample-21",
+              "image": "./assets/images/models/examples/pulse/pulse-21.jpg"
+            },
+            {
+              "id": "sample-22",
+              "image": "./assets/images/models/examples/pulse/pulse-22.jpg"
+            },
+            {
+              "id": "sample-23",
+              "image": "./assets/images/models/examples/pulse/pulse-23.jpg"
+            },
+            {
+              "id": "sample-24",
+              "image": "./assets/images/models/examples/pulse/pulse-24.jpg"
+            }
+          ],
+          "key": "model-pulse-1",
+          "url": "#/photo-models/model-pulse"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-melt",
+    "category": "photo",
+    "title": "Melt",
+    "author": "Trevor Melton",
+    "credits": 2,
+    "rating": 4.5,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "model-melt",
+      "creator": "Trevor Melton",
+      "labels": [
+        "RAW-to-edit",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Melt",
+          "text": "The first Model with Creator Presets",
+          "image": "./assets/images/models/raw-to-edit-cards/melt-after.jpg",
+          "afterImage": "./assets/images/models/raw-to-edit-cards/melt-after.jpg",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/images/models/examples/melt/melt-01.jpg"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/images/models/examples/melt/melt-02.jpg"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/images/models/examples/melt/melt-03.jpg"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/images/models/examples/melt/melt-04.jpg"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/images/models/examples/melt/melt-05.jpg"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/images/models/examples/melt/melt-06.jpg"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/images/models/examples/melt/melt-07.jpg"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/images/models/examples/melt/melt-08.jpg"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/images/models/examples/melt/melt-09.jpg"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/images/models/examples/melt/melt-10.jpg"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/images/models/examples/melt/melt-11.jpg"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/images/models/examples/melt/melt-12.jpg"
+            }
+          ],
+          "key": "model-melt-1",
+          "url": "#/photo-models/model-melt"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-true",
+    "category": "photo",
+    "title": "True",
+    "author": "Brian Cole",
+    "credits": 2,
+    "rating": 4.8,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "model-true",
+      "creator": "Brian Cole",
+      "labels": [
+        "RAW-to-edit",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "True",
+          "text": "Organic tones, subtle refinement",
+          "image": "./assets/images/models/raw-to-edit-cards/true-after.jpg",
+          "afterImage": "./assets/images/models/raw-to-edit-cards/true-after.jpg",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/images/models/examples/true/true-01.jpg"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/images/models/examples/true/true-02.jpg"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/images/models/examples/true/true-03.jpg"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/images/models/examples/true/true-04.jpg"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/images/models/examples/true/true-05.jpg"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/images/models/examples/true/true-06.jpg"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/images/models/examples/true/true-07.jpg"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/images/models/examples/true/true-08.jpg"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/images/models/examples/true/true-09.jpg"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/images/models/examples/true/true-10.jpg"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/images/models/examples/true/true-11.jpg"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/images/models/examples/true/true-12.jpg"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/images/models/examples/true/true-13.jpg"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/images/models/examples/true/true-14.jpg"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/images/models/examples/true/true-15.jpg"
+            },
+            {
+              "id": "sample-16",
+              "image": "./assets/images/models/examples/true/true-16.jpg"
+            },
+            {
+              "id": "sample-17",
+              "image": "./assets/images/models/examples/true/true-17.jpg"
+            },
+            {
+              "id": "sample-18",
+              "image": "./assets/images/models/examples/true/true-18.jpg"
+            },
+            {
+              "id": "sample-19",
+              "image": "./assets/images/models/examples/true/true-19.jpg"
+            }
+          ],
+          "key": "model-true-1",
+          "url": "#/photo-models/model-true"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-luxe",
+    "category": "photo",
+    "title": "Luxe",
+    "author": "Luca Prodi",
+    "credits": 5,
+    "rating": 4.5,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "model-luxe",
+      "creator": "Luca Prodi",
+      "labels": [
+        "RAW-to-edit",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Luxe",
+          "text": "Precise light, natural balance",
+          "image": "./assets/images/models/raw-to-edit-cards/luxe-after.jpg",
+          "afterImage": "./assets/images/models/raw-to-edit-cards/luxe-after.jpg",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/images/models/examples/luxe/luxe-01.jpg"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/images/models/examples/luxe/luxe-02.jpg"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/images/models/examples/luxe/luxe-03.jpg"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/images/models/examples/luxe/luxe-04.jpg"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/images/models/examples/luxe/luxe-05.jpg"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/images/models/examples/luxe/luxe-06.jpg"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/images/models/examples/luxe/luxe-07.jpg"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/images/models/examples/luxe/luxe-08.jpg"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/images/models/examples/luxe/luxe-09.jpg"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/images/models/examples/luxe/luxe-10.jpg"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/images/models/examples/luxe/luxe-11.jpg"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/images/models/examples/luxe/luxe-12.jpg"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/images/models/examples/luxe/luxe-13.jpg"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/images/models/examples/luxe/luxe-14.jpg"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/images/models/examples/luxe/luxe-15.jpg"
+            },
+            {
+              "id": "sample-16",
+              "image": "./assets/images/models/examples/luxe/luxe-16.jpg"
+            },
+            {
+              "id": "sample-17",
+              "image": "./assets/images/models/examples/luxe/luxe-17.jpg"
+            },
+            {
+              "id": "sample-18",
+              "image": "./assets/images/models/examples/luxe/luxe-18.jpg"
+            },
+            {
+              "id": "sample-19",
+              "image": "./assets/images/models/examples/luxe/luxe-19.jpg"
+            },
+            {
+              "id": "sample-20",
+              "image": "./assets/images/models/examples/luxe/luxe-20.jpg"
+            },
+            {
+              "id": "sample-21",
+              "image": "./assets/images/models/examples/luxe/luxe-21.jpg"
+            },
+            {
+              "id": "sample-22",
+              "image": "./assets/images/models/examples/luxe/luxe-22.jpg"
+            },
+            {
+              "id": "sample-23",
+              "image": "./assets/images/models/examples/luxe/luxe-23.jpg"
+            },
+            {
+              "id": "sample-24",
+              "image": "./assets/images/models/examples/luxe/luxe-24.jpg"
+            },
+            {
+              "id": "sample-25",
+              "image": "./assets/images/models/examples/luxe/luxe-25.jpg"
+            },
+            {
+              "id": "sample-26",
+              "image": "./assets/images/models/examples/luxe/luxe-26.jpg"
+            },
+            {
+              "id": "sample-27",
+              "image": "./assets/images/models/examples/luxe/luxe-27.jpg"
+            },
+            {
+              "id": "sample-28",
+              "image": "./assets/images/models/examples/luxe/luxe-28.jpg"
+            },
+            {
+              "id": "sample-29",
+              "image": "./assets/images/models/examples/luxe/luxe-29.jpg"
+            },
+            {
+              "id": "sample-30",
+              "image": "./assets/images/models/examples/luxe/luxe-30.jpg"
+            },
+            {
+              "id": "sample-31",
+              "image": "./assets/images/models/examples/luxe/luxe-31.jpg"
+            },
+            {
+              "id": "sample-32",
+              "image": "./assets/images/models/examples/luxe/luxe-32.jpg"
+            },
+            {
+              "id": "sample-33",
+              "image": "./assets/images/models/examples/luxe/luxe-33.jpg"
+            },
+            {
+              "id": "sample-34",
+              "image": "./assets/images/models/examples/luxe/luxe-34.jpg"
+            },
+            {
+              "id": "sample-35",
+              "image": "./assets/images/models/examples/luxe/luxe-35.jpg"
+            },
+            {
+              "id": "sample-36",
+              "image": "./assets/images/models/examples/luxe/luxe-36.jpg"
+            },
+            {
+              "id": "sample-37",
+              "image": "./assets/images/models/examples/luxe/luxe-37.jpg"
+            },
+            {
+              "id": "sample-38",
+              "image": "./assets/images/models/examples/luxe/luxe-38.jpg"
+            },
+            {
+              "id": "sample-39",
+              "image": "./assets/images/models/examples/luxe/luxe-39.jpg"
+            },
+            {
+              "id": "sample-40",
+              "image": "./assets/images/models/examples/luxe/luxe-40.jpg"
+            }
+          ],
+          "key": "model-luxe-1",
+          "url": "#/photo-models/model-luxe"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-editorial",
+    "category": "photo",
+    "title": "Editorial",
+    "author": "???",
+    "credits": 3,
+    "rating": 3.1,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "model-editorial",
+      "creator": "???",
+      "labels": [
+        "RAW-to-edit",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Editorial Bright",
+          "variantLabel": "Bright",
+          "text": "Magazine feel, grounded in reality",
+          "image": "./assets/images/models/raw-to-edit-cards/editorial-card-bright-after.jpg",
+          "beforeImage": "./assets/images/models/raw-to-edit-cards/editorial-card-before.jpg",
+          "afterImage": "./assets/images/models/raw-to-edit-cards/editorial-card-bright-after.jpg",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/images/models/examples/editorial-bright/editorial-bright-01.jpg"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/images/models/examples/editorial-bright/editorial-bright-02.jpg"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/images/models/examples/editorial-bright/editorial-bright-03.jpg"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/images/models/examples/editorial-bright/editorial-bright-04.jpg"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/images/models/examples/editorial-bright/editorial-bright-05.jpg"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/images/models/examples/editorial-bright/editorial-bright-06.jpg"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/images/models/examples/editorial-bright/editorial-bright-07.jpg"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/images/models/examples/editorial-bright/editorial-bright-08.jpg"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/images/models/examples/editorial-bright/editorial-bright-09.jpg"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/images/models/examples/editorial-bright/editorial-bright-10.jpg"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/images/models/examples/editorial-bright/editorial-bright-11.jpg"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/images/models/examples/editorial-bright/editorial-bright-12.jpg"
+            }
+          ],
+          "key": "model-editorial-1",
+          "url": "#/photo-models/model-editorial"
+        },
+        {
+          "title": "Editorial Moody",
+          "variantLabel": "Moody",
+          "text": "Magazine feel, grounded in reality",
+          "image": "./assets/images/models/raw-to-edit-cards/editorial-card-moody-after.jpg",
+          "beforeImage": "./assets/images/models/raw-to-edit-cards/editorial-card-before.jpg",
+          "afterImage": "./assets/images/models/raw-to-edit-cards/editorial-card-moody-after.jpg",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/images/models/examples/editorial-moody/editorial-moody-01.jpg"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/images/models/examples/editorial-moody/editorial-moody-02.jpg"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/images/models/examples/editorial-moody/editorial-moody-03.jpg"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/images/models/examples/editorial-moody/editorial-moody-04.jpg"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/images/models/examples/editorial-moody/editorial-moody-05.jpg"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/images/models/examples/editorial-moody/editorial-moody-06.jpg"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/images/models/examples/editorial-moody/editorial-moody-07.jpg"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/images/models/examples/editorial-moody/editorial-moody-08.jpg"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/images/models/examples/editorial-moody/editorial-moody-09.jpg"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/images/models/examples/editorial-moody/editorial-moody-10.jpg"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/images/models/examples/editorial-moody/editorial-moody-11.jpg"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/images/models/examples/editorial-moody/editorial-moody-12.jpg"
+            }
+          ],
+          "key": "model-editorial-2",
+          "url": "#/photo-models/model-editorial?variant=1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-kasl",
+    "category": "photo",
+    "title": "Kasl",
+    "author": "Gary Kasl",
+    "credits": 5,
+    "rating": 4.2,
+    "reviewCount": 15,
+    "isPreview": true,
+    "family": {
+      "key": "model-kasl",
+      "creator": "Gary Kasl",
+      "labels": [
+        "RAW-to-edit",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Kasl Balanced",
+          "variantLabel": "Balanced",
+          "text": "Natural light, color and contrast",
+          "image": "./assets/images/models/raw-to-edit-cards/kasl-card-balanced-after.jpg",
+          "beforeImage": "./assets/images/models/raw-to-edit-cards/kasl-card-before.jpg",
+          "afterImage": "./assets/images/models/raw-to-edit-cards/kasl-card-balanced-after.jpg",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/images/models/examples/kasl-balanced/kasl-balanced-01.jpg"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/images/models/examples/kasl-balanced/kasl-balanced-02.jpg"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/images/models/examples/kasl-balanced/kasl-balanced-03.jpg"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/images/models/examples/kasl-balanced/kasl-balanced-04.jpg"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/images/models/examples/kasl-balanced/kasl-balanced-05.jpg"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/images/models/examples/kasl-balanced/kasl-balanced-06.jpg"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/images/models/examples/kasl-balanced/kasl-balanced-07.jpg"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/images/models/examples/kasl-balanced/kasl-balanced-08.jpg"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/images/models/examples/kasl-balanced/kasl-balanced-09.jpg"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/images/models/examples/kasl-balanced/kasl-balanced-10.jpg"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/images/models/examples/kasl-balanced/kasl-balanced-11.jpg"
+            }
+          ],
+          "key": "model-kasl-1",
+          "url": "#/photo-models/model-kasl"
+        },
+        {
+          "title": "Kasl Airy",
+          "variantLabel": "Airy",
+          "text": "Bright, open and clean",
+          "image": "./assets/images/models/raw-to-edit-cards/kasl-card-airy-after.jpg",
+          "beforeImage": "./assets/images/models/raw-to-edit-cards/kasl-card-before.jpg",
+          "afterImage": "./assets/images/models/raw-to-edit-cards/kasl-card-airy-after.jpg",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/images/models/examples/kasl-airy/kasl-airy-01.jpg"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/images/models/examples/kasl-airy/kasl-airy-02.jpg"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/images/models/examples/kasl-airy/kasl-airy-03.jpg"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/images/models/examples/kasl-airy/kasl-airy-04.jpg"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/images/models/examples/kasl-airy/kasl-airy-05.jpg"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/images/models/examples/kasl-airy/kasl-airy-06.jpg"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/images/models/examples/kasl-airy/kasl-airy-07.jpg"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/images/models/examples/kasl-airy/kasl-airy-08.jpg"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/images/models/examples/kasl-airy/kasl-airy-09.jpg"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/images/models/examples/kasl-airy/kasl-airy-10.jpg"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/images/models/examples/kasl-airy/kasl-airy-11.jpg"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/images/models/examples/kasl-airy/kasl-airy-12.jpg"
+            }
+          ],
+          "key": "model-kasl-2",
+          "url": "#/photo-models/model-kasl?variant=1"
+        },
+        {
+          "title": "Kasl Moody",
+          "variantLabel": "Moody",
+          "text": "Rich, dimensional and atmospheric",
+          "image": "./assets/images/models/raw-to-edit-cards/kasl-card-moody-after.jpg",
+          "beforeImage": "./assets/images/models/raw-to-edit-cards/kasl-card-before.jpg",
+          "afterImage": "./assets/images/models/raw-to-edit-cards/kasl-card-moody-after.jpg",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/images/models/examples/kasl-moody/kasl-moody-01.jpg"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/images/models/examples/kasl-moody/kasl-moody-02.jpg"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/images/models/examples/kasl-moody/kasl-moody-03.jpg"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/images/models/examples/kasl-moody/kasl-moody-04.jpg"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/images/models/examples/kasl-moody/kasl-moody-05.jpg"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/images/models/examples/kasl-moody/kasl-moody-06.jpg"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/images/models/examples/kasl-moody/kasl-moody-07.jpg"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/images/models/examples/kasl-moody/kasl-moody-08.jpg"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/images/models/examples/kasl-moody/kasl-moody-09.jpg"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/images/models/examples/kasl-moody/kasl-moody-10.jpg"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/images/models/examples/kasl-moody/kasl-moody-11.jpg"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/images/models/examples/kasl-moody/kasl-moody-12.jpg"
+            }
+          ],
+          "key": "model-kasl-3",
+          "url": "#/photo-models/model-kasl?variant=2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-fuse",
+    "category": "photo",
+    "title": "Fuse",
+    "author": "Nathan Brown",
+    "credits": 2,
+    "rating": 3.1,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "model-fuse",
+      "creator": "Nathan Brown",
+      "labels": [
+        "RAW-to-edit",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Fuse",
+          "text": "Deepest window pull, from handheld to full flash",
+          "image": "./assets/images/models/raw-to-edit-cards/fuse-after.jpg",
+          "beforeImage": "./assets/images/models/raw-to-edit-cards/fuse-before.jpg",
+          "afterImage": "./assets/images/models/raw-to-edit-cards/fuse-after.jpg",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/images/edit/fuse-previews/fuse-01-after.jpg",
+              "rawImage": "./assets/images/edit/fuse-previews/fuse-01-before.jpg"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/images/edit/fuse-previews/fuse-02-after.jpg",
+              "rawImage": "./assets/images/edit/fuse-previews/fuse-02-before.jpg"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/images/edit/fuse-previews/fuse-03-after.jpg",
+              "rawImage": "./assets/images/edit/fuse-previews/fuse-03-before.jpg"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/images/edit/fuse-previews/fuse-04-after.jpg",
+              "rawImage": "./assets/images/edit/fuse-previews/fuse-04-before.jpg"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/images/edit/fuse-previews/fuse-05-after.jpg",
+              "rawImage": "./assets/images/edit/fuse-previews/fuse-05-before.jpg"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/images/edit/fuse-previews/fuse-06-after.jpg",
+              "rawImage": "./assets/images/edit/fuse-previews/fuse-06-before.jpg"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/images/edit/fuse-previews/fuse-07-after.jpg",
+              "rawImage": "./assets/images/edit/fuse-previews/fuse-07-before.jpg"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/images/edit/fuse-previews/fuse-08-after.jpg",
+              "rawImage": "./assets/images/edit/fuse-previews/fuse-08-before.jpg"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/images/edit/fuse-previews/fuse-09-after.jpg",
+              "rawImage": "./assets/images/edit/fuse-previews/fuse-09-before.jpg"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/images/edit/fuse-previews/fuse-10-after.jpg",
+              "rawImage": "./assets/images/edit/fuse-previews/fuse-10-before.jpg"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/images/edit/fuse-previews/fuse-11-after.jpg",
+              "rawImage": "./assets/images/edit/fuse-previews/fuse-11-before.jpg"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/images/edit/fuse-previews/fuse-12-after.jpg",
+              "rawImage": "./assets/images/edit/fuse-previews/fuse-12-before.jpg"
+            }
+          ],
+          "key": "model-fuse-1",
+          "url": "#/photo-models/model-fuse"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-brut",
+    "category": "photo",
+    "title": "Brut",
+    "author": "Andrew Bramasco",
+    "credits": 5,
+    "rating": 4.2,
+    "reviewCount": 15,
+    "isPreview": true,
+    "family": {
+      "key": "model-brut",
+      "creator": "Andrew Bramasco",
+      "labels": [
+        "RAW-to-edit",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Brut",
+          "text": "Creator model for interiors and exteriors",
+          "image": "./assets/images/models/raw-to-edit-cards/brut-interior-card-after.jpg",
+          "beforeImage": "./assets/images/models/raw-to-edit-cards/brut-interior-card-before.jpg",
+          "afterImage": "./assets/images/models/raw-to-edit-cards/brut-interior-card-after.jpg",
+          "linkKey": "group-1",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/images/edit/brut-previews/brut-01-after.jpg",
+              "rawImage": "./assets/images/edit/brut-previews/brut-01-before.jpg"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/images/edit/brut-previews/brut-02-after.jpg",
+              "rawImage": "./assets/images/edit/brut-previews/brut-02-before.jpg"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/images/edit/brut-previews/brut-03-after.jpg",
+              "rawImage": "./assets/images/edit/brut-previews/brut-03-before.jpg"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/images/edit/brut-previews/brut-04-after.jpg",
+              "rawImage": "./assets/images/edit/brut-previews/brut-04-before.jpg"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/images/edit/brut-previews/brut-05-after.jpg",
+              "rawImage": "./assets/images/edit/brut-previews/brut-05-before.jpg"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/images/edit/brut-previews/brut-06-after.jpg",
+              "rawImage": "./assets/images/edit/brut-previews/brut-06-before.jpg"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/images/edit/brut-previews/brut-07-after.jpg",
+              "rawImage": "./assets/images/edit/brut-previews/brut-07-before.jpg"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/images/edit/brut-previews/brut-08-after.jpg",
+              "rawImage": "./assets/images/edit/brut-previews/brut-08-before.jpg"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/images/edit/brut-previews/brut-09-after.jpg",
+              "rawImage": "./assets/images/edit/brut-previews/brut-09-before.jpg"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/images/edit/brut-previews/brut-10-after.jpg",
+              "rawImage": "./assets/images/edit/brut-previews/brut-10-before.jpg"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/images/edit/brut-previews/brut-11-after.jpg",
+              "rawImage": "./assets/images/edit/brut-previews/brut-11-before.jpg"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/images/edit/brut-previews/brut-12-after.jpg",
+              "rawImage": "./assets/images/edit/brut-previews/brut-12-before.jpg"
+            }
+          ],
+          "key": "model-brut-1",
+          "url": "#/photo-models/model-brut"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-aura",
+    "category": "photo",
+    "title": "Aura",
+    "author": "Jacob Guthrie",
+    "credits": 5,
+    "rating": 2.5,
+    "reviewCount": 10,
+    "isPreview": true,
+    "family": {
+      "key": "model-aura",
+      "creator": "Jacob Guthrie",
+      "labels": [
+        "RAW-to-edit",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Aura",
+          "text": "Handcrafted, flash composite look",
+          "image": "./assets/images/models/raw-to-edit-cards/aura-after.jpg",
+          "beforeImage": "./assets/images/models/raw-to-edit-cards/aura-before.jpg",
+          "afterImage": "./assets/images/models/raw-to-edit-cards/aura-after.jpg",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/images/models/examples/aura/aura-01.jpg"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/images/models/examples/aura/aura-02.jpg"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/images/models/examples/aura/aura-03.jpg"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/images/models/examples/aura/aura-04.jpg"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/images/models/examples/aura/aura-05.jpg"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/images/models/examples/aura/aura-06.jpg"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/images/models/examples/aura/aura-08.jpg"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/images/models/examples/aura/aura-09.jpg"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/images/models/examples/aura/aura-10.jpg"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/images/models/examples/aura/aura-11.jpg"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/images/models/examples/aura/aura-12.jpg"
+            }
+          ],
+          "key": "model-aura-1",
+          "url": "#/photo-models/model-aura"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-classic",
+    "category": "photo",
+    "title": "Classic",
+    "author": "AutoHDR",
+    "credits": 1,
+    "rating": 4.9,
+    "reviewCount": 35,
+    "isPreview": true,
+    "family": {
+      "key": "model-classic",
+      "displayTitle": "Classic",
+      "creator": "AutoHDR",
+      "labels": [
+        "Legacy"
+      ],
+      "members": [
+        {
+          "title": "Classic",
+          "variantLabel": "Blue Sky",
+          "text": "Natural, beautiful look for interiors",
+          "image": "./assets/images/models/hover/example-0574.webp",
+          "beforeImage": "./assets/images/models/hover/example-0575.webp",
+          "afterImage": "./assets/images/models/hover/example-0574.webp",
+          "linkKey": "group-1",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-147.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-148.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-149.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-150.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-151.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-152.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-153.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-154.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-155.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-156.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-157.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-158.webp"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/photos/gallery-159.webp"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/photos/gallery-160.webp"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/photos/gallery-161.webp"
+            }
+          ],
+          "key": "model-classic-1",
+          "url": "#/photo-models/model-classic"
+        },
+        {
+          "title": "Legacy Original Sky",
+          "variantLabel": "Original Sky",
+          "text": "HDR enhancement without sky replacement",
+          "image": "./assets/images/models/hover/example-0578.webp",
+          "beforeImage": "./assets/images/models/hover/example-0579.webp",
+          "afterImage": "./assets/images/models/hover/example-0578.webp",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-180.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-181.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-182.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-183.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-184.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-185.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-186.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-187.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-188.webp"
+            }
+          ],
+          "key": "model-classic-2",
+          "url": "#/photo-models/model-classic?variant=1"
+        },
+        {
+          "title": "Legacy Fluffy Wispy",
+          "variantLabel": "Fluffy Wispy",
+          "text": "Fluffy wispy cloud sky replacement",
+          "image": "./assets/images/models/hover/example-0584.webp",
+          "beforeImage": "./assets/images/models/hover/example-0585.webp",
+          "afterImage": "./assets/images/models/hover/example-0584.webp",
+          "popupOnly": true,
+          "linkKey": "group-1",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-284.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-285.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-286.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-287.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-288.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-289.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-290.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-291.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-292.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-293.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-294.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-295.webp"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/photos/gallery-296.webp"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/photos/gallery-297.webp"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/photos/gallery-298.webp"
+            },
+            {
+              "id": "sample-16",
+              "image": "./assets/photos/gallery-299.webp"
+            },
+            {
+              "id": "sample-17",
+              "image": "./assets/photos/gallery-300.webp"
+            },
+            {
+              "id": "sample-18",
+              "image": "./assets/photos/gallery-301.webp"
+            },
+            {
+              "id": "sample-19",
+              "image": "./assets/photos/gallery-302.webp"
+            },
+            {
+              "id": "sample-20",
+              "image": "./assets/photos/gallery-303.webp"
+            },
+            {
+              "id": "sample-21",
+              "image": "./assets/photos/gallery-304.webp"
+            },
+            {
+              "id": "sample-22",
+              "image": "./assets/photos/gallery-305.webp"
+            },
+            {
+              "id": "sample-23",
+              "image": "./assets/photos/gallery-306.webp"
+            },
+            {
+              "id": "sample-24",
+              "image": "./assets/photos/gallery-307.webp"
+            }
+          ],
+          "key": "model-classic-3",
+          "url": "#/photo-models/model-classic?variant=2"
+        },
+        {
+          "title": "Legacy Fluffy",
+          "variantLabel": "Fluffy",
+          "text": "Fluffy cloud sky replacement",
+          "image": "./assets/photos/cover-145.webp",
+          "beforeImage": "./assets/photos/cover-146.webp",
+          "afterImage": "./assets/photos/cover-145.webp",
+          "popupOnly": true,
+          "linkKey": "group-1",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-266.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-267.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-268.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-269.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-270.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-271.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-272.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-273.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-274.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-275.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-276.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-277.webp"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/photos/gallery-278.webp"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/photos/gallery-279.webp"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/photos/gallery-280.webp"
+            },
+            {
+              "id": "sample-16",
+              "image": "./assets/photos/gallery-281.webp"
+            },
+            {
+              "id": "sample-17",
+              "image": "./assets/photos/gallery-282.webp"
+            },
+            {
+              "id": "sample-18",
+              "image": "./assets/photos/gallery-283.webp"
+            }
+          ],
+          "key": "model-classic-4",
+          "url": "#/photo-models/model-classic?variant=3"
+        },
+        {
+          "title": "Legacy Wispy",
+          "variantLabel": "Wispy",
+          "text": "Wispy cloud sky replacement",
+          "image": "./assets/images/models/hover/example-0586.webp",
+          "beforeImage": "./assets/images/models/hover/example-0587.webp",
+          "afterImage": "./assets/images/models/hover/example-0586.webp",
+          "popupOnly": true,
+          "linkKey": "group-1",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-308.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-309.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-310.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-311.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-312.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-313.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-314.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-315.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-316.webp"
+            }
+          ],
+          "key": "model-classic-5",
+          "url": "#/photo-models/model-classic?variant=4"
+        },
+        {
+          "title": "Legacy Blue Sky",
+          "variantLabel": "Blue Sky",
+          "text": "Natural blue sky replacement",
+          "image": "./assets/photos/cover-143.webp",
+          "beforeImage": "./assets/photos/cover-144.webp",
+          "afterImage": "./assets/photos/cover-143.webp",
+          "popupOnly": true,
+          "linkKey": "group-1",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-219.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-220.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-221.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-222.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-223.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-224.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-225.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-226.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-227.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-228.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-229.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-230.webp"
+            }
+          ],
+          "key": "model-classic-6",
+          "url": "#/photo-models/model-classic?variant=5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-lisa",
+    "category": "photo",
+    "title": "Lisa",
+    "author": "AutoHDR",
+    "credits": 1,
+    "rating": 2.5,
+    "reviewCount": 10,
+    "isPreview": true,
+    "family": {
+      "key": "model-lisa",
+      "displayTitle": "Lisa",
+      "creator": "AutoHDR",
+      "labels": [
+        "Legacy"
+      ],
+      "members": [
+        {
+          "title": "Lisa",
+          "variantLabel": "Lisa",
+          "text": "Extra pop & deep window pulls",
+          "image": "./assets/images/models/hover/example-0576.webp",
+          "beforeImage": "./assets/images/models/hover/example-0577.webp",
+          "afterImage": "./assets/images/models/hover/example-0576.webp",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-162.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-163.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-164.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-165.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-166.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-167.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-168.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-169.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-170.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-171.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-172.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-173.webp"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/photos/gallery-174.webp"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/photos/gallery-175.webp"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/photos/gallery-176.webp"
+            },
+            {
+              "id": "sample-16",
+              "image": "./assets/photos/gallery-177.webp"
+            },
+            {
+              "id": "sample-17",
+              "image": "./assets/photos/gallery-178.webp"
+            },
+            {
+              "id": "sample-18",
+              "image": "./assets/photos/gallery-179.webp"
+            }
+          ],
+          "key": "model-lisa-1",
+          "url": "#/photo-models/model-lisa"
+        },
+        {
+          "title": "Legacy Fluffy Wispy",
+          "variantLabel": "Fluffy Wispy",
+          "text": "Fluffy wispy cloud sky replacement",
+          "image": "./assets/images/models/hover/example-0584.webp",
+          "beforeImage": "./assets/images/models/hover/example-0585.webp",
+          "afterImage": "./assets/images/models/hover/example-0584.webp",
+          "popupOnly": true,
+          "linkKey": "group-1",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-284.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-285.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-286.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-287.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-288.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-289.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-290.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-291.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-292.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-293.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-294.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-295.webp"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/photos/gallery-296.webp"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/photos/gallery-297.webp"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/photos/gallery-298.webp"
+            },
+            {
+              "id": "sample-16",
+              "image": "./assets/photos/gallery-299.webp"
+            },
+            {
+              "id": "sample-17",
+              "image": "./assets/photos/gallery-300.webp"
+            },
+            {
+              "id": "sample-18",
+              "image": "./assets/photos/gallery-301.webp"
+            },
+            {
+              "id": "sample-19",
+              "image": "./assets/photos/gallery-302.webp"
+            },
+            {
+              "id": "sample-20",
+              "image": "./assets/photos/gallery-303.webp"
+            },
+            {
+              "id": "sample-21",
+              "image": "./assets/photos/gallery-304.webp"
+            },
+            {
+              "id": "sample-22",
+              "image": "./assets/photos/gallery-305.webp"
+            },
+            {
+              "id": "sample-23",
+              "image": "./assets/photos/gallery-306.webp"
+            },
+            {
+              "id": "sample-24",
+              "image": "./assets/photos/gallery-307.webp"
+            }
+          ],
+          "key": "model-lisa-2",
+          "url": "#/photo-models/model-lisa?variant=1"
+        },
+        {
+          "title": "Legacy Fluffy",
+          "variantLabel": "Fluffy",
+          "text": "Fluffy cloud sky replacement",
+          "image": "./assets/photos/cover-145.webp",
+          "beforeImage": "./assets/photos/cover-146.webp",
+          "afterImage": "./assets/photos/cover-145.webp",
+          "popupOnly": true,
+          "linkKey": "group-1",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-266.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-267.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-268.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-269.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-270.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-271.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-272.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-273.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-274.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-275.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-276.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-277.webp"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/photos/gallery-278.webp"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/photos/gallery-279.webp"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/photos/gallery-280.webp"
+            },
+            {
+              "id": "sample-16",
+              "image": "./assets/photos/gallery-281.webp"
+            },
+            {
+              "id": "sample-17",
+              "image": "./assets/photos/gallery-282.webp"
+            },
+            {
+              "id": "sample-18",
+              "image": "./assets/photos/gallery-283.webp"
+            }
+          ],
+          "key": "model-lisa-3",
+          "url": "#/photo-models/model-lisa?variant=2"
+        },
+        {
+          "title": "Legacy Wispy",
+          "variantLabel": "Wispy",
+          "text": "Wispy cloud sky replacement",
+          "image": "./assets/images/models/hover/example-0586.webp",
+          "beforeImage": "./assets/images/models/hover/example-0587.webp",
+          "afterImage": "./assets/images/models/hover/example-0586.webp",
+          "popupOnly": true,
+          "linkKey": "group-1",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-308.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-309.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-310.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-311.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-312.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-313.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-314.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-315.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-316.webp"
+            }
+          ],
+          "key": "model-lisa-4",
+          "url": "#/photo-models/model-lisa?variant=3"
+        },
+        {
+          "title": "Legacy Blue Sky",
+          "variantLabel": "Blue Sky",
+          "text": "Natural blue sky replacement",
+          "image": "./assets/photos/cover-143.webp",
+          "beforeImage": "./assets/photos/cover-144.webp",
+          "afterImage": "./assets/photos/cover-143.webp",
+          "popupOnly": true,
+          "linkKey": "group-1",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-219.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-220.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-221.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-222.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-223.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-224.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-225.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-226.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-227.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-228.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-229.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-230.webp"
+            }
+          ],
+          "key": "model-lisa-5",
+          "url": "#/photo-models/model-lisa?variant=4"
+        },
+        {
+          "title": "Legacy Original Sky",
+          "variantLabel": "Original Sky",
+          "text": "No sky replacement",
+          "image": "./assets/photos/cover-141.webp",
+          "beforeImage": "./assets/photos/cover-142.webp",
+          "afterImage": "./assets/photos/cover-141.webp",
+          "popupOnly": true,
+          "linkKey": "group-1",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-206.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-207.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-208.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-209.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-210.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-211.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-212.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-213.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-214.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-215.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-216.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-217.webp"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/photos/gallery-218.webp"
+            }
+          ],
+          "key": "model-lisa-6",
+          "url": "#/photo-models/model-lisa?variant=5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-staging",
+    "category": "photo",
+    "title": "Staging",
+    "author": "AutoHDR",
+    "credits": 5,
+    "rating": 4.5,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "model-staging",
+      "displayTitle": "Staging",
+      "creator": "AutoHDR",
+      "labels": [
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Modern Staging",
+          "variantLabel": "Modern",
+          "text": "Add modern style furniture",
+          "image": "./assets/images/listing/staging/modern-living-room.jpg",
+          "key": "model-staging-1",
+          "url": "#/photo-models/model-staging"
+        },
+        {
+          "title": "Scandinavian Staging",
+          "variantLabel": "Scandinavian",
+          "text": "Add Scandanavian style furniture",
+          "image": "./assets/images/listing/staging/scandinavian-living-room.jpg",
+          "key": "model-staging-2",
+          "url": "#/photo-models/model-staging?variant=1"
+        },
+        {
+          "title": "Coastal Staging",
+          "variantLabel": "Coastal",
+          "text": "Add Coastal style furniture",
+          "image": "./assets/images/listing/staging/coastal-living-room.jpg",
+          "key": "model-staging-3",
+          "url": "#/photo-models/model-staging?variant=2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-grass",
+    "category": "photo",
+    "title": "Grass",
+    "author": "AutoHDR",
+    "credits": 1,
+    "rating": 4.8,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "model-grass",
+      "creator": "AutoHDR",
+      "labels": [
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Grass",
+          "text": "Grass greening/replacement",
+          "image": "./assets/images/listing/models/grass.jpg",
+          "beforeImage": "./assets/images/marketing/home/post-processing/grass-before.jpg",
+          "afterImage": "./assets/images/marketing/home/post-processing/grass-after.jpg",
+          "key": "model-grass-1",
+          "url": "#/photo-models/model-grass"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-de-clutter",
+    "category": "photo",
+    "title": "De-clutter",
+    "author": "AutoHDR",
+    "credits": 1,
+    "rating": 4.9,
+    "reviewCount": 35,
+    "isPreview": true,
+    "family": {
+      "key": "model-de-clutter",
+      "creator": "AutoHDR",
+      "labels": [
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "De-clutter",
+          "text": "Remove junk and clutter",
+          "image": "./assets/images/listing/models/declutter.jpg",
+          "beforeImage": "./assets/images/marketing/capabilities/auto-decluttering-before.jpg",
+          "afterImage": "./assets/images/marketing/capabilities/auto-decluttering-after.jpg",
+          "key": "model-de-clutter-1",
+          "url": "#/photo-models/model-de-clutter"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-autoremove",
+    "category": "photo",
+    "title": "AutoRemove",
+    "author": "AutoHDR",
+    "credits": 1,
+    "rating": 4.9,
+    "reviewCount": 35,
+    "isPreview": true,
+    "family": {
+      "key": "model-autoremove",
+      "creator": "AutoHDR",
+      "labels": [
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "AutoRemove",
+          "variantLabel": "Hyper-realistic",
+          "text": "Extremely realistic object removal",
+          "image": "./assets/images/listing/models/autoremove-after.jpg",
+          "beforeImage": "./assets/images/listing/models/autoremove-before.jpg",
+          "afterImage": "./assets/images/listing/models/autoremove-after.jpg",
+          "key": "model-autoremove-1",
+          "url": "#/photo-models/model-autoremove"
+        },
+        {
+          "title": "AutoRemove",
+          "variantLabel": "Fast",
+          "text": "Fast, free",
+          "image": "./assets/images/listing/models/autoremove-after.jpg",
+          "beforeImage": "./assets/images/listing/models/autoremove-before.jpg",
+          "afterImage": "./assets/images/listing/models/autoremove-after.jpg",
+          "key": "model-autoremove-2",
+          "url": "#/photo-models/model-autoremove?variant=1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-re-paint",
+    "category": "photo",
+    "title": "Re-paint",
+    "author": "AutoHDR",
+    "credits": 0,
+    "rating": 2.5,
+    "reviewCount": 10,
+    "isPreview": true,
+    "family": {
+      "key": "model-re-paint",
+      "creator": "AutoHDR",
+      "labels": [
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Re-paint",
+          "text": "HEX-based wall re-painting",
+          "image": "./assets/images/listing/models/repaint-after.jpg",
+          "beforeImage": "./assets/images/listing/models/repaint-before.jpg",
+          "afterImage": "./assets/images/listing/models/repaint-after.jpg",
+          "key": "model-re-paint-1",
+          "url": "#/photo-models/model-re-paint"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-twilight-purple",
+    "category": "photo",
+    "title": "Twilight Purple",
+    "author": "AutoHDR",
+    "credits": 1,
+    "rating": 2.5,
+    "reviewCount": 10,
+    "isPreview": true,
+    "family": {
+      "key": "model-twilight-purple",
+      "creator": "AutoHDR",
+      "labels": [
+        "RAW-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Twilight Purple",
+          "text": "Midnight skies for shoots at dusk",
+          "image": "./assets/images/models/hover/example-0582.webp",
+          "beforeImage": "./assets/images/models/hover/example-0583.webp",
+          "afterImage": "./assets/images/models/hover/example-0582.webp",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-249.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-250.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-251.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-252.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-253.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-254.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-255.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-256.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-257.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-258.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-259.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-260.webp"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/photos/gallery-261.webp"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/photos/gallery-262.webp"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/photos/gallery-263.webp"
+            },
+            {
+              "id": "sample-16",
+              "image": "./assets/photos/gallery-264.webp"
+            },
+            {
+              "id": "sample-17",
+              "image": "./assets/photos/gallery-265.webp"
+            }
+          ],
+          "key": "model-twilight-purple-1",
+          "url": "#/photo-models/model-twilight-purple"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-twilight-pink",
+    "category": "photo",
+    "title": "Twilight Pink",
+    "author": "AutoHDR",
+    "credits": 1,
+    "rating": 3.1,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "model-twilight-pink",
+      "creator": "AutoHDR",
+      "labels": [
+        "RAW-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Twilight Pink",
+          "text": "Pink skies for shoots at dusk",
+          "image": "./assets/images/models/hover/example-0580.webp",
+          "beforeImage": "./assets/images/models/hover/example-0581.webp",
+          "afterImage": "./assets/images/models/hover/example-0580.webp",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-231.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-232.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-233.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-234.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-235.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-236.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-237.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-238.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-239.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-240.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-241.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-242.webp"
+            },
+            {
+              "id": "sample-13",
+              "image": "./assets/photos/gallery-243.webp"
+            },
+            {
+              "id": "sample-14",
+              "image": "./assets/photos/gallery-244.webp"
+            },
+            {
+              "id": "sample-15",
+              "image": "./assets/photos/gallery-245.webp"
+            },
+            {
+              "id": "sample-16",
+              "image": "./assets/photos/gallery-246.webp"
+            },
+            {
+              "id": "sample-17",
+              "image": "./assets/photos/gallery-247.webp"
+            },
+            {
+              "id": "sample-18",
+              "image": "./assets/photos/gallery-248.webp"
+            }
+          ],
+          "key": "model-twilight-pink-1",
+          "url": "#/photo-models/model-twilight-pink"
+        }
+      ]
+    }
+  },
+  {
+    "id": "model-twilight-golden",
+    "category": "photo",
+    "title": "Twilight Golden",
+    "author": "AutoHDR",
+    "credits": 1,
+    "rating": 3.1,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "model-twilight-golden",
+      "creator": "AutoHDR",
+      "labels": [
+        "RAW-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Twilight Golden",
+          "text": "Golden skies for shoots at dusk",
+          "image": "./assets/images/models/hover/twilight_golden_hover_pair_after.webp",
+          "beforeImage": "./assets/images/models/hover/twilight_golden_hover_pair_before.webp",
+          "afterImage": "./assets/images/models/hover/twilight_golden_hover_pair_after.webp",
+          "examples": [
+            {
+              "id": "sample-1",
+              "image": "./assets/photos/gallery-317.webp"
+            },
+            {
+              "id": "sample-2",
+              "image": "./assets/photos/gallery-318.webp"
+            },
+            {
+              "id": "sample-3",
+              "image": "./assets/photos/gallery-319.webp"
+            },
+            {
+              "id": "sample-4",
+              "image": "./assets/photos/gallery-320.webp"
+            },
+            {
+              "id": "sample-5",
+              "image": "./assets/photos/gallery-321.webp"
+            },
+            {
+              "id": "sample-6",
+              "image": "./assets/photos/gallery-322.webp"
+            },
+            {
+              "id": "sample-7",
+              "image": "./assets/photos/gallery-323.webp"
+            },
+            {
+              "id": "sample-8",
+              "image": "./assets/photos/gallery-324.webp"
+            },
+            {
+              "id": "sample-9",
+              "image": "./assets/photos/gallery-325.webp"
+            },
+            {
+              "id": "sample-10",
+              "image": "./assets/photos/gallery-326.webp"
+            },
+            {
+              "id": "sample-11",
+              "image": "./assets/photos/gallery-327.webp"
+            },
+            {
+              "id": "sample-12",
+              "image": "./assets/photos/gallery-328.webp"
+            }
+          ],
+          "key": "model-twilight-golden-1",
+          "url": "#/photo-models/model-twilight-golden"
+        }
+      ]
+    }
+  },
+  {
+    "id": "preset-pink-silk",
+    "category": "presets",
+    "title": "Pink Silk",
+    "author": "Matt Gia",
+    "credits": 5,
+    "rating": 0,
+    "reviewCount": 0,
+    "isPreview": false,
+    "family": {
+      "key": "preset-pink-silk",
+      "labels": [
+        "Preset",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Pink Silk",
+          "text": "Turns a daytime or evening photo into a hyper-realistic twilight photo.",
+          "image": "./assets/presets/preset-pink-silk-output.avif",
+          "beforeImage": "./assets/presets/preset-pink-silk-input.avif",
+          "afterImage": "./assets/presets/preset-pink-silk-output.avif",
+          "key": "preset-pink-silk-1",
+          "url": "#/photo-presets/preset-pink-silk"
+        }
+      ]
+    },
+    "mobileRating": 4.9
+  },
+  {
+    "id": "preset-skyfall",
+    "category": "presets",
+    "title": "Skyfall",
+    "author": "Matt Gia",
+    "credits": 5,
+    "rating": 0,
+    "reviewCount": 0,
+    "isPreview": false,
+    "family": {
+      "key": "preset-skyfall",
+      "labels": [
+        "Preset",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Skyfall",
+          "text": "Creates a cinematic, moody, James Bond-style edit with long shadows cast by light pouring in from the windows.",
+          "image": "./assets/presets/preset-skyfall-output.avif",
+          "beforeImage": "./assets/presets/preset-skyfall-input.avif",
+          "afterImage": "./assets/presets/preset-skyfall-output.avif",
+          "key": "preset-skyfall-1",
+          "url": "#/photo-presets/preset-skyfall"
+        }
+      ]
+    },
+    "mobileRating": 4.9
+  },
+  {
+    "id": "preset-nantucket-summer-hosting",
+    "category": "presets",
+    "title": "Nantucket Summer Hosting",
+    "author": "Matt Gia",
+    "credits": 6,
+    "rating": 0,
+    "reviewCount": 0,
+    "isPreview": false,
+    "family": {
+      "key": "preset-nantucket-summer-hosting",
+      "labels": [
+        "Preset",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Nantucket Summer Hosting",
+          "text": "Relights the scene to the golden, airy vibe of a Nantucket summer evening.",
+          "image": "./assets/presets/preset-nantucket-summer-hosting-output.avif",
+          "beforeImage": "./assets/presets/preset-nantucket-summer-hosting-input.avif",
+          "afterImage": "./assets/presets/preset-nantucket-summer-hosting-output.avif",
+          "key": "preset-nantucket-summer-hosting-1",
+          "url": "#/photo-presets/preset-nantucket-summer-hosting"
+        }
+      ]
+    },
+    "mobileRating": 4.6
+  },
+  {
+    "id": "preset-golden-edge",
+    "category": "presets",
+    "title": "Golden Edge",
+    "author": "David Eby",
+    "credits": 5,
+    "rating": 0,
+    "reviewCount": 0,
+    "isPreview": false,
+    "family": {
+      "key": "preset-golden-edge",
+      "labels": [
+        "Preset",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Golden Edge",
+          "text": "Soft amber highlights, gently cool shadows and delicate edge lighting create a restrained golden-hour warmth.",
+          "image": "./assets/presets/preset-golden-edge-output.avif",
+          "afterImage": "./assets/presets/preset-golden-edge-output.avif",
+          "key": "preset-golden-edge-1",
+          "url": "#/photo-presets/preset-golden-edge"
+        }
+      ]
+    },
+    "mobileRating": 4.9
+  },
+  {
+    "id": "preset-spectral-offset",
+    "category": "presets",
+    "title": "Spectral Offset",
+    "author": "David Eby",
+    "credits": 5,
+    "rating": 0,
+    "reviewCount": 0,
+    "isPreview": false,
+    "family": {
+      "key": "preset-spectral-offset",
+      "labels": [
+        "Preset",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Spectral Offset",
+          "text": "Sharp monochrome architecture edged with narrow red and cyan echoes.",
+          "image": "./assets/presets/preset-spectral-offset-output.avif",
+          "afterImage": "./assets/presets/preset-spectral-offset-output.avif",
+          "key": "preset-spectral-offset-1",
+          "url": "#/photo-presets/preset-spectral-offset"
+        }
+      ]
+    },
+    "mobileRating": 4.7
+  },
+  {
+    "id": "preset-cloud-streak-architecture",
+    "category": "presets",
+    "title": "Cloud-streak architecture",
+    "author": "David Eby",
+    "credits": 5,
+    "rating": 0,
+    "reviewCount": 0,
+    "isPreview": false,
+    "family": {
+      "key": "preset-cloud-streak-architecture",
+      "labels": [
+        "Preset",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Cloud-streak architecture",
+          "text": "Soft cloud streaks create atmospheric movement above sharply defined architecture.",
+          "image": "./assets/presets/preset-cloud-streak-architecture-output.avif",
+          "afterImage": "./assets/presets/preset-cloud-streak-architecture-output.avif",
+          "key": "preset-cloud-streak-architecture-1",
+          "url": "#/photo-presets/preset-cloud-streak-architecture"
+        }
+      ]
+    },
+    "mobileRating": 4.7
+  },
+  {
+    "id": "preset-noir-echo",
+    "category": "presets",
+    "title": "Noir Echo",
+    "author": "David Eby",
+    "credits": 5,
+    "rating": 0,
+    "reviewCount": 0,
+    "isPreview": false,
+    "family": {
+      "key": "preset-noir-echo",
+      "labels": [
+        "Preset",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Noir Echo",
+          "text": "High-contrast black-and-white architecture against near-black, with translucent horizontal exposure trails fading into darkness for a cinematic fashion-editorial feel.",
+          "image": "./assets/presets/preset-noir-echo-output.avif",
+          "afterImage": "./assets/presets/preset-noir-echo-output.avif",
+          "key": "preset-noir-echo-1",
+          "url": "#/photo-presets/preset-noir-echo"
+        }
+      ]
+    },
+    "mobileRating": 4.8
+  },
+  {
+    "id": "preset-melt-descent",
+    "category": "presets",
+    "title": "Melt Descent",
+    "author": "Trevor Melton",
+    "credits": 1,
+    "rating": 0,
+    "reviewCount": 0,
+    "isPreview": false,
+    "family": {
+      "key": "preset-melt-descent",
+      "labels": [
+        "Preset",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Melt Descent",
+          "text": "Adds one woman naturally descending the stairs, with subtle motion blur on her movement while the property remains sharp and unchanged.",
+          "image": "./assets/presets/preset-melt-descent-output.avif",
+          "beforeImage": "./assets/presets/preset-melt-descent-input.avif",
+          "afterImage": "./assets/presets/preset-melt-descent-output.avif",
+          "key": "preset-melt-descent-1",
+          "url": "#/photo-presets/preset-melt-descent"
+        }
+      ]
+    },
+    "mobileRating": 4.8
+  },
+  {
+    "id": "preset-melt-blue-hour",
+    "category": "presets",
+    "title": "Melt Blue Hour",
+    "author": "Trevor Melton",
+    "credits": 1,
+    "rating": 0,
+    "reviewCount": 0,
+    "isPreview": false,
+    "family": {
+      "key": "preset-melt-blue-hour",
+      "labels": [
+        "Preset",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Melt Blue Hour",
+          "text": "Relights the whole exterior to deep-blue, long-exposure twilight, removing daylight shadows while keeping the property readable.",
+          "image": "./assets/presets/preset-melt-blue-hour-output.avif",
+          "afterImage": "./assets/presets/preset-melt-blue-hour-output.avif",
+          "key": "preset-melt-blue-hour-1",
+          "url": "#/photo-presets/preset-melt-blue-hour"
+        }
+      ]
+    },
+    "mobileRating": 4.9
+  },
+  {
+    "id": "preset-melt-golden-hour",
+    "category": "presets",
+    "title": "Melt Golden Hour",
+    "author": "Trevor Melton",
+    "credits": 1,
+    "rating": 0,
+    "reviewCount": 0,
+    "isPreview": false,
+    "family": {
+      "key": "preset-melt-golden-hour",
+      "labels": [
+        "Preset",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Melt Golden Hour",
+          "text": "Combines whole-scene late-day relighting with a few incidental birds at believable distance.",
+          "image": "./assets/presets/preset-melt-golden-hour-output.avif",
+          "afterImage": "./assets/presets/preset-melt-golden-hour-output.avif",
+          "key": "preset-melt-golden-hour-1",
+          "url": "#/photo-presets/preset-melt-golden-hour"
+        }
+      ]
+    },
+    "mobileRating": 4.6
+  },
+  {
+    "id": "preset-melt-afternoon-rain",
+    "category": "presets",
+    "title": "Melt Afternoon Rain",
+    "author": "Trevor Melton",
+    "credits": 1,
+    "rating": 0,
+    "reviewCount": 0,
+    "isPreview": false,
+    "family": {
+      "key": "preset-melt-afternoon-rain",
+      "labels": [
+        "Preset",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Melt Afternoon Rain",
+          "text": "Replaces only the existing sky with soft clearing clouds, blue openings, and a quiet fragment of one distant rainbow.",
+          "image": "./assets/presets/preset-melt-afternoon-rain-output.avif",
+          "afterImage": "./assets/presets/preset-melt-afternoon-rain-output.avif",
+          "key": "preset-melt-afternoon-rain-1",
+          "url": "#/photo-presets/preset-melt-afternoon-rain"
+        }
+      ]
+    },
+    "mobileRating": 4.9
+  },
+  {
+    "id": "preset-melt-natural-light-birds",
+    "category": "presets",
+    "title": "Melt Natural Light & Birds",
+    "author": "Trevor Melton",
+    "credits": 1,
+    "rating": 0,
+    "reviewCount": 0,
+    "isPreview": false,
+    "family": {
+      "key": "preset-melt-natural-light-birds",
+      "labels": [
+        "Preset",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Melt Natural Light & Birds",
+          "text": "Adds a few small, distant birds to suitable open sky and gives existing daylight a clean, dimensional finish.",
+          "image": "./assets/presets/preset-melt-natural-light-birds-output.avif",
+          "afterImage": "./assets/presets/preset-melt-natural-light-birds-output.avif",
+          "key": "preset-melt-natural-light-birds-1",
+          "url": "#/photo-presets/preset-melt-natural-light-birds"
+        }
+      ]
+    },
+    "mobileRating": 4.6
+  },
+  {
+    "id": "preset-melt-construction",
+    "category": "presets",
+    "title": "Melt Construction",
+    "author": "Trevor Melton",
+    "credits": 1,
+    "rating": 0,
+    "reviewCount": 0,
+    "isPreview": false,
+    "family": {
+      "key": "preset-melt-construction",
+      "labels": [
+        "Preset",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Melt Construction",
+          "text": "Adds a small group of construction workers at different depths in a progress photo.",
+          "image": "./assets/presets/preset-melt-construction-output.avif",
+          "beforeImage": "./assets/presets/preset-melt-construction-input.avif",
+          "afterImage": "./assets/presets/preset-melt-construction-output.avif",
+          "key": "preset-melt-construction-1",
+          "url": "#/photo-presets/preset-melt-construction"
+        }
+      ]
+    },
+    "mobileRating": 4.9
+  },
+  {
+    "id": "preset-melt-learning",
+    "category": "presets",
+    "title": "Melt Learning",
+    "author": "Trevor Melton",
+    "credits": 1,
+    "rating": 0,
+    "reviewCount": 0,
+    "isPreview": false,
+    "family": {
+      "key": "preset-melt-learning",
+      "labels": [
+        "Preset",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Melt Learning",
+          "text": "Adds a natural mix of teachers and students to an otherwise empty school photograph, making a completed renovation feel active and lived-in while keeping the architecture as the subject.",
+          "image": "./assets/presets/preset-melt-learning-output.avif",
+          "beforeImage": "./assets/presets/preset-melt-learning-input.avif",
+          "afterImage": "./assets/presets/preset-melt-learning-output.avif",
+          "key": "preset-melt-learning-1",
+          "url": "#/photo-presets/preset-melt-learning"
+        }
+      ]
+    },
+    "mobileRating": 4.8
+  },
+  {
+    "id": "preset-melt-classic",
+    "category": "presets",
+    "title": "Melt Classic",
+    "author": "Trevor Melton",
+    "credits": 1,
+    "rating": 0,
+    "reviewCount": 0,
+    "isPreview": false,
+    "family": {
+      "key": "preset-melt-classic",
+      "labels": [
+        "Preset",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Melt Classic",
+          "text": "Adds a couple with a classic Mercedes Bens car into the scene.",
+          "image": "./assets/presets/preset-melt-classic-output.avif",
+          "beforeImage": "./assets/presets/preset-melt-classic-input.avif",
+          "afterImage": "./assets/presets/preset-melt-classic-output.avif",
+          "key": "preset-melt-classic-1",
+          "url": "#/photo-presets/preset-melt-classic"
+        }
+      ]
+    },
+    "mobileRating": 4.6
+  },
+  {
+    "id": "preset-melt-flex",
+    "category": "presets",
+    "title": "Melt Flex",
+    "author": "Trevor Melton",
+    "credits": 1,
+    "rating": 0,
+    "reviewCount": 0,
+    "isPreview": false,
+    "family": {
+      "key": "preset-melt-flex",
+      "labels": [
+        "Preset",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Melt Flex",
+          "text": "Adds high end luxury cars to the driveway of the property.",
+          "image": "./assets/presets/preset-melt-flex-output.avif",
+          "beforeImage": "./assets/presets/preset-melt-flex-input.avif",
+          "afterImage": "./assets/presets/preset-melt-flex-output.avif",
+          "key": "preset-melt-flex-1",
+          "url": "#/photo-presets/preset-melt-flex"
+        }
+      ]
+    },
+    "mobileRating": 4.6
+  },
+  {
+    "id": "preset-stark-coastal-light",
+    "category": "presets",
+    "title": "Stark Coastal Light",
+    "author": "Matt Gia",
+    "credits": 5,
+    "rating": 0,
+    "reviewCount": 0,
+    "isPreview": false,
+    "family": {
+      "key": "preset-stark-coastal-light",
+      "labels": [
+        "Preset",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Stark Coastal Light",
+          "text": "Reduces ambient light, turns off lights, and creates light rays reflecting off of the subject.",
+          "image": "./assets/presets/preset-stark-coastal-light-output.avif",
+          "afterImage": "./assets/presets/preset-stark-coastal-light-output.avif",
+          "key": "preset-stark-coastal-light-1",
+          "url": "#/photo-presets/preset-stark-coastal-light"
+        }
+      ]
+    },
+    "mobileRating": 4.9
+  },
+  {
+    "id": "preset-nantucket",
+    "category": "presets",
+    "title": "Nantucket",
+    "author": "Matt Gia",
+    "credits": 5,
+    "rating": 0,
+    "reviewCount": 0,
+    "isPreview": false,
+    "family": {
+      "key": "preset-nantucket",
+      "labels": [
+        "Preset",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Nantucket",
+          "text": "This preset makes the viewer feel like they're in a coastal home with a dreamy mist and golden hour light stretching in during summertime.\n\nIt adds a flash composite look on furniture and amplifies/creates, if there is none, a golden luminous natural light and a premium architectural photography look and feel.",
+          "image": "./assets/presets/preset-nantucket-output.avif",
+          "afterImage": "./assets/presets/preset-nantucket-output.avif",
+          "key": "preset-nantucket-1",
+          "url": "#/photo-presets/preset-nantucket"
+        }
+      ]
+    },
+    "mobileRating": 4.6
+  },
+  {
+    "id": "clip-lamborghini-arrival-v1",
+    "category": "video-presets",
+    "title": "Lamborghini Arrival V1",
+    "author": "Matt Gia",
+    "rating": 4.5,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "clip-lamborghini-arrival-v1",
+      "labels": [
+        "photo-to-video"
+      ],
+      "members": [
+        {
+          "title": "Lamborghini Arrival V1",
+          "text": "A cinematic homecoming, made from six photos of one property.",
+          "image": "./assets/presets/arrival-poster.jpg",
+          "playSrc": "./assets/presets/arrival-native.mp4",
+          "key": "clip-lamborghini-arrival-v1-1",
+          "url": "#/video-presets/clip-lamborghini-arrival-v1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "clip-low-exterior-tilt-and-rush",
+    "category": "video-presets",
+    "title": "Low Exterior Tilt and Rush",
+    "author": "Tyler McGee",
+    "rating": 3.1,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "clip-low-exterior-tilt-and-rush",
+      "labels": [
+        "photo-to-video"
+      ],
+      "members": [
+        {
+          "title": "Low Exterior Tilt and Rush",
+          "text": "A low exterior angle tilts upward and accelerates toward the home.",
+          "image": "./assets/presets/clip-low-exterior-tilt-and-rush.jpg",
+          "playSrc": "./assets/presets/clip-low-exterior-tilt-and-rush.mp4",
+          "key": "clip-low-exterior-tilt-and-rush-1",
+          "url": "#/video-presets/clip-low-exterior-tilt-and-rush"
+        }
+      ]
+    }
+  },
+  {
+    "id": "clip-pool-pullback-and-whip",
+    "category": "video-presets",
+    "title": "Pool Pullback and Whip",
+    "author": "JT Visuals",
+    "rating": 3.1,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "clip-pool-pullback-and-whip",
+      "labels": [
+        "photo-to-video"
+      ],
+      "members": [
+        {
+          "title": "Pool Pullback and Whip",
+          "text": "Pull back from the pool, then whip into the next view.",
+          "image": "./assets/presets/clip-pool-pullback-and-whip.jpg",
+          "playSrc": "./assets/presets/clip-pool-pullback-and-whip.mp4",
+          "key": "clip-pool-pullback-and-whip-1",
+          "url": "#/video-presets/clip-pool-pullback-and-whip"
+        }
+      ]
+    }
+  },
+  {
+    "id": "clip-car-arrival-and-walk-to-door",
+    "category": "video-presets",
+    "title": "Car Arrival and Walk to Door",
+    "author": "Jason Timpson",
+    "rating": 2.5,
+    "reviewCount": 10,
+    "isPreview": true,
+    "family": {
+      "key": "clip-car-arrival-and-walk-to-door",
+      "labels": [
+        "photo-to-video"
+      ],
+      "members": [
+        {
+          "title": "Car Arrival and Walk to Door",
+          "text": "A driveway arrival brings a lived-in moment to the property.",
+          "image": "./assets/presets/clip-car-arrival-and-walk-to-door.jpg",
+          "playSrc": "./assets/presets/clip-car-arrival-and-walk-to-door.mp4",
+          "key": "clip-car-arrival-and-walk-to-door-1",
+          "url": "#/video-presets/clip-car-arrival-and-walk-to-door"
+        }
+      ]
+    }
+  },
+  {
+    "id": "clip-arrival-kitchen-and-living-lifestyle",
+    "category": "video-presets",
+    "title": "Arrival Kitchen and Living Lifestyle",
+    "author": "David Eby",
+    "rating": 3.1,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "clip-arrival-kitchen-and-living-lifestyle",
+      "labels": [
+        "photo-to-video"
+      ],
+      "members": [
+        {
+          "title": "Arrival Kitchen and Living Lifestyle",
+          "text": "Everyday moments connect the entrance, kitchen and living room.",
+          "image": "./assets/presets/clip-arrival-kitchen-and-living-lifestyle.jpg",
+          "playSrc": "./assets/presets/clip-arrival-kitchen-and-living-lifestyle.mp4",
+          "key": "clip-arrival-kitchen-and-living-lifestyle-1",
+          "url": "#/video-presets/clip-arrival-kitchen-and-living-lifestyle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "clip-warm-bathroom-shadow-detail-and-reveal",
+    "category": "video-presets",
+    "title": "Warm Bathroom Shadow Detail and Reveal",
+    "author": "Tyler McGee",
+    "rating": 4.9,
+    "reviewCount": 35,
+    "isPreview": true,
+    "family": {
+      "key": "clip-warm-bathroom-shadow-detail-and-reveal",
+      "labels": [
+        "photo-to-video"
+      ],
+      "members": [
+        {
+          "title": "Warm Bathroom Shadow Detail and Reveal",
+          "text": "Warm shadows and close details lead into a bathroom reveal.",
+          "image": "./assets/presets/clip-warm-bathroom-shadow-detail-and-reveal.jpg",
+          "playSrc": "./assets/presets/clip-warm-bathroom-shadow-detail-and-reveal.mp4",
+          "key": "clip-warm-bathroom-shadow-detail-and-reveal-1",
+          "url": "#/video-presets/clip-warm-bathroom-shadow-detail-and-reveal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "clip-courtyard-sunrise-and-coastal-rush-montage",
+    "category": "video-presets",
+    "title": "Courtyard Sunrise and Coastal Rush Montage",
+    "author": "JT Visuals",
+    "rating": 4.8,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "clip-courtyard-sunrise-and-coastal-rush-montage",
+      "labels": [
+        "photo-to-video"
+      ],
+      "members": [
+        {
+          "title": "Courtyard Sunrise and Coastal Rush Montage",
+          "text": "Sunrise over the courtyard builds into a fast coastal reveal.",
+          "image": "./assets/presets/clip-courtyard-sunrise-and-coastal-rush-montage.jpg",
+          "playSrc": "./assets/presets/clip-courtyard-sunrise-and-coastal-rush-montage.mp4",
+          "key": "clip-courtyard-sunrise-and-coastal-rush-montage-1",
+          "url": "#/video-presets/clip-courtyard-sunrise-and-coastal-rush-montage"
+        }
+      ]
+    }
+  },
+  {
+    "id": "clip-five-shot-sunlit-architecture-montage",
+    "category": "video-presets",
+    "title": "Five Shot Sunlit Architecture Montage",
+    "author": "Jason Timpson",
+    "rating": 4.2,
+    "reviewCount": 15,
+    "isPreview": true,
+    "family": {
+      "key": "clip-five-shot-sunlit-architecture-montage",
+      "labels": [
+        "photo-to-video"
+      ],
+      "members": [
+        {
+          "title": "Five Shot Sunlit Architecture Montage",
+          "text": "Five sunlit views connect the home's architecture and interiors.",
+          "image": "./assets/presets/clip-five-shot-sunlit-architecture-montage.jpg",
+          "playSrc": "./assets/presets/clip-five-shot-sunlit-architecture-montage.mp4",
+          "key": "clip-five-shot-sunlit-architecture-montage-1",
+          "url": "#/video-presets/clip-five-shot-sunlit-architecture-montage"
+        }
+      ]
+    }
+  },
+  {
+    "id": "clip-pool-terrace-lifestyle",
+    "category": "video-presets",
+    "title": "Pool Terrace Lifestyle",
+    "author": "David Eby",
+    "rating": 4.5,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "clip-pool-terrace-lifestyle",
+      "labels": [
+        "photo-to-video"
+      ],
+      "members": [
+        {
+          "title": "Pool Terrace Lifestyle",
+          "text": "Relaxed poolside moments bring the terrace to life.",
+          "image": "./assets/presets/clip-pool-terrace-lifestyle.jpg",
+          "playSrc": "./assets/presets/clip-pool-terrace-lifestyle.mp4",
+          "key": "clip-pool-terrace-lifestyle-1",
+          "url": "#/video-presets/clip-pool-terrace-lifestyle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "clip-exterior-lights-out-and-interior-reveal",
+    "category": "video-presets",
+    "title": "Exterior Lights Out and Interior Reveal",
+    "author": "Tyler McGee",
+    "rating": 4.8,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "clip-exterior-lights-out-and-interior-reveal",
+      "labels": [
+        "photo-to-video"
+      ],
+      "members": [
+        {
+          "title": "Exterior Lights Out and Interior Reveal",
+          "text": "An exterior lighting change transitions into the interior.",
+          "image": "./assets/presets/clip-exterior-lights-out-and-interior-reveal.jpg",
+          "playSrc": "./assets/presets/clip-exterior-lights-out-and-interior-reveal.mp4",
+          "key": "clip-exterior-lights-out-and-interior-reveal-1",
+          "url": "#/video-presets/clip-exterior-lights-out-and-interior-reveal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "clip-kitchen-wide-and-detail-burst",
+    "category": "video-presets",
+    "title": "Kitchen Wide and Detail Burst",
+    "author": "JT Visuals",
+    "rating": 4.8,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "clip-kitchen-wide-and-detail-burst",
+      "labels": [
+        "photo-to-video"
+      ],
+      "members": [
+        {
+          "title": "Kitchen Wide and Detail Burst",
+          "text": "A wide kitchen view cuts into a quick burst of close details.",
+          "image": "./assets/presets/clip-kitchen-wide-and-detail-burst.jpg",
+          "playSrc": "./assets/presets/clip-kitchen-wide-and-detail-burst.mp4",
+          "key": "clip-kitchen-wide-and-detail-burst-1",
+          "url": "#/video-presets/clip-kitchen-wide-and-detail-burst"
+        }
+      ]
+    }
+  },
+  {
+    "id": "clip-glass-doors-and-curtains-close",
+    "category": "video-presets",
+    "title": "Glass Doors and Curtains Close",
+    "author": "Jason Timpson",
+    "rating": 2.5,
+    "reviewCount": 10,
+    "isPreview": true,
+    "family": {
+      "key": "clip-glass-doors-and-curtains-close",
+      "labels": [
+        "photo-to-video"
+      ],
+      "members": [
+        {
+          "title": "Glass Doors and Curtains Close",
+          "text": "Glass doors and curtains close in a coordinated finishing shot.",
+          "image": "./assets/presets/clip-glass-doors-and-curtains-close.jpg",
+          "playSrc": "./assets/presets/clip-glass-doors-and-curtains-close.mp4",
+          "key": "clip-glass-doors-and-curtains-close-1",
+          "url": "#/video-presets/clip-glass-doors-and-curtains-close"
+        }
+      ]
+    }
+  },
+  {
+    "id": "film-sunrise-autumn",
+    "category": "video",
+    "title": "Sunrise Autumn",
+    "author": "Clarenz Michael Ignacio",
+    "rating": 4.2,
+    "reviewCount": 15,
+    "isPreview": true,
+    "family": {
+      "key": "film-sunrise-autumn",
+      "labels": [
+        "photoshoot-to-video"
+      ],
+      "members": [
+        {
+          "title": "Sunrise Autumn",
+          "text": "A cinematic property tour with sunrise, autumn colors and day-to-night transitions.",
+          "image": "./assets/photos/film-sunrise-autumn.webp",
+          "playSrc": "./assets/tours/film-sunrise-autumn.mp4",
+          "key": "film-sunrise-autumn-1",
+          "url": "#/video-templates/film-sunrise-autumn"
+        }
+      ]
+    }
+  },
+  {
+    "id": "film-smooth-living",
+    "category": "video",
+    "title": "Smooth Living",
+    "author": "Vince Camarillo",
+    "rating": 3.1,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "film-smooth-living",
+      "labels": [
+        "photoshoot-to-video"
+      ],
+      "members": [
+        {
+          "title": "Smooth Living",
+          "text": "A smooth property showcase with natural colors, architectural details and flowing transitions.",
+          "image": "./assets/tours/film-smooth-living.jpg",
+          "playSrc": "./assets/tours/film-smooth-living.mp4",
+          "key": "film-smooth-living-1",
+          "url": "#/video-templates/film-smooth-living"
+        }
+      ]
+    }
+  },
+  {
+    "id": "film-aspirational-journey",
+    "category": "video",
+    "title": "Aspirational Journey",
+    "author": "David Eby",
+    "rating": 4.9,
+    "reviewCount": 35,
+    "isPreview": true,
+    "family": {
+      "key": "film-aspirational-journey",
+      "labels": [
+        "photoshoot-to-video"
+      ],
+      "members": [
+        {
+          "title": "Aspirational Journey",
+          "text": "A cinematic tour through distinctive architecture, inviting interiors and scenic outdoor spaces.",
+          "image": "./assets/tours/film-aspirational-journey.jpg",
+          "playSrc": "./assets/tours/film-aspirational-journey.mp4",
+          "key": "film-aspirational-journey-1",
+          "url": "#/video-templates/film-aspirational-journey"
+        }
+      ]
+    }
+  },
+  {
+    "id": "film-driven-together",
+    "category": "video",
+    "title": "Driven Together",
+    "author": "David Eby",
+    "rating": 2.5,
+    "reviewCount": 10,
+    "isPreview": true,
+    "family": {
+      "key": "film-driven-together",
+      "labels": [
+        "photoshoot-to-video"
+      ],
+      "members": [
+        {
+          "title": "Driven Together",
+          "text": "A cinematic property tour with sports cars and lifestyle moments.",
+          "image": "./assets/photos/film-driven-together.webp",
+          "playSrc": "./assets/tours/film-driven-together.mp4",
+          "key": "film-driven-together-1",
+          "url": "#/video-templates/film-driven-together"
+        }
+      ]
+    }
+  },
+  {
+    "id": "film-groove-estate",
+    "category": "video",
+    "title": "Groove Estate",
+    "author": "Vince Camarillo",
+    "rating": 4.5,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "film-groove-estate",
+      "labels": [
+        "photoshoot-to-video"
+      ],
+      "members": [
+        {
+          "title": "Groove Estate",
+          "text": "A rhythmic property showcase with clean colors, well-timed cuts and smooth transitions.",
+          "image": "./assets/photos/film-groove-estate.webp",
+          "playSrc": "./assets/tours/film-groove-estate.mp4",
+          "key": "film-groove-estate-1",
+          "url": "#/video-templates/film-groove-estate"
+        }
+      ]
+    }
+  },
+  {
+    "id": "film-perfect-world",
+    "category": "video",
+    "title": "Perfect World",
+    "author": "David Eby",
+    "rating": 4.2,
+    "reviewCount": 15,
+    "isPreview": true,
+    "family": {
+      "key": "film-perfect-world",
+      "labels": [
+        "photoshoot-to-video"
+      ],
+      "members": [
+        {
+          "title": "Perfect World",
+          "text": "A cinematic tour through rich interiors and outdoor amenities, from golden hour into evening.",
+          "image": "./assets/photos/film-perfect-world.webp",
+          "playSrc": "./assets/tours/film-perfect-world.mp4",
+          "key": "film-perfect-world-1",
+          "url": "#/video-templates/film-perfect-world"
+        }
+      ]
+    }
+  },
+  {
+    "id": "film-the-one",
+    "category": "video",
+    "title": "The One",
+    "author": "Clarenz Michael Ignacio",
+    "rating": 4.8,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "film-the-one",
+      "labels": [
+        "photoshoot-to-video"
+      ],
+      "members": [
+        {
+          "title": "The One",
+          "text": "A cinematic property showcase with elegant transitions, dramatic lighting and a romantic atmosphere.",
+          "image": "./assets/photos/film-the-one.webp",
+          "playSrc": "./assets/tours/film-the-one.mp4",
+          "key": "film-the-one-1",
+          "url": "#/video-templates/film-the-one"
+        }
+      ]
+    }
+  },
+  {
+    "id": "film-golden-penthouse",
+    "category": "video",
+    "title": "Golden Penthouse",
+    "author": "Matt Gia",
+    "rating": 4.2,
+    "reviewCount": 15,
+    "isPreview": true,
+    "family": {
+      "key": "film-golden-penthouse",
+      "labels": [
+        "photoshoot-to-video"
+      ],
+      "members": [
+        {
+          "title": "Golden Penthouse",
+          "text": "A vertical property tour with golden light and architectural details.",
+          "image": "./assets/photos/film-golden-penthouse.webp",
+          "playSrc": "./assets/tours/film-golden-penthouse.mp4",
+          "key": "film-golden-penthouse-1",
+          "url": "#/video-templates/film-golden-penthouse"
+        }
+      ]
+    }
+  },
+  {
+    "id": "film-i-had-to-tell-ya",
+    "category": "video",
+    "title": "I Had to Tell Ya",
+    "author": "Matt Gia",
+    "rating": 4.9,
+    "reviewCount": 35,
+    "isPreview": true,
+    "family": {
+      "key": "film-i-had-to-tell-ya",
+      "labels": [
+        "photoshoot-to-video"
+      ],
+      "members": [
+        {
+          "title": "I Had to Tell Ya",
+          "text": "A rhythmic property tour with precisely timed lighting changes.",
+          "image": "./assets/photos/film-i-had-to-tell-ya.webp",
+          "playSrc": "./assets/tours/film-i-had-to-tell-ya.mp4",
+          "key": "film-i-had-to-tell-ya-1",
+          "url": "#/video-templates/film-i-had-to-tell-ya"
+        }
+      ]
+    }
+  },
+  {
+    "id": "film-lumiere",
+    "category": "video",
+    "title": "Lumière",
+    "author": "Clarenz Michael Ignacio",
+    "rating": 2.5,
+    "reviewCount": 10,
+    "isPreview": true,
+    "family": {
+      "key": "film-lumiere",
+      "labels": [
+        "photoshoot-to-video"
+      ],
+      "members": [
+        {
+          "title": "Lumière",
+          "text": "A warm, resort-inspired property showcase with elegant architectural details.",
+          "image": "./assets/photos/film-lumiere.webp",
+          "playSrc": "./assets/tours/film-lumiere.mp4",
+          "key": "film-lumiere-1",
+          "url": "#/video-templates/film-lumiere"
+        }
+      ]
+    }
+  },
+  {
+    "id": "film-modern-hype",
+    "category": "video",
+    "title": "Modern Hype",
+    "author": "Matt Gia",
+    "rating": 3.1,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "film-modern-hype",
+      "labels": [
+        "photoshoot-to-video"
+      ],
+      "members": [
+        {
+          "title": "Modern Hype",
+          "text": "An energetic cinematic tour through architecture, interiors and outdoor spaces.",
+          "image": "./assets/photos/film-modern-hype.webp",
+          "playSrc": "./assets/tours/film-modern-hype.mp4",
+          "key": "film-modern-hype-1",
+          "url": "#/video-templates/film-modern-hype"
+        }
+      ]
+    }
+  },
+  {
+    "id": "film-morning-veil",
+    "category": "video",
+    "title": "Morning Veil",
+    "author": "Clarenz Michael Ignacio",
+    "rating": 4.8,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "film-morning-veil",
+      "labels": [
+        "photoshoot-to-video"
+      ],
+      "members": [
+        {
+          "title": "Morning Veil",
+          "text": "A cinematic property tour with soft morning light and warm, inviting interiors.",
+          "image": "./assets/photos/film-morning-veil.webp",
+          "playSrc": "./assets/tours/film-morning-veil.mp4",
+          "key": "film-morning-veil-1",
+          "url": "#/video-templates/film-morning-veil"
+        }
+      ]
+    }
+  },
+  {
+    "id": "film-swift-tour",
+    "category": "video",
+    "title": "Swift Tour",
+    "author": "Clarenz Michael Ignacio",
+    "rating": 4.8,
+    "reviewCount": 20,
+    "isPreview": true,
+    "family": {
+      "key": "film-swift-tour",
+      "labels": [
+        "photoshoot-to-video"
+      ],
+      "members": [
+        {
+          "title": "Swift Tour",
+          "text": "A fast-paced property showcase with clean colors, quick cuts and smooth transitions.",
+          "image": "./assets/photos/film-swift-tour.webp",
+          "playSrc": "./assets/tours/film-swift-tour.mp4",
+          "key": "film-swift-tour-1",
+          "url": "#/video-templates/film-swift-tour"
+        }
+      ]
+    }
+  },
+  {
+    "id": "preset-flash-fire",
+    "category": "presets",
+    "title": "Flash Fire",
+    "author": "Matt Gia",
+    "credits": 7,
+    "rating": 0,
+    "reviewCount": 0,
+    "isPreview": false,
+    "family": {
+      "key": "preset-flash-fire",
+      "creator": "Matt Gia",
+      "labels": [
+        "Preset",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Flash Fire",
+          "image": "./assets/presets/preset-flash-fire-output.webp",
+          "beforeImage": "./assets/presets/preset-flash-fire-input.webp",
+          "afterImage": "./assets/presets/preset-flash-fire-output.webp",
+          "key": "preset-flash-fire-1",
+          "url": "#/photo-presets/preset-flash-fire"
+        }
+      ]
+    },
+    "mobileRating": 4.7
+  },
+  {
+    "id": "preset-midnight-in-aspen",
+    "category": "presets",
+    "title": "Midnight in Aspen",
+    "author": "Matt Gia",
+    "credits": 5,
+    "rating": 0,
+    "reviewCount": 0,
+    "isPreview": false,
+    "family": {
+      "key": "preset-midnight-in-aspen",
+      "creator": "Matt Gia",
+      "labels": [
+        "Preset",
+        "edit-to-edit"
+      ],
+      "members": [
+        {
+          "title": "Midnight in Aspen",
+          "image": "./assets/presets/preset-midnight-in-aspen-output.webp",
+          "beforeImage": "./assets/presets/preset-midnight-in-aspen-input.webp",
+          "afterImage": "./assets/presets/preset-midnight-in-aspen-output.webp",
+          "key": "preset-midnight-in-aspen-1",
+          "url": "#/photo-presets/preset-midnight-in-aspen"
+        }
+      ]
+    },
+    "mobileRating": 4.8
+  }
+]

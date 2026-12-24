@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" class="geist_6d0feee9-module__x6aBla__variable antialiased">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; font-src 'self' file:; img-src 'self' file: data: blob:; media-src 'self' file: data: blob: https://autohdr-bounty-demo.vercel.app/interviews/; form-action 'none'; base-uri 'none'">
+  <title>ISO Room by AutoHDR</title>
+  <link rel="icon" href="brand/iso-room-mark.png" type="image/png">
+  <link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/geist-mono-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="demo-hint.css">
+  <script src="demo-hint.js" defer></script>
+  <script src="start.js?v=d835327883" defer></script>
+</head>
+<body class="relative flex min-h-full flex-col">
+  <div id="demo-hint" role="tooltip" hidden>Not available yet</div>
+  <div id="editor"></div>
+  <template id="sample">
+  <div class="sky" aria-hidden="true"></div>
+  <header class="siteHeader">
+    <button class="listingBtn navGlass rim" aria-disabled="true" aria-label="Listings">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"><path d="M2 9 12 5.2 22 9" stroke-linecap="round"/><path d="M4.4 11.8h8.8M4.4 15h14.2M4.4 18.2h9.1"/></svg><span>Listings</span>
+    </button>
+    <button class="brand" aria-disabled="true"><img src="brand/autohdr.svg" width="36" height="36" alt="">AutoHDR</button>
+    <button class="menuBtn navGlass rim" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round"><path d="M18 14.5H11M18 9H6"/><path d="M8 8l8 8M16 8l-8 8"/></svg>
+    </button>
+    <nav id="mainNav" aria-label="Main">
+      <div class="destinations">
+        <button aria-disabled="true" class="wide">Contact</button>
+        <button aria-disabled="true" class="wide">Automations</button>
+        <button aria-disabled="true" class="wide">Pricing</button>
+        <button aria-disabled="true">API</button>
+        <a class="wide" href="./index.html#/feed/shoot" data-section="feed">Feed</a>
+        <a href="#/photo-models" data-section="models">Models</a>
+        <button aria-disabled="true" class="compact">Listings</button>
+        <button aria-disabled="true" class="compact">Pricing</button>
+        <button aria-disabled="true" class="compact">Knowledge</button>
+        <button aria-disabled="true" class="compact">Contact</button>
+        <button aria-disabled="true" class="compact">Support</button>
+        <a class="compact" href="./index.html#/feed/shoot" data-section="feed">Live Feed</a>
+      </div>
+      <div class="navActions"><button aria-disabled="true" class="navGlass rim">Book a Demo</button><button aria-disabled="true">Sign In</button></div>
+    </nav>
+  </header>
+  <nav class="phoneDock" aria-label="Phone navigation">
+    <a href="#/upload" aria-label="Home" aria-current="page"><svg viewBox="0 0 24 24"><path d="m3.5 10 8.5-7 8.5 7v9a2 2 0 0 1-2 2H15v-7H9v7H5.5a2 2 0 0 1-2-2z"/></svg></a>
+    <button aria-disabled="true" aria-label="Camera"><svg viewBox="0 0 24 24"><path d="m8 6 1.5-2h5L16 6h3a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/><circle cx="12" cy="13" r="3.5"/></svg></button>
+    <a href="./index.html#/feed/shoot" aria-label="Feed"><svg viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="4"/><path d="m10 8 5 4-5 4z" fill="currentColor"/></svg></a>
+  </nav>
+  <main id="app" tabindex="-1">
+    <noscript>Enable JavaScript to browse the local examples.</noscript>
+  </main>
+  <dialog aria-label="Photo viewer">
+    <form method="dialog"><button aria-label="Close photo" autofocus>✕</button></form>
+    <img alt="">
+  </dialog>
+  </template>
+</body>
+</html>

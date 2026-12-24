@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="713.7" height="341.7" viewBox="0 0 713.7 341.7" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Rectangle 1430106971">
+<path d="M142.177 0.85H28.85C13.386 0.85 0.85 13.386 0.85 28.85V92.671M142.177 340.85H28.85C13.386 340.85 0.85 328.314 0.85 312.85V245.881M571.523 0.85H684.85C700.314 0.85 712.85 13.386 712.85 28.85V92.671M571.523 340.85H684.85C700.314 340.85 712.85 328.314 712.85 312.85V245.881" stroke="#30D4F1" stroke-opacity="0.12" stroke-width="1.7"/>
+<path d="M142.177 0.85H28.85C13.386 0.85 0.85 13.386 0.85 28.85V92.671M142.177 340.85H28.85C13.386 340.85 0.85 328.314 0.85 312.85V245.881M571.523 0.85H684.85C700.314 0.85 712.85 13.386 712.85 28.85V92.671M571.523 340.85H684.85C700.314 340.85 712.85 328.314 712.85 312.85V245.881" stroke="url(#paint0_linear_0_11)" stroke-opacity="0.5" stroke-width="1.7"/>
+<path d="M142.177 0.85H28.85C13.386 0.85 0.85 13.386 0.85 28.85V92.671M142.177 340.85H28.85C13.386 340.85 0.85 328.314 0.85 312.85V245.881M571.523 0.85H684.85C700.314 0.85 712.85 13.386 712.85 28.85V92.671M571.523 340.85H684.85C700.314 340.85 712.85 328.314 712.85 312.85V245.881" stroke="url(#paint1_linear_0_11)" stroke-width="1.7"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_11" x1="16.9548" y1="340.85" x2="85.5721" y2="250.265" gradientUnits="userSpaceOnUse">
+<stop stop-color="#30D4F1"/>
+<stop offset="1" stop-color="#30D4F1" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_11" x1="699.288" y1="8.69612" x2="629.524" y2="133.336" gradientUnits="userSpaceOnUse">
+<stop stop-color="#30D4F1"/>
+<stop offset="1" stop-color="#30D4F1" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

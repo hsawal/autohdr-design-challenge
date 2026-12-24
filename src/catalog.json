@@ -1,0 +1,3530 @@
+[
+  {
+    "id": "model-iris",
+    "kind": "models",
+    "title": "Iris",
+    "summary": "Our flagship HDR editing model",
+    "poster": "./assets/images/models/raw-to-edit-cards/example-0616.jpg",
+    "before": "./assets/images/models/raw-to-edit-cards/example-0615.jpg",
+    "after": "./assets/images/models/raw-to-edit-cards/example-0616.jpg",
+    "creator": "AutoHDR",
+    "categories": [
+      "AutoHDR models"
+    ],
+    "requirements": [
+      "Upload your shoot as RAW brackets or JPEG photos."
+    ],
+    "inputs": [],
+    "inputMode": "raw",
+    "credits": 1,
+    "rating": 4.5,
+    "ratingCount": 20
+  },
+  {
+    "id": "model-ember",
+    "kind": "models",
+    "title": "Ember",
+    "summary": "Golden sky with shining pavement",
+    "poster": "./assets/images/models/raw-to-edit-cards/ember-golden-hour-after.jpg",
+    "before": "./assets/images/models/raw-to-edit-cards/ember-before.jpg",
+    "after": "./assets/images/models/raw-to-edit-cards/ember-golden-hour-after.jpg",
+    "creator": "AutoHDR",
+    "categories": [
+      "AutoHDR models"
+    ],
+    "requirements": [
+      "Upload your shoot as RAW brackets or JPEG photos."
+    ],
+    "inputs": [],
+    "inputMode": "raw",
+    "credits": 1,
+    "rating": 3.1,
+    "ratingCount": 20
+  },
+  {
+    "id": "model-ai-re-edit",
+    "kind": "models",
+    "title": "AI Re-edit",
+    "summary": "Make any edit with AI",
+    "poster": "./assets/images/listing/models/ai-re-edit.jpg",
+    "before": "./assets/images/marketing/home/post-processing/reedit-before.jpg",
+    "after": "./assets/images/marketing/home/post-processing/reedit-after.webp",
+    "creator": "AutoHDR",
+    "categories": [
+      "AutoHDR models"
+    ],
+    "requirements": [
+      "Choose the edited property photos you want to update."
+    ],
+    "inputs": [],
+    "inputMode": "photo-batch",
+    "credits": 1,
+    "rating": 2.5,
+    "ratingCount": 10
+  },
+  {
+    "id": "model-luma",
+    "kind": "models",
+    "title": "Luma",
+    "summary": "Natural light, expertly refined",
+    "poster": "./assets/images/models/raw-to-edit-cards/luma-after.jpg",
+    "after": "./assets/images/models/raw-to-edit-cards/luma-after.jpg",
+    "creator": "Wayne Capili",
+    "categories": [
+      "Creator models"
+    ],
+    "requirements": [
+      "Upload your shoot as RAW brackets or JPEG photos."
+    ],
+    "inputs": [],
+    "inputMode": "raw",
+    "credits": 5,
+    "rating": 2.5,
+    "ratingCount": 10
+  },
+  {
+    "id": "model-pure",
+    "kind": "models",
+    "title": "Pure",
+    "summary": "Luxurious light. Honest color.",
+    "poster": "./assets/images/models/raw-to-edit-cards/pure-card-after.jpg",
+    "after": "./assets/images/models/raw-to-edit-cards/pure-card-after.jpg",
+    "creator": "Tony Colangelo",
+    "categories": [
+      "Creator models"
+    ],
+    "requirements": [
+      "Upload your shoot as RAW brackets or JPEG photos."
+    ],
+    "inputs": [],
+    "inputMode": "raw",
+    "credits": 5,
+    "rating": 4.9,
+    "ratingCount": 35
+  },
+  {
+    "id": "model-folio",
+    "kind": "models",
+    "title": "Folio",
+    "summary": "Portfolio-Worthy. Light and Depth",
+    "poster": "./assets/images/models/raw-to-edit-cards/folio-after.jpg",
+    "after": "./assets/images/models/raw-to-edit-cards/folio-after.jpg",
+    "creator": "Fraser Almeida",
+    "categories": [
+      "Creator models"
+    ],
+    "requirements": [
+      "Upload your shoot as RAW brackets or JPEG photos."
+    ],
+    "inputs": [],
+    "inputMode": "raw",
+    "credits": 5,
+    "rating": 3.1,
+    "ratingCount": 20
+  },
+  {
+    "id": "model-pulse",
+    "kind": "models",
+    "title": "Pulse",
+    "summary": "Warm tones, moody depth",
+    "poster": "./assets/images/models/raw-to-edit-cards/pulse-after.jpg",
+    "after": "./assets/images/models/raw-to-edit-cards/pulse-after.jpg",
+    "creator": "Brian Kitts",
+    "categories": [
+      "Creator models"
+    ],
+    "requirements": [
+      "Upload your shoot as RAW brackets or JPEG photos."
+    ],
+    "inputs": [],
+    "inputMode": "raw",
+    "credits": 5,
+    "rating": 4.2,
+    "ratingCount": 15
+  },
+  {
+    "id": "model-melt",
+    "kind": "models",
+    "title": "Melt",
+    "summary": "The first Model with Creator Presets",
+    "poster": "./assets/images/models/raw-to-edit-cards/melt-after.jpg",
+    "after": "./assets/images/models/raw-to-edit-cards/melt-after.jpg",
+    "creator": "Trevor Melton",
+    "categories": [
+      "Creator models"
+    ],
+    "requirements": [
+      "Upload your shoot as RAW brackets or JPEG photos."
+    ],
+    "inputs": [],
+    "inputMode": "raw",
+    "credits": 2,
+    "rating": 4.5,
+    "ratingCount": 20
+  },
+  {
+    "id": "model-true",
+    "kind": "models",
+    "title": "True",
+    "summary": "Organic tones, subtle refinement",
+    "poster": "./assets/images/models/raw-to-edit-cards/true-after.jpg",
+    "after": "./assets/images/models/raw-to-edit-cards/true-after.jpg",
+    "creator": "Brian Cole",
+    "categories": [
+      "Creator models"
+    ],
+    "requirements": [
+      "Upload your shoot as RAW brackets or JPEG photos."
+    ],
+    "inputs": [],
+    "inputMode": "raw",
+    "credits": 2,
+    "rating": 4.8,
+    "ratingCount": 20
+  },
+  {
+    "id": "model-luxe",
+    "kind": "models",
+    "title": "Luxe",
+    "summary": "Precise light, natural balance",
+    "poster": "./assets/images/models/raw-to-edit-cards/luxe-after.jpg",
+    "after": "./assets/images/models/raw-to-edit-cards/luxe-after.jpg",
+    "creator": "Luca Prodi",
+    "categories": [
+      "Creator models"
+    ],
+    "requirements": [
+      "Upload your shoot as RAW brackets or JPEG photos."
+    ],
+    "inputs": [],
+    "inputMode": "raw",
+    "credits": 5,
+    "rating": 4.5,
+    "ratingCount": 20
+  },
+  {
+    "id": "model-editorial",
+    "kind": "models",
+    "title": "Editorial",
+    "summary": "Magazine feel, grounded in reality",
+    "poster": "./assets/images/models/raw-to-edit-cards/editorial-card-bright-after.jpg",
+    "before": "./assets/images/models/raw-to-edit-cards/editorial-card-before.jpg",
+    "after": "./assets/images/models/raw-to-edit-cards/editorial-card-bright-after.jpg",
+    "creator": "???",
+    "categories": [
+      "Creator models"
+    ],
+    "requirements": [
+      "Upload your shoot as RAW brackets or JPEG photos."
+    ],
+    "inputs": [],
+    "inputMode": "raw",
+    "credits": 3,
+    "rating": 3.1,
+    "ratingCount": 20
+  },
+  {
+    "id": "model-kasl",
+    "kind": "models",
+    "title": "Kasl",
+    "summary": "Natural light, color and contrast",
+    "poster": "./assets/images/models/raw-to-edit-cards/kasl-card-balanced-after.jpg",
+    "before": "./assets/images/models/raw-to-edit-cards/kasl-card-before.jpg",
+    "after": "./assets/images/models/raw-to-edit-cards/kasl-card-balanced-after.jpg",
+    "creator": "Gary Kasl",
+    "categories": [
+      "Creator models"
+    ],
+    "requirements": [
+      "Upload your shoot as RAW brackets or JPEG photos."
+    ],
+    "inputs": [],
+    "inputMode": "raw",
+    "credits": 5,
+    "rating": 4.2,
+    "ratingCount": 15
+  },
+  {
+    "id": "model-fuse",
+    "kind": "models",
+    "title": "Fuse",
+    "summary": "Deepest window pull, from handheld to full flash",
+    "poster": "./assets/images/models/raw-to-edit-cards/fuse-after.jpg",
+    "before": "./assets/images/models/raw-to-edit-cards/fuse-before.jpg",
+    "after": "./assets/images/models/raw-to-edit-cards/fuse-after.jpg",
+    "creator": "Nathan Brown",
+    "categories": [
+      "Creator models"
+    ],
+    "requirements": [
+      "Upload your shoot as RAW brackets or JPEG photos."
+    ],
+    "inputs": [],
+    "inputMode": "raw",
+    "credits": 2,
+    "rating": 3.1,
+    "ratingCount": 20
+  },
+  {
+    "id": "model-brut",
+    "kind": "models",
+    "title": "Brut",
+    "summary": "Creator model for interiors and exteriors",
+    "poster": "./assets/images/models/raw-to-edit-cards/brut-interior-card-after.jpg",
+    "before": "./assets/images/models/raw-to-edit-cards/brut-interior-card-before.jpg",
+    "after": "./assets/images/models/raw-to-edit-cards/brut-interior-card-after.jpg",
+    "creator": "Andrew Bramasco",
+    "categories": [
+      "Creator models"
+    ],
+    "requirements": [
+      "Upload your shoot as RAW brackets or JPEG photos."
+    ],
+    "inputs": [],
+    "inputMode": "raw",
+    "credits": 5,
+    "rating": 4.2,
+    "ratingCount": 15
+  },
+  {
+    "id": "model-aura",
+    "kind": "models",
+    "title": "Aura",
+    "summary": "Handcrafted, flash composite look",
+    "poster": "./assets/images/models/raw-to-edit-cards/aura-after.jpg",
+    "before": "./assets/images/models/raw-to-edit-cards/aura-before.jpg",
+    "after": "./assets/images/models/raw-to-edit-cards/aura-after.jpg",
+    "creator": "Jacob Guthrie",
+    "categories": [
+      "Creator models"
+    ],
+    "requirements": [
+      "Upload your shoot as RAW brackets or JPEG photos."
+    ],
+    "inputs": [],
+    "inputMode": "raw",
+    "credits": 5,
+    "rating": 2.5,
+    "ratingCount": 10
+  },
+  {
+    "id": "model-classic",
+    "kind": "models",
+    "title": "Classic",
+    "summary": "Natural, beautiful look for interiors",
+    "poster": "./assets/images/models/hover/example-0574.webp",
+    "before": "./assets/images/models/hover/example-0575.webp",
+    "after": "./assets/images/models/hover/example-0574.webp",
+    "creator": "AutoHDR",
+    "categories": [
+      "AutoHDR models"
+    ],
+    "requirements": [
+      "Upload your shoot as RAW brackets or JPEG photos."
+    ],
+    "inputs": [],
+    "inputMode": "raw",
+    "credits": 1,
+    "rating": 4.9,
+    "ratingCount": 35
+  },
+  {
+    "id": "model-lisa",
+    "kind": "models",
+    "title": "Lisa",
+    "summary": "Extra pop & deep window pulls",
+    "poster": "./assets/images/models/hover/example-0576.webp",
+    "before": "./assets/images/models/hover/example-0577.webp",
+    "after": "./assets/images/models/hover/example-0576.webp",
+    "creator": "AutoHDR",
+    "categories": [
+      "AutoHDR models"
+    ],
+    "requirements": [
+      "Upload your shoot as RAW brackets or JPEG photos."
+    ],
+    "inputs": [],
+    "inputMode": "raw",
+    "credits": 1,
+    "rating": 2.5,
+    "ratingCount": 10
+  },
+  {
+    "id": "model-staging",
+    "kind": "models",
+    "title": "Staging",
+    "summary": "Add modern style furniture",
+    "poster": "./assets/images/listing/staging/modern-living-room.jpg",
+    "creator": "AutoHDR",
+    "categories": [
+      "AutoHDR models"
+    ],
+    "requirements": [
+      "Choose the edited property photos you want to update."
+    ],
+    "inputs": [],
+    "inputMode": "photo-batch",
+    "credits": 5,
+    "rating": 4.5,
+    "ratingCount": 20
+  },
+  {
+    "id": "model-grass",
+    "kind": "models",
+    "title": "Grass",
+    "summary": "Grass greening/replacement",
+    "poster": "./assets/images/listing/models/grass.jpg",
+    "before": "./assets/images/marketing/home/post-processing/grass-before.jpg",
+    "after": "./assets/images/marketing/home/post-processing/grass-after.jpg",
+    "creator": "AutoHDR",
+    "categories": [
+      "AutoHDR models"
+    ],
+    "requirements": [
+      "Choose the edited property photos you want to update."
+    ],
+    "inputs": [],
+    "inputMode": "photo-batch",
+    "credits": 1,
+    "rating": 4.8,
+    "ratingCount": 20
+  },
+  {
+    "id": "model-de-clutter",
+    "kind": "models",
+    "title": "De-clutter",
+    "summary": "Remove junk and clutter",
+    "poster": "./assets/images/listing/models/declutter.jpg",
+    "before": "./assets/images/marketing/capabilities/auto-decluttering-before.jpg",
+    "after": "./assets/images/marketing/capabilities/auto-decluttering-after.jpg",
+    "creator": "AutoHDR",
+    "categories": [
+      "AutoHDR models"
+    ],
+    "requirements": [
+      "Choose the edited property photos you want to update."
+    ],
+    "inputs": [],
+    "inputMode": "photo-batch",
+    "credits": 1,
+    "rating": 4.9,
+    "ratingCount": 35
+  },
+  {
+    "id": "model-autoremove",
+    "kind": "models",
+    "title": "AutoRemove",
+    "summary": "Extremely realistic object removal",
+    "poster": "./assets/images/listing/models/autoremove-after.jpg",
+    "before": "./assets/images/listing/models/autoremove-before.jpg",
+    "after": "./assets/images/listing/models/autoremove-after.jpg",
+    "creator": "AutoHDR",
+    "categories": [
+      "AutoHDR models"
+    ],
+    "requirements": [
+      "Choose the edited property photos you want to update."
+    ],
+    "inputs": [],
+    "inputMode": "photo-batch",
+    "credits": 1,
+    "rating": 4.9,
+    "ratingCount": 35
+  },
+  {
+    "id": "model-re-paint",
+    "kind": "models",
+    "title": "Re-paint",
+    "summary": "HEX-based wall re-painting",
+    "poster": "./assets/images/listing/models/repaint-after.jpg",
+    "before": "./assets/images/listing/models/repaint-before.jpg",
+    "after": "./assets/images/listing/models/repaint-after.jpg",
+    "creator": "AutoHDR",
+    "categories": [
+      "AutoHDR models"
+    ],
+    "requirements": [
+      "Choose the edited property photos you want to update."
+    ],
+    "inputs": [],
+    "inputMode": "photo-batch",
+    "credits": 0,
+    "rating": 2.5,
+    "ratingCount": 10
+  },
+  {
+    "id": "model-twilight-purple",
+    "kind": "models",
+    "title": "Twilight Purple",
+    "summary": "Midnight skies for shoots at dusk",
+    "poster": "./assets/images/models/hover/example-0582.webp",
+    "before": "./assets/images/models/hover/example-0583.webp",
+    "after": "./assets/images/models/hover/example-0582.webp",
+    "creator": "AutoHDR",
+    "categories": [
+      "AutoHDR models"
+    ],
+    "requirements": [
+      "Upload your shoot as RAW brackets or JPEG photos."
+    ],
+    "inputs": [],
+    "inputMode": "raw",
+    "credits": 1,
+    "rating": 2.5,
+    "ratingCount": 10
+  },
+  {
+    "id": "model-twilight-pink",
+    "kind": "models",
+    "title": "Twilight Pink",
+    "summary": "Pink skies for shoots at dusk",
+    "poster": "./assets/images/models/hover/example-0580.webp",
+    "before": "./assets/images/models/hover/example-0581.webp",
+    "after": "./assets/images/models/hover/example-0580.webp",
+    "creator": "AutoHDR",
+    "categories": [
+      "AutoHDR models"
+    ],
+    "requirements": [
+      "Upload your shoot as RAW brackets or JPEG photos."
+    ],
+    "inputs": [],
+    "inputMode": "raw",
+    "credits": 1,
+    "rating": 3.1,
+    "ratingCount": 20
+  },
+  {
+    "id": "model-twilight-golden",
+    "kind": "models",
+    "title": "Twilight Golden",
+    "summary": "Golden skies for shoots at dusk",
+    "poster": "./assets/images/models/hover/twilight_golden_hover_pair_after.webp",
+    "before": "./assets/images/models/hover/twilight_golden_hover_pair_before.webp",
+    "after": "./assets/images/models/hover/twilight_golden_hover_pair_after.webp",
+    "creator": "AutoHDR",
+    "categories": [
+      "AutoHDR models"
+    ],
+    "requirements": [
+      "Upload your shoot as RAW brackets or JPEG photos."
+    ],
+    "inputs": [],
+    "inputMode": "raw",
+    "credits": 1,
+    "rating": 3.1,
+    "ratingCount": 20
+  },
+  {
+    "id": "preset-pink-silk",
+    "kind": "photo",
+    "title": "Pink Silk",
+    "summary": "Turns a daytime or evening photo into a hyper-realistic twilight photo.",
+    "poster": "./assets/presets/preset-pink-silk-output.avif",
+    "before": "./assets/presets/preset-pink-silk-input.avif",
+    "after": "./assets/presets/preset-pink-silk-output.avif",
+    "creator": "Matt Gia",
+    "categories": [
+      "Cinematic Grade",
+      "Twilight",
+      "Exterior",
+      "Architecture",
+      "Interior"
+    ],
+    "requirements": [
+      "Any daytime or nighttime hero shot of an exterior, or an interior shot with big, open window views and visible sky."
+    ],
+    "inputs": [
+      {
+        "url": "./assets/presets/preset-pink-silk-input.avif",
+        "label": "Original photo"
+      }
+    ],
+    "ports": [
+      {
+        "label": "Photo",
+        "kind": "photo",
+        "instruction": "Any daytime or nighttime hero shot of an exterior, or an interior shot with big, open window views and visible sky."
+      }
+    ],
+    "inputMode": "photo-batch",
+    "credits": 5,
+    "rating": 0,
+    "ratingCount": 0,
+    "catalogCard": {
+      "credits": 5,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-10-14T17:12:35+00:00",
+      "isPreview": false
+    },
+    "published": "2026-10-14T17:12:35+00:00"
+  },
+  {
+    "id": "preset-skyfall",
+    "kind": "photo",
+    "title": "Skyfall",
+    "summary": "Creates a cinematic, moody, James Bond-style edit with long shadows cast by light pouring in from the windows.",
+    "poster": "./assets/presets/preset-skyfall-output.avif",
+    "before": "./assets/presets/preset-skyfall-input.avif",
+    "after": "./assets/presets/preset-skyfall-output.avif",
+    "creator": "Matt Gia",
+    "categories": [
+      "Cinematic Grade",
+      "Moody",
+      "Natural Light",
+      "Interior"
+    ],
+    "requirements": [
+      "Any high-end luxury or modern room with a beautiful natural light source or beautiful views."
+    ],
+    "inputs": [
+      {
+        "url": "./assets/presets/preset-skyfall-input.avif",
+        "label": "Original photo"
+      }
+    ],
+    "ports": [
+      {
+        "label": "Photo",
+        "kind": "photo",
+        "instruction": "Any high-end luxury or modern room with a beautiful natural light source or beautiful views."
+      }
+    ],
+    "inputMode": "photo-batch",
+    "credits": 5,
+    "rating": 0,
+    "ratingCount": 0,
+    "catalogCard": {
+      "credits": 5,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-10-14T17:12:34+00:00",
+      "isPreview": false
+    },
+    "published": "2026-10-14T17:12:34+00:00"
+  },
+  {
+    "id": "preset-nantucket-summer-hosting",
+    "kind": "photo",
+    "title": "Nantucket Summer Hosting",
+    "summary": "Relights the scene to the golden, airy vibe of a Nantucket summer evening.",
+    "poster": "./assets/presets/preset-nantucket-summer-hosting-output.avif",
+    "before": "./assets/presets/preset-nantucket-summer-hosting-input.avif",
+    "after": "./assets/presets/preset-nantucket-summer-hosting-output.avif",
+    "creator": "Matt Gia",
+    "categories": [
+      "Cinematic Grade",
+      "Golden Hour",
+      "Coastal",
+      "People",
+      "Lifestyle",
+      "Interior"
+    ],
+    "requirements": [
+      "Any space in a Nantucket-style or high-end home with room to visualize a family together enjoying a summer evening or on their way to."
+    ],
+    "inputs": [
+      {
+        "url": "./assets/presets/preset-nantucket-summer-hosting-input.avif",
+        "label": "Original photo"
+      }
+    ],
+    "ports": [
+      {
+        "label": "Photo",
+        "kind": "photo",
+        "instruction": "Any space in a Nantucket-style or high-end home with room to visualize a family together enjoying a summer evening or on their way to."
+      }
+    ],
+    "inputMode": "photo-batch",
+    "credits": 6,
+    "rating": 0,
+    "ratingCount": 0,
+    "catalogCard": {
+      "credits": 6,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-10-14T17:12:33+00:00",
+      "isPreview": false
+    },
+    "published": "2026-10-14T17:12:33+00:00"
+  },
+  {
+    "id": "preset-golden-edge",
+    "kind": "photo",
+    "title": "Golden Edge",
+    "summary": "Soft amber highlights, gently cool shadows and delicate edge lighting create a restrained golden-hour warmth.",
+    "poster": "./assets/presets/preset-golden-edge-output.avif",
+    "after": "./assets/presets/preset-golden-edge-output.avif",
+    "creator": "David Eby",
+    "categories": [
+      "Cinematic Grade",
+      "Golden Hour",
+      "Exterior",
+      "Architecture",
+      "Interior"
+    ],
+    "requirements": [
+      "One clear exterior or naturally sunlit interior property photo with a visible light direction. The photo supplies the architecture, materials and composition; existing lighting should support the warm treatment."
+    ],
+    "inputs": [],
+    "ports": [
+      {
+        "label": "Photo",
+        "kind": "photo",
+        "instruction": "One clear exterior or naturally sunlit interior property photo with a visible light direction. The photo supplies the architecture, materials and composition; existing lighting should support the warm treatment."
+      }
+    ],
+    "inputMode": "photo-batch",
+    "credits": 5,
+    "rating": 0,
+    "ratingCount": 0,
+    "catalogCard": {
+      "credits": 5,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-10-14T17:12:36.350000+00:00",
+      "isPreview": false
+    },
+    "published": "2026-10-14T17:12:36.350000+00:00"
+  },
+  {
+    "id": "preset-spectral-offset",
+    "kind": "photo",
+    "title": "Spectral Offset",
+    "summary": "Sharp monochrome architecture edged with narrow red and cyan echoes.",
+    "poster": "./assets/presets/preset-spectral-offset-output.avif",
+    "after": "./assets/presets/preset-spectral-offset-output.avif",
+    "creator": "David Eby",
+    "categories": [
+      "Black & White",
+      "Creative",
+      "Exterior",
+      "Architecture",
+      "Interior"
+    ],
+    "requirements": [
+      "Upload a sharp exterior or interior property photo with clearly defined architectural edges. This image supplies both the main property and its red/cyan edge echoes. No separate color or 3D reference is needed."
+    ],
+    "inputs": [],
+    "ports": [
+      {
+        "label": "Photo",
+        "kind": "photo",
+        "instruction": "Upload a sharp exterior or interior property photo with clearly defined architectural edges. This image supplies both the main property and its red/cyan edge echoes. No separate color or 3D reference is needed."
+      }
+    ],
+    "inputMode": "photo-batch",
+    "credits": 5,
+    "rating": 0,
+    "ratingCount": 0,
+    "catalogCard": {
+      "credits": 5,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-10-14T17:12:36.300000+00:00",
+      "isPreview": false
+    },
+    "published": "2026-10-14T17:12:36.300000+00:00"
+  },
+  {
+    "id": "preset-cloud-streak-architecture",
+    "kind": "photo",
+    "title": "Cloud-streak architecture",
+    "summary": "Soft cloud streaks create atmospheric movement above sharply defined architecture.",
+    "poster": "./assets/presets/preset-cloud-streak-architecture-output.avif",
+    "after": "./assets/presets/preset-cloud-streak-architecture-output.avif",
+    "creator": "David Eby",
+    "categories": [
+      "Weather",
+      "Creative",
+      "Exterior",
+      "Architecture"
+    ],
+    "requirements": [
+      "Best for exteriors with clouds already visible"
+    ],
+    "inputs": [],
+    "ports": [
+      {
+        "label": "Photo",
+        "kind": "photo",
+        "instruction": "Best for exteriors with clouds already visible"
+      }
+    ],
+    "inputMode": "photo-batch",
+    "credits": 5,
+    "rating": 0,
+    "ratingCount": 0,
+    "catalogCard": {
+      "credits": 5,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-10-14T17:12:36.200000+00:00",
+      "isPreview": false
+    },
+    "published": "2026-10-14T17:12:36.200000+00:00"
+  },
+  {
+    "id": "preset-noir-echo",
+    "kind": "photo",
+    "title": "Noir Echo",
+    "summary": "High-contrast black-and-white architecture against near-black, with translucent horizontal exposure trails fading into darkness for a cinematic fashion-editorial feel.",
+    "poster": "./assets/presets/preset-noir-echo-output.avif",
+    "after": "./assets/presets/preset-noir-echo-output.avif",
+    "creator": "David Eby",
+    "categories": [
+      "Cinematic Grade",
+      "Black & White",
+      "Moody",
+      "Creative",
+      "Interior",
+      "Architecture"
+    ],
+    "requirements": [
+      "Bold luxury-property campaigns, social teasers and architectural brand imagery."
+    ],
+    "inputs": [],
+    "ports": [
+      {
+        "label": "Photo",
+        "kind": "photo",
+        "instruction": "Bold luxury-property campaigns, social teasers and architectural brand imagery."
+      }
+    ],
+    "inputMode": "photo-batch",
+    "credits": 5,
+    "rating": 0,
+    "ratingCount": 0,
+    "catalogCard": {
+      "credits": 5,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-10-14T17:12:36.100000+00:00",
+      "isPreview": false
+    },
+    "published": "2026-10-14T17:12:36.100000+00:00"
+  },
+  {
+    "id": "preset-melt-descent",
+    "kind": "photo",
+    "title": "Melt Descent",
+    "summary": "Adds one woman naturally descending the stairs, with subtle motion blur on her movement while the property remains sharp and unchanged.",
+    "poster": "./assets/presets/preset-melt-descent-output.avif",
+    "before": "./assets/presets/preset-melt-descent-input.avif",
+    "after": "./assets/presets/preset-melt-descent-output.avif",
+    "creator": "Trevor Melton",
+    "categories": [
+      "People",
+      "Lifestyle",
+      "Interior",
+      "Exterior"
+    ],
+    "requirements": [
+      "Interior or exterior property photos with a clearly visible, usable staircase and enough space to place a full figure without obscuring important design details. Useful for architectural portfolios and lifestyle imagery that need a sense of scale and movement."
+    ],
+    "inputs": [
+      {
+        "url": "./assets/presets/preset-melt-descent-input.avif",
+        "label": "Original photo"
+      }
+    ],
+    "ports": [
+      {
+        "label": "Photo",
+        "kind": "photo",
+        "instruction": "Interior or exterior property photos with a clearly visible, usable staircase and enough space to place a full figure without obscuring important design details. Useful for architectural portfolios and lifestyle imagery that need a sense of scale and movement."
+      }
+    ],
+    "inputMode": "photo-batch",
+    "credits": 1,
+    "rating": 0,
+    "ratingCount": 0,
+    "catalogCard": {
+      "credits": 1,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-10-15T14:32:05.850613+00:00",
+      "isPreview": false
+    },
+    "published": "2026-10-15T14:32:05.850613+00:00"
+  },
+  {
+    "id": "preset-melt-blue-hour",
+    "kind": "photo",
+    "title": "Melt Blue Hour",
+    "summary": "Relights the whole exterior to deep-blue, long-exposure twilight, removing daylight shadows while keeping the property readable.",
+    "poster": "./assets/presets/preset-melt-blue-hour-output.avif",
+    "after": "./assets/presets/preset-melt-blue-hour-output.avif",
+    "creator": "Trevor Melton",
+    "categories": [
+      "Cinematic Grade",
+      "Twilight",
+      "Exterior"
+    ],
+    "requirements": [
+      "Exterior hero photos with visible sky and a clearly defined property. Review lighting and architectural fidelity closely."
+    ],
+    "inputs": [],
+    "ports": [
+      {
+        "label": "Photo",
+        "kind": "photo",
+        "instruction": "Exterior hero photos with visible sky and a clearly defined property. Review lighting and architectural fidelity closely."
+      }
+    ],
+    "inputMode": "photo-batch",
+    "credits": 1,
+    "rating": 0,
+    "ratingCount": 0,
+    "catalogCard": {
+      "credits": 1,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-10-15T17:21:16.393872+00:00",
+      "isPreview": false
+    },
+    "published": "2026-10-15T17:21:16.393872+00:00"
+  },
+  {
+    "id": "preset-melt-golden-hour",
+    "kind": "photo",
+    "title": "Melt Golden Hour",
+    "summary": "Combines whole-scene late-day relighting with a few incidental birds at believable distance.",
+    "poster": "./assets/presets/preset-melt-golden-hour-output.avif",
+    "after": "./assets/presets/preset-melt-golden-hour-output.avif",
+    "creator": "Trevor Melton",
+    "categories": [
+      "Golden Hour",
+      "Exterior"
+    ],
+    "requirements": [
+      "Exterior hero images with open sky and a physically plausible golden-hour light direction."
+    ],
+    "inputs": [],
+    "ports": [
+      {
+        "label": "Photo",
+        "kind": "photo",
+        "instruction": "Exterior hero images with open sky and a physically plausible golden-hour light direction."
+      }
+    ],
+    "inputMode": "photo-batch",
+    "credits": 1,
+    "rating": 0,
+    "ratingCount": 0,
+    "catalogCard": {
+      "credits": 1,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-10-15T17:16:11.775266+00:00",
+      "isPreview": false
+    },
+    "published": "2026-10-15T17:16:11.775266+00:00"
+  },
+  {
+    "id": "preset-melt-afternoon-rain",
+    "kind": "photo",
+    "title": "Melt Afternoon Rain",
+    "summary": "Replaces only the existing sky with soft clearing clouds, blue openings, and a quiet fragment of one distant rainbow.",
+    "poster": "./assets/presets/preset-melt-afternoon-rain-output.avif",
+    "after": "./assets/presets/preset-melt-afternoon-rain-output.avif",
+    "creator": "Trevor Melton",
+    "categories": [
+      "Weather",
+      "Exterior"
+    ],
+    "requirements": [
+      "Daytime exteriors whose foreground and lighting already work but whose sky needs a restrained weather accent."
+    ],
+    "inputs": [],
+    "ports": [
+      {
+        "label": "Photo",
+        "kind": "photo",
+        "instruction": "Daytime exteriors whose foreground and lighting already work but whose sky needs a restrained weather accent."
+      }
+    ],
+    "inputMode": "photo-batch",
+    "credits": 1,
+    "rating": 0,
+    "ratingCount": 0,
+    "catalogCard": {
+      "credits": 1,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-10-15T17:14:55.437518+00:00",
+      "isPreview": false
+    },
+    "published": "2026-10-15T17:14:55.437518+00:00"
+  },
+  {
+    "id": "preset-melt-natural-light-birds",
+    "kind": "photo",
+    "title": "Melt Natural Light & Birds",
+    "summary": "Adds a few small, distant birds to suitable open sky and gives existing daylight a clean, dimensional finish.",
+    "poster": "./assets/presets/preset-melt-natural-light-birds-output.avif",
+    "after": "./assets/presets/preset-melt-natural-light-birds-output.avif",
+    "creator": "Trevor Melton",
+    "categories": [
+      "Natural Light",
+      "Exterior"
+    ],
+    "requirements": [
+      "Exteriors with ample open sky where a subtle sign of life helps without distracting from the property."
+    ],
+    "inputs": [],
+    "ports": [
+      {
+        "label": "Photo",
+        "kind": "photo",
+        "instruction": "Exteriors with ample open sky where a subtle sign of life helps without distracting from the property."
+      }
+    ],
+    "inputMode": "photo-batch",
+    "credits": 1,
+    "rating": 0,
+    "ratingCount": 0,
+    "catalogCard": {
+      "credits": 1,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-10-15T17:11:48.264524+00:00",
+      "isPreview": false
+    },
+    "published": "2026-10-15T17:11:48.264524+00:00"
+  },
+  {
+    "id": "preset-melt-construction",
+    "kind": "photo",
+    "title": "Melt Construction",
+    "summary": "Adds a small group of construction workers at different depths in a progress photo.",
+    "poster": "./assets/presets/preset-melt-construction-output.avif",
+    "before": "./assets/presets/preset-melt-construction-input.avif",
+    "after": "./assets/presets/preset-melt-construction-output.avif",
+    "creator": "Trevor Melton",
+    "categories": [
+      "Construction",
+      "People",
+      "Lifestyle",
+      "Interior"
+    ],
+    "requirements": [
+      "Construction-progress or renovation documentation showing an active, accessible work area, especially a hallway with enough visible depth to place workers at realistic scale. Useful for project updates, contractor portfolios, and before-and-after case studies. Not suited to finished-property photos or spaces where workers would block important construction details."
+    ],
+    "inputs": [
+      {
+        "url": "./assets/presets/preset-melt-construction-input.avif",
+        "label": "Original photo"
+      }
+    ],
+    "ports": [
+      {
+        "label": "Photo",
+        "kind": "photo",
+        "instruction": "Construction-progress or renovation documentation showing an active, accessible work area, especially a hallway with enough visible depth to place workers at realistic scale. Useful for project updates, contractor portfolios, and before-and-after case studies. Not suited to finished-property photos or spaces where workers would block important construction details."
+      }
+    ],
+    "inputMode": "photo-batch",
+    "credits": 1,
+    "rating": 0,
+    "ratingCount": 0,
+    "catalogCard": {
+      "credits": 1,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-10-15T14:26:30.065808+00:00",
+      "isPreview": false
+    },
+    "published": "2026-10-15T14:26:30.065808+00:00"
+  },
+  {
+    "id": "preset-melt-learning",
+    "kind": "photo",
+    "title": "Melt Learning",
+    "summary": "Adds a natural mix of teachers and students to an otherwise empty school photograph, making a completed renovation feel active and lived-in while keeping the architecture as the subject.",
+    "poster": "./assets/presets/preset-melt-learning-output.avif",
+    "before": "./assets/presets/preset-melt-learning-input.avif",
+    "after": "./assets/presets/preset-melt-learning-output.avif",
+    "creator": "Trevor Melton",
+    "categories": [
+      "People",
+      "Lifestyle",
+      "Interior"
+    ],
+    "requirements": [
+      "Finished school interiors with a clear, believable place for people, such as hallways, classrooms, auditoriums, and stair landings."
+    ],
+    "inputs": [
+      {
+        "url": "./assets/presets/preset-melt-learning-input.avif",
+        "label": "Original photo"
+      }
+    ],
+    "ports": [
+      {
+        "label": "Photo",
+        "kind": "photo",
+        "instruction": "Finished school interiors with a clear, believable place for people, such as hallways, classrooms, auditoriums, and stair landings."
+      }
+    ],
+    "inputMode": "photo-batch",
+    "credits": 1,
+    "rating": 0,
+    "ratingCount": 0,
+    "catalogCard": {
+      "credits": 1,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-10-15T14:21:37.616669+00:00",
+      "isPreview": false
+    },
+    "published": "2026-10-15T14:21:37.616669+00:00"
+  },
+  {
+    "id": "preset-melt-classic",
+    "kind": "photo",
+    "title": "Melt Classic",
+    "summary": "Adds a couple with a classic Mercedes Bens car into the scene.",
+    "poster": "./assets/presets/preset-melt-classic-output.avif",
+    "before": "./assets/presets/preset-melt-classic-input.avif",
+    "after": "./assets/presets/preset-melt-classic-output.avif",
+    "creator": "Trevor Melton",
+    "categories": [
+      "People",
+      "Cars",
+      "Lifestyle",
+      "Exterior"
+    ],
+    "requirements": [
+      "Meant for photos where the driveway is visible."
+    ],
+    "inputs": [
+      {
+        "url": "./assets/presets/preset-melt-classic-input.avif",
+        "label": "Original photo"
+      }
+    ],
+    "ports": [
+      {
+        "label": "Photo",
+        "kind": "photo",
+        "instruction": "Meant for photos where the driveway is visible."
+      }
+    ],
+    "inputMode": "photo-batch",
+    "credits": 1,
+    "rating": 0,
+    "ratingCount": 0,
+    "catalogCard": {
+      "credits": 1,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-10-14T17:38:45.676952+00:00",
+      "isPreview": false
+    },
+    "published": "2026-10-14T17:38:45.676952+00:00"
+  },
+  {
+    "id": "preset-melt-flex",
+    "kind": "photo",
+    "title": "Melt Flex",
+    "summary": "Adds high end luxury cars to the driveway of the property.",
+    "poster": "./assets/presets/preset-melt-flex-output.avif",
+    "before": "./assets/presets/preset-melt-flex-input.avif",
+    "after": "./assets/presets/preset-melt-flex-output.avif",
+    "creator": "Trevor Melton",
+    "categories": [
+      "Cars",
+      "Exterior"
+    ],
+    "requirements": [
+      "Meant for luxury properties with a driveway visible in the shot."
+    ],
+    "inputs": [
+      {
+        "url": "./assets/presets/preset-melt-flex-input.avif",
+        "label": "Original photo"
+      }
+    ],
+    "ports": [
+      {
+        "label": "Photo",
+        "kind": "photo",
+        "instruction": "Meant for luxury properties with a driveway visible in the shot."
+      }
+    ],
+    "inputMode": "photo-batch",
+    "credits": 1,
+    "rating": 0,
+    "ratingCount": 0,
+    "catalogCard": {
+      "credits": 1,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-10-14T17:12:36.371951+00:00",
+      "isPreview": false
+    },
+    "published": "2026-10-14T17:12:36.371951+00:00"
+  },
+  {
+    "id": "preset-stark-coastal-light",
+    "kind": "photo",
+    "title": "Stark Coastal Light",
+    "summary": "Reduces ambient light, turns off lights, and creates light rays reflecting off of the subject.",
+    "poster": "./assets/presets/preset-stark-coastal-light-output.avif",
+    "after": "./assets/presets/preset-stark-coastal-light-output.avif",
+    "creator": "Matt Gia",
+    "categories": [
+      "Cinematic Grade",
+      "Moody",
+      "Natural Light",
+      "Interior"
+    ],
+    "requirements": [
+      "Any interior of a space with a natural light source."
+    ],
+    "inputs": [],
+    "ports": [
+      {
+        "label": "Photo",
+        "kind": "photo",
+        "instruction": "Any interior of a space with a natural light source."
+      }
+    ],
+    "inputMode": "photo-batch",
+    "credits": 5,
+    "rating": 0,
+    "ratingCount": 0,
+    "catalogCard": {
+      "credits": 5,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-09-19T23:11:26.364662+00:00",
+      "isPreview": false
+    },
+    "published": "2026-09-19T23:11:26.364662+00:00"
+  },
+  {
+    "id": "preset-nantucket",
+    "kind": "photo",
+    "title": "Nantucket",
+    "summary": "This preset makes the viewer feel like they're in a coastal home with a dreamy mist and golden hour light stretching in during summertime.\n\nIt adds a flash composite look on furniture and amplifies/creates, if there is none, a golden luminous natural light and a premium architectural photography look and feel.",
+    "poster": "./assets/presets/preset-nantucket-output.avif",
+    "after": "./assets/presets/preset-nantucket-output.avif",
+    "creator": "Matt Gia",
+    "categories": [
+      "Cinematic Grade",
+      "Golden Hour",
+      "Coastal",
+      "Interior"
+    ],
+    "requirements": [
+      "Any edited photo, just ambient brackets, or a mix of flash + ambient brackets"
+    ],
+    "inputs": [],
+    "ports": [
+      {
+        "label": "Photo",
+        "kind": "photo",
+        "instruction": "Any edited photo, just ambient brackets, or a mix of flash + ambient brackets"
+      }
+    ],
+    "inputMode": "photo-batch",
+    "credits": 5,
+    "rating": 0,
+    "ratingCount": 0,
+    "catalogCard": {
+      "credits": 5,
+      "rating": 0,
+      "reviewCount": 0,
+      "createdAt": "2026-09-19T22:50:55.943236+00:00",
+      "isPreview": false
+    },
+    "published": "2026-09-19T22:50:55.943236+00:00"
+  },
+  {
+    "id": "clip-lamborghini-arrival-v1",
+    "kind": "video",
+    "title": "Lamborghini Arrival V1",
+    "summary": "A cinematic homecoming, made from six photos of one property.",
+    "poster": "./assets/presets/arrival-poster.jpg",
+    "video": "./assets/presets/arrival-native.mp4",
+    "aspect": "16:9",
+    "creator": "Matt Gia",
+    "categories": [
+      "Lifestyle",
+      "Arrival",
+      "Cinematic",
+      "Push In",
+      "Tracking",
+      "Horizontal",
+      "Photo Input",
+      "Six Photos",
+      "Actors",
+      "Cars"
+    ],
+    "requirements": [
+      "Six photos of the same property, in the specified roles.",
+      "Living room, broad aerial, driveway and three entrance views.",
+      "Output is silent."
+    ],
+    "inputs": [
+      {
+        "url": "./assets/presets/arrival-living-room.jpg",
+        "label": "Living room"
+      },
+      {
+        "url": "./assets/presets/arrival-neighborhood-aerial.jpg",
+        "label": "Neighborhood aerial"
+      },
+      {
+        "url": "./assets/presets/arrival-driveway.jpg",
+        "label": "Driveway toward house"
+      },
+      {
+        "url": "./assets/presets/arrival-exterior-entrance.jpg",
+        "label": "Front entrance from outside"
+      },
+      {
+        "url": "./assets/presets/arrival-interior-entrance.jpg",
+        "label": "Inside facing front door"
+      },
+      {
+        "url": "./assets/presets/arrival-inward-view.jpg",
+        "label": "Entrance looking into home"
+      }
+    ],
+    "ports": [
+      {
+        "label": "Living room",
+        "kind": "photo",
+        "instruction": "Use a furnished living room with a hard-top coffee table, open floor space and a clear standing area beside the window."
+      },
+      {
+        "label": "Neighborhood aerial",
+        "kind": "photo",
+        "instruction": "Use a wide aerial showing the home, neighboring properties and roads. Keep the property a small part of the scene."
+      },
+      {
+        "label": "Driveway toward house",
+        "kind": "photo",
+        "instruction": "Face the house from the street side. Show the real driveway, garage and a clear route for the car to approach."
+      },
+      {
+        "label": "Front entrance from outside",
+        "kind": "photo",
+        "instruction": "Show the front door from outside with its threshold and approach. It must match the inside-facing door photo."
+      },
+      {
+        "label": "Inside facing front door",
+        "kind": "photo",
+        "instruction": "Face the same front door from inside. Include the doorway, floor and a clear approach for someone to enter."
+      },
+      {
+        "label": "Entrance looking into home",
+        "kind": "photo",
+        "instruction": "Look into the home from the entrance. Show a clear, level walking route, such as the route to the right of these stairs."
+      }
+    ],
+    "inputMode": "ports",
+    "rating": 4.5,
+    "ratingCount": 20
+  },
+  {
+    "id": "clip-low-exterior-tilt-and-rush",
+    "kind": "video",
+    "title": "Low Exterior Tilt and Rush",
+    "summary": "A low exterior angle tilts upward and accelerates toward the home.",
+    "poster": "./assets/presets/clip-low-exterior-tilt-and-rush.jpg",
+    "video": "./assets/presets/clip-low-exterior-tilt-and-rush.mp4",
+    "aspect": "16:9",
+    "creator": "Tyler McGee",
+    "categories": [
+      "Gimbal",
+      "Tilt Up",
+      "Speed Ramps",
+      "Horizontal",
+      "Photo Input"
+    ],
+    "requirements": [
+      "Choose property photos that match the example's views."
+    ],
+    "inputs": [],
+    "inputMode": "single",
+    "rating": 3.1,
+    "ratingCount": 20
+  },
+  {
+    "id": "clip-pool-pullback-and-whip",
+    "kind": "video",
+    "title": "Pool Pullback and Whip",
+    "summary": "Pull back from the pool, then whip into the next view.",
+    "poster": "./assets/presets/clip-pool-pullback-and-whip.jpg",
+    "video": "./assets/presets/clip-pool-pullback-and-whip.mp4",
+    "aspect": "16:9",
+    "creator": "JT Visuals",
+    "categories": [
+      "Transitions",
+      "Speed Ramps",
+      "Curve",
+      "Horizontal",
+      "Photo Input"
+    ],
+    "requirements": [
+      "Choose property photos that match the example's views."
+    ],
+    "inputs": [],
+    "inputMode": "single",
+    "rating": 3.1,
+    "ratingCount": 20
+  },
+  {
+    "id": "clip-car-arrival-and-walk-to-door",
+    "kind": "video",
+    "title": "Car Arrival and Walk to Door",
+    "summary": "A driveway arrival brings a lived-in moment to the property.",
+    "poster": "./assets/presets/clip-car-arrival-and-walk-to-door.jpg",
+    "video": "./assets/presets/clip-car-arrival-and-walk-to-door.mp4",
+    "aspect": "16:9",
+    "creator": "Jason Timpson",
+    "categories": [
+      "Lifestyle",
+      "Cars",
+      "Actors",
+      "Tracking",
+      "Horizontal",
+      "Photo Input"
+    ],
+    "requirements": [
+      "Choose property photos that match the example's views."
+    ],
+    "inputs": [],
+    "inputMode": "single",
+    "rating": 2.5,
+    "ratingCount": 10
+  },
+  {
+    "id": "clip-arrival-kitchen-and-living-lifestyle",
+    "kind": "video",
+    "title": "Arrival Kitchen and Living Lifestyle",
+    "summary": "Everyday moments connect the entrance, kitchen and living room.",
+    "poster": "./assets/presets/clip-arrival-kitchen-and-living-lifestyle.jpg",
+    "video": "./assets/presets/clip-arrival-kitchen-and-living-lifestyle.mp4",
+    "aspect": "16:9",
+    "creator": "David Eby",
+    "categories": [
+      "Lifestyle",
+      "Actors",
+      "Cinematic",
+      "Horizontal",
+      "Photo Input"
+    ],
+    "requirements": [
+      "Choose property photos that match the example's views."
+    ],
+    "inputs": [],
+    "inputMode": "single",
+    "rating": 3.1,
+    "ratingCount": 20
+  },
+  {
+    "id": "clip-warm-bathroom-shadow-detail-and-reveal",
+    "kind": "video",
+    "title": "Warm Bathroom Shadow Detail and Reveal",
+    "summary": "Warm shadows and close details lead into a bathroom reveal.",
+    "poster": "./assets/presets/clip-warm-bathroom-shadow-detail-and-reveal.jpg",
+    "video": "./assets/presets/clip-warm-bathroom-shadow-detail-and-reveal.mp4",
+    "aspect": "16:9",
+    "creator": "Tyler McGee",
+    "categories": [
+      "Cinematic",
+      "Parallax",
+      "Slider",
+      "Horizontal",
+      "Photo Input"
+    ],
+    "requirements": [
+      "Choose property photos that match the example's views."
+    ],
+    "inputs": [],
+    "inputMode": "single",
+    "rating": 4.9,
+    "ratingCount": 35
+  },
+  {
+    "id": "clip-courtyard-sunrise-and-coastal-rush-montage",
+    "kind": "video",
+    "title": "Courtyard Sunrise and Coastal Rush Montage",
+    "summary": "Sunrise over the courtyard builds into a fast coastal reveal.",
+    "poster": "./assets/presets/clip-courtyard-sunrise-and-coastal-rush-montage.jpg",
+    "video": "./assets/presets/clip-courtyard-sunrise-and-coastal-rush-montage.mp4",
+    "aspect": "16:9",
+    "creator": "JT Visuals",
+    "categories": [
+      "Timelapse",
+      "Day to Night",
+      "Speed Ramps",
+      "Cinematic",
+      "Horizontal",
+      "Photo Input"
+    ],
+    "requirements": [
+      "A wide-angle shot of the backyard with a large sky in view.",
+      "An overhead drone shot, tilted down, with the entire property clearly in view.",
+      "A wide-angle aerial photo of the beach or body of water near the house, with the water and land both fully visible."
+    ],
+    "inputs": [
+      {
+        "url": "./media/c04-01.jpg",
+        "label": "Backyard"
+      },
+      {
+        "url": "./media/c04-02.jpg",
+        "label": "Property from above"
+      },
+      {
+        "url": "./media/c04-03.jpg",
+        "label": "Shoreline"
+      }
+    ],
+    "ports": [
+      {
+        "label": "Backyard",
+        "kind": "photo",
+        "instruction": "A wide-angle shot of the backyard with a large sky in view."
+      },
+      {
+        "label": "Property from above",
+        "kind": "photo",
+        "instruction": "An overhead drone shot, tilted down, with the entire property clearly in view."
+      },
+      {
+        "label": "Shoreline",
+        "kind": "photo",
+        "instruction": "A wide-angle aerial photo of the beach or body of water near the house, with the water and land both fully visible."
+      }
+    ],
+    "inputMode": "ports",
+    "rating": 4.8,
+    "ratingCount": 20
+  },
+  {
+    "id": "clip-five-shot-sunlit-architecture-montage",
+    "kind": "video",
+    "title": "Five Shot Sunlit Architecture Montage",
+    "summary": "Five sunlit views connect the home's architecture and interiors.",
+    "poster": "./assets/presets/clip-five-shot-sunlit-architecture-montage.jpg",
+    "video": "./assets/presets/clip-five-shot-sunlit-architecture-montage.mp4",
+    "aspect": "16:9",
+    "creator": "Jason Timpson",
+    "categories": [
+      "Cinematic",
+      "Transitions",
+      "Push In",
+      "Horizontal",
+      "Photo Input"
+    ],
+    "requirements": [
+      "Exterior shot with a prominent distant view visible.",
+      "Wide-angle shot of a room with windows and visible sky outside.",
+      "Wide-angle shot of a room with windows and visible sky outside.",
+      "Wide-angle shot of a room that has window light hitting it.",
+      "Wide-angle exterior of the house with the sky above the house fully visible."
+    ],
+    "inputs": [
+      {
+        "url": "./media/c03-01.jpg",
+        "label": "Distant view"
+      },
+      {
+        "url": "./media/c03-02.jpg",
+        "label": "First window view"
+      },
+      {
+        "url": "./media/c03-03.jpg",
+        "label": "Second window view"
+      },
+      {
+        "url": "./media/c03-04.jpg",
+        "label": "Sunlit room"
+      },
+      {
+        "url": "./media/c03-05.jpg",
+        "label": "Exterior and sky"
+      }
+    ],
+    "ports": [
+      {
+        "label": "Distant view",
+        "kind": "photo",
+        "instruction": "Exterior shot with a prominent distant view visible."
+      },
+      {
+        "label": "First window view",
+        "kind": "photo",
+        "instruction": "Wide-angle shot of a room with windows and visible sky outside."
+      },
+      {
+        "label": "Second window view",
+        "kind": "photo",
+        "instruction": "Wide-angle shot of a room with windows and visible sky outside."
+      },
+      {
+        "label": "Sunlit room",
+        "kind": "photo",
+        "instruction": "Wide-angle shot of a room that has window light hitting it."
+      },
+      {
+        "label": "Exterior and sky",
+        "kind": "photo",
+        "instruction": "Wide-angle exterior of the house with the sky above the house fully visible."
+      }
+    ],
+    "inputMode": "ports",
+    "rating": 4.2,
+    "ratingCount": 15
+  },
+  {
+    "id": "clip-pool-terrace-lifestyle",
+    "kind": "video",
+    "title": "Pool Terrace Lifestyle",
+    "summary": "Relaxed poolside moments bring the terrace to life.",
+    "poster": "./assets/presets/clip-pool-terrace-lifestyle.jpg",
+    "video": "./assets/presets/clip-pool-terrace-lifestyle.mp4",
+    "aspect": "16:9",
+    "creator": "David Eby",
+    "categories": [
+      "Lifestyle",
+      "Actors",
+      "Horizontal",
+      "Photo Input"
+    ],
+    "requirements": [
+      "A wide-angle shot of the pool with an aesthetic walking path.",
+      "A wide-angle, straight on composition shot of the pool from a different angle than input photo 1."
+    ],
+    "inputs": [
+      {
+        "url": "./media/c02-01.jpg",
+        "label": "Pool and walkway"
+      },
+      {
+        "url": "./media/c02-02.jpg",
+        "label": "Second pool angle"
+      }
+    ],
+    "ports": [
+      {
+        "label": "Pool and walkway",
+        "kind": "photo",
+        "instruction": "A wide-angle shot of the pool with an aesthetic walking path."
+      },
+      {
+        "label": "Second pool angle",
+        "kind": "photo",
+        "instruction": "A wide-angle, straight on composition shot of the pool from a different angle than input photo 1."
+      }
+    ],
+    "inputMode": "ports",
+    "rating": 4.5,
+    "ratingCount": 20
+  },
+  {
+    "id": "clip-exterior-lights-out-and-interior-reveal",
+    "kind": "video",
+    "title": "Exterior Lights Out and Interior Reveal",
+    "summary": "An exterior lighting change transitions into the interior.",
+    "poster": "./assets/presets/clip-exterior-lights-out-and-interior-reveal.jpg",
+    "video": "./assets/presets/clip-exterior-lights-out-and-interior-reveal.mp4",
+    "aspect": "16:9",
+    "creator": "Tyler McGee",
+    "categories": [
+      "Transitions",
+      "Day to Night",
+      "Cinematic",
+      "Horizontal",
+      "Photo Input"
+    ],
+    "requirements": [
+      "Wide-angle facade of the house with multiple windows/doors visible.",
+      "Wide-angle bedroom shot."
+    ],
+    "inputs": [
+      {
+        "url": "./media/c01-01.jpg",
+        "label": "Front exterior"
+      },
+      {
+        "url": "./media/c01-02.jpg",
+        "label": "Bedroom"
+      }
+    ],
+    "ports": [
+      {
+        "label": "Front exterior",
+        "kind": "photo",
+        "instruction": "Wide-angle facade of the house with multiple windows/doors visible."
+      },
+      {
+        "label": "Bedroom",
+        "kind": "photo",
+        "instruction": "Wide-angle bedroom shot."
+      }
+    ],
+    "inputMode": "ports",
+    "rating": 4.8,
+    "ratingCount": 20
+  },
+  {
+    "id": "clip-kitchen-wide-and-detail-burst",
+    "kind": "video",
+    "title": "Kitchen Wide and Detail Burst",
+    "summary": "A wide kitchen view cuts into a quick burst of close details.",
+    "poster": "./assets/presets/clip-kitchen-wide-and-detail-burst.jpg",
+    "video": "./assets/presets/clip-kitchen-wide-and-detail-burst.mp4",
+    "aspect": "16:9",
+    "creator": "JT Visuals",
+    "categories": [
+      "Speed Ramps",
+      "Cinematic",
+      "Transitions",
+      "Horizontal",
+      "Photo Input"
+    ],
+    "requirements": [
+      "Choose property photos that match the example's views."
+    ],
+    "inputs": [],
+    "inputMode": "single",
+    "rating": 4.8,
+    "ratingCount": 20
+  },
+  {
+    "id": "clip-glass-doors-and-curtains-close",
+    "kind": "video",
+    "title": "Glass Doors and Curtains Close",
+    "summary": "Glass doors and curtains close in a coordinated finishing shot.",
+    "poster": "./assets/presets/clip-glass-doors-and-curtains-close.jpg",
+    "video": "./assets/presets/clip-glass-doors-and-curtains-close.mp4",
+    "aspect": "16:9",
+    "creator": "Jason Timpson",
+    "categories": [
+      "Creative",
+      "Transitions",
+      "Horizontal",
+      "Photo Input"
+    ],
+    "requirements": [
+      "Choose property photos that match the example's views."
+    ],
+    "inputs": [],
+    "inputMode": "single",
+    "rating": 2.5,
+    "ratingCount": 10
+  },
+  {
+    "id": "film-sunrise-autumn",
+    "kind": "templates",
+    "title": "Sunrise Autumn",
+    "summary": "A cinematic property tour with sunrise, autumn colors and day-to-night transitions.",
+    "poster": "./assets/photos/film-sunrise-autumn.webp",
+    "video": "./assets/tours/film-sunrise-autumn.mp4",
+    "aspect": "16:9",
+    "creator": "Clarenz Michael Ignacio",
+    "categories": [
+      "Luxury Homes",
+      "Cinematic"
+    ],
+    "requirements": [],
+    "inputs": [
+      {
+        "url": "./assets/tours/input-1185.jpg",
+        "label": "Property photo 1"
+      },
+      {
+        "url": "./assets/photos/input-1035.webp",
+        "label": "Property photo 2"
+      },
+      {
+        "url": "./assets/tours/input-1186.jpg",
+        "label": "Property photo 3"
+      },
+      {
+        "url": "./assets/photos/input-1047.webp",
+        "label": "Property photo 4"
+      },
+      {
+        "url": "./assets/tours/input-1179.jpg",
+        "label": "Property photo 5"
+      },
+      {
+        "url": "./assets/tours/input-1180.jpg",
+        "label": "Property photo 6"
+      },
+      {
+        "url": "./assets/tours/input-1199.jpg",
+        "label": "Property photo 7"
+      },
+      {
+        "url": "./assets/tours/input-1196.jpg",
+        "label": "Property photo 8"
+      },
+      {
+        "url": "./assets/photos/input-1038.webp",
+        "label": "Property photo 9"
+      },
+      {
+        "url": "./assets/photos/input-1046.webp",
+        "label": "Property photo 10"
+      },
+      {
+        "url": "./assets/tours/input-1183.jpg",
+        "label": "Property photo 11"
+      },
+      {
+        "url": "./assets/photos/input-1049.webp",
+        "label": "Property photo 12"
+      },
+      {
+        "url": "./assets/photos/input-1048.webp",
+        "label": "Property photo 13"
+      },
+      {
+        "url": "./assets/photos/input-1057.webp",
+        "label": "Property photo 14"
+      },
+      {
+        "url": "./assets/photos/input-1058.webp",
+        "label": "Property photo 15"
+      },
+      {
+        "url": "./assets/photos/input-1033.webp",
+        "label": "Property photo 16"
+      },
+      {
+        "url": "./assets/photos/input-1034.webp",
+        "label": "Property photo 17"
+      },
+      {
+        "url": "./assets/photos/input-1066.webp",
+        "label": "Property photo 18"
+      },
+      {
+        "url": "./assets/tours/input-1187.jpg",
+        "label": "Property photo 19"
+      },
+      {
+        "url": "./assets/photos/input-1073.webp",
+        "label": "Property photo 20"
+      },
+      {
+        "url": "./assets/tours/input-1188.jpg",
+        "label": "Property photo 21"
+      },
+      {
+        "url": "./assets/photos/input-1076.webp",
+        "label": "Property photo 22"
+      },
+      {
+        "url": "./assets/photos/input-1077.webp",
+        "label": "Property photo 23"
+      },
+      {
+        "url": "./assets/photos/input-1074.webp",
+        "label": "Property photo 24"
+      },
+      {
+        "url": "./assets/photos/input-1068.webp",
+        "label": "Property photo 25"
+      },
+      {
+        "url": "./assets/photos/input-1070.webp",
+        "label": "Property photo 26"
+      },
+      {
+        "url": "./assets/photos/input-1071.webp",
+        "label": "Property photo 27"
+      },
+      {
+        "url": "./assets/photos/input-1042.webp",
+        "label": "Property photo 28"
+      },
+      {
+        "url": "./assets/photos/input-1032.webp",
+        "label": "Property photo 29"
+      },
+      {
+        "url": "./assets/photos/input-1040.webp",
+        "label": "Property photo 30"
+      },
+      {
+        "url": "./assets/tours/input-1184.jpg",
+        "label": "Property photo 31"
+      },
+      {
+        "url": "./assets/tours/input-1181.jpg",
+        "label": "Property photo 32"
+      }
+    ],
+    "inputMode": "shoot",
+    "rating": 4.2,
+    "ratingCount": 15
+  },
+  {
+    "id": "film-smooth-living",
+    "kind": "templates",
+    "title": "Smooth Living",
+    "summary": "A smooth property showcase with natural colors, architectural details and flowing transitions.",
+    "poster": "./assets/tours/film-smooth-living.jpg",
+    "video": "./assets/tours/film-smooth-living.mp4",
+    "aspect": "16:9",
+    "creator": "Vince Camarillo",
+    "categories": [
+      "Basic Homes",
+      "Luxury Homes",
+      "Cinematic"
+    ],
+    "requirements": [],
+    "inputs": [
+      {
+        "url": "./assets/tours/input-1162.jpg",
+        "label": "Property photo 1"
+      },
+      {
+        "url": "./assets/tours/input-1172.jpg",
+        "label": "Property photo 2"
+      },
+      {
+        "url": "./assets/tours/input-1163.jpg",
+        "label": "Property photo 3"
+      },
+      {
+        "url": "./assets/tours/input-1168.jpg",
+        "label": "Property photo 4"
+      },
+      {
+        "url": "./assets/photos/input-1022.webp",
+        "label": "Property photo 5"
+      },
+      {
+        "url": "./assets/tours/input-1164.jpg",
+        "label": "Property photo 6"
+      },
+      {
+        "url": "./assets/tours/input-1173.jpg",
+        "label": "Property photo 7"
+      },
+      {
+        "url": "./assets/tours/input-1170.jpg",
+        "label": "Property photo 8"
+      },
+      {
+        "url": "./assets/tours/input-1171.jpg",
+        "label": "Property photo 9"
+      },
+      {
+        "url": "./assets/tours/input-1166.jpg",
+        "label": "Property photo 10"
+      },
+      {
+        "url": "./assets/tours/input-1169.jpg",
+        "label": "Property photo 11"
+      },
+      {
+        "url": "./assets/tours/input-1167.jpg",
+        "label": "Property photo 12"
+      },
+      {
+        "url": "./assets/tours/input-1165.jpg",
+        "label": "Property photo 13"
+      },
+      {
+        "url": "./assets/photos/input-1013.webp",
+        "label": "Property photo 14"
+      },
+      {
+        "url": "./assets/photos/input-1015.webp",
+        "label": "Property photo 15"
+      },
+      {
+        "url": "./assets/photos/input-1016.webp",
+        "label": "Property photo 16"
+      },
+      {
+        "url": "./assets/photos/input-1025.webp",
+        "label": "Property photo 17"
+      },
+      {
+        "url": "./assets/photos/input-1023.webp",
+        "label": "Property photo 18"
+      },
+      {
+        "url": "./assets/photos/input-1017.webp",
+        "label": "Property photo 19"
+      },
+      {
+        "url": "./assets/photos/input-1018.webp",
+        "label": "Property photo 20"
+      },
+      {
+        "url": "./assets/photos/input-1014.webp",
+        "label": "Property photo 21"
+      },
+      {
+        "url": "./assets/photos/input-1024.webp",
+        "label": "Property photo 22"
+      },
+      {
+        "url": "./assets/photos/input-1019.webp",
+        "label": "Property photo 23"
+      },
+      {
+        "url": "./assets/photos/input-1020.webp",
+        "label": "Property photo 24"
+      },
+      {
+        "url": "./assets/photos/input-1021.webp",
+        "label": "Property photo 25"
+      }
+    ],
+    "inputMode": "shoot",
+    "rating": 3.1,
+    "ratingCount": 20
+  },
+  {
+    "id": "film-aspirational-journey",
+    "kind": "templates",
+    "title": "Aspirational Journey",
+    "summary": "A cinematic tour through distinctive architecture, inviting interiors and scenic outdoor spaces.",
+    "poster": "./assets/tours/film-aspirational-journey.jpg",
+    "video": "./assets/tours/film-aspirational-journey.mp4",
+    "aspect": "16:9",
+    "creator": "David Eby",
+    "categories": [
+      "Luxury Homes",
+      "Cinematic"
+    ],
+    "requirements": [
+      "At least 39 distinct photos, including 10 complementary aerial views.",
+      "Varied interiors, exterior views and outdoor spaces."
+    ],
+    "inputs": [
+      {
+        "url": "./assets/images/edit/template-showcase/input-0251.jpg",
+        "label": "Property photo 1"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0253.jpg",
+        "label": "Property photo 2"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0270.jpg",
+        "label": "Property photo 3"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0273.jpg",
+        "label": "Property photo 4"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0249.jpg",
+        "label": "Property photo 5"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0246.jpg",
+        "label": "Property photo 6"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0245.jpg",
+        "label": "Property photo 7"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0248.jpg",
+        "label": "Property photo 8"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0269.jpg",
+        "label": "Property photo 9"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0252.jpg",
+        "label": "Property photo 10"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0255.jpg",
+        "label": "Property photo 11"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0257.jpg",
+        "label": "Property photo 12"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0254.jpg",
+        "label": "Property photo 13"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0256.jpg",
+        "label": "Property photo 14"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0258.jpg",
+        "label": "Property photo 15"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0259.jpg",
+        "label": "Property photo 16"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0260.jpg",
+        "label": "Property photo 17"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0261.jpg",
+        "label": "Property photo 18"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0274.jpg",
+        "label": "Property photo 19"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0250.jpg",
+        "label": "Property photo 20"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0247.jpg",
+        "label": "Property photo 21"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0262.jpg",
+        "label": "Property photo 22"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0267.jpg",
+        "label": "Property photo 23"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0263.jpg",
+        "label": "Property photo 24"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0266.jpg",
+        "label": "Property photo 25"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0265.jpg",
+        "label": "Property photo 26"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0275.jpg",
+        "label": "Property photo 27"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0268.jpg",
+        "label": "Property photo 28"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0264.jpg",
+        "label": "Property photo 29"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0272.jpg",
+        "label": "Property photo 30"
+      },
+      {
+        "url": "./assets/images/edit/template-showcase/input-0271.jpg",
+        "label": "Property photo 31"
+      }
+    ],
+    "inputMode": "shoot",
+    "rating": 4.9,
+    "ratingCount": 35
+  },
+  {
+    "id": "film-driven-together",
+    "kind": "templates",
+    "title": "Driven Together",
+    "summary": "A cinematic property tour with sports cars and lifestyle moments.",
+    "poster": "./assets/photos/film-driven-together.webp",
+    "video": "./assets/tours/film-driven-together.mp4",
+    "aspect": "16:9",
+    "creator": "David Eby",
+    "categories": [
+      "Luxury Homes",
+      "Cinematic",
+      "Lifestyle"
+    ],
+    "requirements": [],
+    "inputs": [
+      {
+        "url": "./assets/tours/input-1182.jpg",
+        "label": "Property photo 1"
+      },
+      {
+        "url": "./assets/tours/input-1187.jpg",
+        "label": "Property photo 2"
+      },
+      {
+        "url": "./assets/tours/input-1188.jpg",
+        "label": "Property photo 3"
+      },
+      {
+        "url": "./assets/tours/input-1186.jpg",
+        "label": "Property photo 4"
+      },
+      {
+        "url": "./assets/tours/input-1175.jpg",
+        "label": "Property photo 5"
+      },
+      {
+        "url": "./assets/tours/input-1180.jpg",
+        "label": "Property photo 6"
+      },
+      {
+        "url": "./assets/tours/input-1190.jpg",
+        "label": "Property photo 7"
+      },
+      {
+        "url": "./assets/photos/input-1072.webp",
+        "label": "Property photo 8"
+      },
+      {
+        "url": "./assets/photos/input-1042.webp",
+        "label": "Property photo 9"
+      },
+      {
+        "url": "./assets/photos/input-1059.webp",
+        "label": "Property photo 10"
+      },
+      {
+        "url": "./assets/photos/input-1068.webp",
+        "label": "Property photo 11"
+      },
+      {
+        "url": "./assets/photos/input-1057.webp",
+        "label": "Property photo 12"
+      },
+      {
+        "url": "./assets/photos/input-1053.webp",
+        "label": "Property photo 13"
+      },
+      {
+        "url": "./assets/photos/input-1066.webp",
+        "label": "Property photo 14"
+      },
+      {
+        "url": "./assets/photos/input-1067.webp",
+        "label": "Property photo 15"
+      },
+      {
+        "url": "./assets/photos/input-1070.webp",
+        "label": "Property photo 16"
+      },
+      {
+        "url": "./assets/photos/input-1079.webp",
+        "label": "Property photo 17"
+      },
+      {
+        "url": "./assets/photos/input-1036.webp",
+        "label": "Property photo 18"
+      },
+      {
+        "url": "./assets/photos/input-1040.webp",
+        "label": "Property photo 19"
+      },
+      {
+        "url": "./assets/photos/input-1061.webp",
+        "label": "Property photo 20"
+      },
+      {
+        "url": "./assets/tours/input-1179.jpg",
+        "label": "Property photo 21"
+      }
+    ],
+    "inputMode": "shoot",
+    "rating": 2.5,
+    "ratingCount": 10
+  },
+  {
+    "id": "film-groove-estate",
+    "kind": "templates",
+    "title": "Groove Estate",
+    "summary": "A rhythmic property showcase with clean colors, well-timed cuts and smooth transitions.",
+    "poster": "./assets/photos/film-groove-estate.webp",
+    "video": "./assets/tours/film-groove-estate.mp4",
+    "aspect": "16:9",
+    "creator": "Vince Camarillo",
+    "categories": [
+      "Basic Homes",
+      "Luxury Homes",
+      "Trendy Reels"
+    ],
+    "requirements": [],
+    "inputs": [
+      {
+        "url": "./assets/photos/input-1094.webp",
+        "label": "Property photo 1"
+      },
+      {
+        "url": "./assets/photos/input-1114.webp",
+        "label": "Property photo 2"
+      },
+      {
+        "url": "./assets/photos/input-1088.webp",
+        "label": "Property photo 3"
+      },
+      {
+        "url": "./assets/photos/input-1086.webp",
+        "label": "Property photo 4"
+      },
+      {
+        "url": "./assets/photos/input-1120.webp",
+        "label": "Property photo 5"
+      },
+      {
+        "url": "./assets/photos/input-1091.webp",
+        "label": "Property photo 6"
+      },
+      {
+        "url": "./assets/photos/input-1096.webp",
+        "label": "Property photo 7"
+      },
+      {
+        "url": "./assets/photos/input-1115.webp",
+        "label": "Property photo 8"
+      },
+      {
+        "url": "./assets/photos/input-1101.webp",
+        "label": "Property photo 9"
+      },
+      {
+        "url": "./assets/photos/input-1100.webp",
+        "label": "Property photo 10"
+      },
+      {
+        "url": "./assets/photos/input-1121.webp",
+        "label": "Property photo 11"
+      },
+      {
+        "url": "./assets/photos/input-1122.webp",
+        "label": "Property photo 12"
+      },
+      {
+        "url": "./assets/photos/input-1124.webp",
+        "label": "Property photo 13"
+      },
+      {
+        "url": "./assets/photos/input-1125.webp",
+        "label": "Property photo 14"
+      },
+      {
+        "url": "./assets/photos/input-1099.webp",
+        "label": "Property photo 15"
+      },
+      {
+        "url": "./assets/photos/input-1102.webp",
+        "label": "Property photo 16"
+      },
+      {
+        "url": "./assets/photos/input-1113.webp",
+        "label": "Property photo 17"
+      },
+      {
+        "url": "./assets/photos/input-1111.webp",
+        "label": "Property photo 18"
+      },
+      {
+        "url": "./assets/photos/input-1106.webp",
+        "label": "Property photo 19"
+      },
+      {
+        "url": "./assets/photos/input-1107.webp",
+        "label": "Property photo 20"
+      },
+      {
+        "url": "./assets/photos/input-1104.webp",
+        "label": "Property photo 21"
+      },
+      {
+        "url": "./assets/photos/input-1109.webp",
+        "label": "Property photo 22"
+      },
+      {
+        "url": "./assets/photos/input-1118.webp",
+        "label": "Property photo 23"
+      },
+      {
+        "url": "./assets/photos/input-1087.webp",
+        "label": "Property photo 24"
+      }
+    ],
+    "inputMode": "shoot",
+    "rating": 4.5,
+    "ratingCount": 20
+  },
+  {
+    "id": "film-perfect-world",
+    "kind": "templates",
+    "title": "Perfect World",
+    "summary": "A cinematic tour through rich interiors and outdoor amenities, from golden hour into evening.",
+    "poster": "./assets/photos/film-perfect-world.webp",
+    "video": "./assets/tours/film-perfect-world.mp4",
+    "aspect": "16:9",
+    "creator": "David Eby",
+    "categories": [
+      "Luxury Homes",
+      "Cinematic",
+      "Lifestyle"
+    ],
+    "requirements": [],
+    "inputs": [
+      {
+        "url": "./assets/photos/input-1039.webp",
+        "label": "Property photo 1"
+      },
+      {
+        "url": "./assets/photos/input-1063.webp",
+        "label": "Property photo 2"
+      },
+      {
+        "url": "./assets/tours/input-1200.jpg",
+        "label": "Property photo 3"
+      },
+      {
+        "url": "./assets/photos/input-1079.webp",
+        "label": "Property photo 4"
+      },
+      {
+        "url": "./assets/tours/input-1186.jpg",
+        "label": "Property photo 5"
+      },
+      {
+        "url": "./assets/photos/input-1051.webp",
+        "label": "Property photo 6"
+      },
+      {
+        "url": "./assets/tours/input-1192.jpg",
+        "label": "Property photo 7"
+      },
+      {
+        "url": "./assets/tours/input-1183.jpg",
+        "label": "Property photo 8"
+      },
+      {
+        "url": "./assets/photos/input-1028.webp",
+        "label": "Property photo 9"
+      },
+      {
+        "url": "./assets/photos/input-1027.webp",
+        "label": "Property photo 10"
+      },
+      {
+        "url": "./assets/tours/input-1175.jpg",
+        "label": "Property photo 11"
+      },
+      {
+        "url": "./assets/tours/input-1176.jpg",
+        "label": "Property photo 12"
+      },
+      {
+        "url": "./assets/tours/input-1182.jpg",
+        "label": "Property photo 13"
+      },
+      {
+        "url": "./assets/photos/input-1038.webp",
+        "label": "Property photo 14"
+      },
+      {
+        "url": "./assets/photos/input-1053.webp",
+        "label": "Property photo 15"
+      },
+      {
+        "url": "./assets/tours/input-1196.jpg",
+        "label": "Property photo 16"
+      },
+      {
+        "url": "./assets/tours/input-1195.jpg",
+        "label": "Property photo 17"
+      },
+      {
+        "url": "./assets/tours/input-1199.jpg",
+        "label": "Property photo 18"
+      },
+      {
+        "url": "./assets/tours/input-1190.jpg",
+        "label": "Property photo 19"
+      },
+      {
+        "url": "./assets/photos/input-1065.webp",
+        "label": "Property photo 20"
+      },
+      {
+        "url": "./assets/photos/input-1076.webp",
+        "label": "Property photo 21"
+      },
+      {
+        "url": "./assets/tours/input-1179.jpg",
+        "label": "Property photo 22"
+      },
+      {
+        "url": "./assets/photos/input-1033.webp",
+        "label": "Property photo 23"
+      },
+      {
+        "url": "./assets/photos/input-1037.webp",
+        "label": "Property photo 24"
+      },
+      {
+        "url": "./assets/tours/input-1187.jpg",
+        "label": "Property photo 25"
+      },
+      {
+        "url": "./assets/photos/input-1066.webp",
+        "label": "Property photo 26"
+      },
+      {
+        "url": "./assets/photos/input-1073.webp",
+        "label": "Property photo 27"
+      },
+      {
+        "url": "./assets/photos/input-1072.webp",
+        "label": "Property photo 28"
+      },
+      {
+        "url": "./assets/tours/input-1188.jpg",
+        "label": "Property photo 29"
+      },
+      {
+        "url": "./assets/photos/input-1075.webp",
+        "label": "Property photo 30"
+      },
+      {
+        "url": "./assets/photos/input-1062.webp",
+        "label": "Property photo 31"
+      },
+      {
+        "url": "./assets/photos/input-1068.webp",
+        "label": "Property photo 32"
+      },
+      {
+        "url": "./assets/photos/input-1069.webp",
+        "label": "Property photo 33"
+      },
+      {
+        "url": "./assets/photos/input-1059.webp",
+        "label": "Property photo 34"
+      },
+      {
+        "url": "./assets/photos/input-1044.webp",
+        "label": "Property photo 35"
+      },
+      {
+        "url": "./assets/photos/input-1049.webp",
+        "label": "Property photo 36"
+      },
+      {
+        "url": "./assets/photos/input-1064.webp",
+        "label": "Property photo 37"
+      },
+      {
+        "url": "./assets/photos/input-1042.webp",
+        "label": "Property photo 38"
+      },
+      {
+        "url": "./assets/photos/input-1056.webp",
+        "label": "Property photo 39"
+      },
+      {
+        "url": "./assets/photos/input-1080.webp",
+        "label": "Property photo 40"
+      },
+      {
+        "url": "./assets/photos/input-1046.webp",
+        "label": "Property photo 41"
+      },
+      {
+        "url": "./assets/tours/input-1181.jpg",
+        "label": "Property photo 42"
+      },
+      {
+        "url": "./assets/photos/input-1041.webp",
+        "label": "Property photo 43"
+      },
+      {
+        "url": "./assets/tours/input-1180.jpg",
+        "label": "Property photo 44"
+      },
+      {
+        "url": "./assets/photos/input-1077.webp",
+        "label": "Property photo 45"
+      },
+      {
+        "url": "./assets/tours/input-1174.jpg",
+        "label": "Property photo 46"
+      },
+      {
+        "url": "./assets/photos/input-1026.webp",
+        "label": "Property photo 47"
+      },
+      {
+        "url": "./assets/tours/input-1177.jpg",
+        "label": "Property photo 48"
+      },
+      {
+        "url": "./assets/tours/input-1193.jpg",
+        "label": "Property photo 49"
+      }
+    ],
+    "inputMode": "shoot",
+    "rating": 4.2,
+    "ratingCount": 15
+  },
+  {
+    "id": "film-the-one",
+    "kind": "templates",
+    "title": "The One",
+    "summary": "A cinematic property showcase with elegant transitions, dramatic lighting and a romantic atmosphere.",
+    "poster": "./assets/photos/film-the-one.webp",
+    "video": "./assets/tours/film-the-one.mp4",
+    "aspect": "16:9",
+    "creator": "Clarenz Michael Ignacio",
+    "categories": [
+      "Luxury Homes",
+      "Cinematic",
+      "Lifestyle"
+    ],
+    "requirements": [],
+    "inputs": [
+      {
+        "url": "./assets/tours/input-1179.jpg",
+        "label": "Property photo 1"
+      },
+      {
+        "url": "./assets/tours/input-1181.jpg",
+        "label": "Property photo 2"
+      },
+      {
+        "url": "./assets/photos/input-1072.webp",
+        "label": "Property photo 3"
+      },
+      {
+        "url": "./assets/photos/input-1047.webp",
+        "label": "Property photo 4"
+      },
+      {
+        "url": "./assets/tours/input-1183.jpg",
+        "label": "Property photo 5"
+      },
+      {
+        "url": "./assets/photos/input-1052.webp",
+        "label": "Property photo 6"
+      },
+      {
+        "url": "./assets/tours/input-1182.jpg",
+        "label": "Property photo 7"
+      },
+      {
+        "url": "./assets/photos/input-1058.webp",
+        "label": "Property photo 8"
+      },
+      {
+        "url": "./assets/photos/input-1053.webp",
+        "label": "Property photo 9"
+      },
+      {
+        "url": "./assets/photos/input-1046.webp",
+        "label": "Property photo 10"
+      },
+      {
+        "url": "./assets/photos/input-1038.webp",
+        "label": "Property photo 11"
+      },
+      {
+        "url": "./assets/photos/input-1066.webp",
+        "label": "Property photo 12"
+      },
+      {
+        "url": "./assets/photos/input-1073.webp",
+        "label": "Property photo 13"
+      },
+      {
+        "url": "./assets/tours/input-1188.jpg",
+        "label": "Property photo 14"
+      },
+      {
+        "url": "./assets/photos/input-1048.webp",
+        "label": "Property photo 15"
+      },
+      {
+        "url": "./assets/photos/input-1057.webp",
+        "label": "Property photo 16"
+      },
+      {
+        "url": "./assets/tours/input-1195.jpg",
+        "label": "Property photo 17"
+      },
+      {
+        "url": "./assets/tours/input-1198.jpg",
+        "label": "Property photo 18"
+      },
+      {
+        "url": "./assets/tours/input-1177.jpg",
+        "label": "Property photo 19"
+      }
+    ],
+    "inputMode": "shoot",
+    "rating": 4.8,
+    "ratingCount": 20
+  },
+  {
+    "id": "film-golden-penthouse",
+    "kind": "templates",
+    "title": "Golden Penthouse",
+    "summary": "A vertical property tour with golden light and architectural details.",
+    "poster": "./assets/photos/film-golden-penthouse.webp",
+    "video": "./assets/tours/film-golden-penthouse.mp4",
+    "aspect": "9:16",
+    "creator": "Matt Gia",
+    "categories": [
+      "Luxury Homes",
+      "Cinematic",
+      "Trendy Reels"
+    ],
+    "requirements": [],
+    "inputs": [
+      {
+        "url": "./assets/tours/input-1179.jpg",
+        "label": "Property photo 1"
+      },
+      {
+        "url": "./assets/photos/input-1049.webp",
+        "label": "Property photo 2"
+      },
+      {
+        "url": "./assets/photos/input-1050.webp",
+        "label": "Property photo 3"
+      },
+      {
+        "url": "./assets/photos/input-1057.webp",
+        "label": "Property photo 4"
+      },
+      {
+        "url": "./assets/photos/input-1038.webp",
+        "label": "Property photo 5"
+      },
+      {
+        "url": "./assets/photos/input-1085.webp",
+        "label": "Property photo 6"
+      },
+      {
+        "url": "./assets/tours/input-1190.jpg",
+        "label": "Property photo 7"
+      },
+      {
+        "url": "./assets/tours/input-1195.jpg",
+        "label": "Property photo 8"
+      },
+      {
+        "url": "./assets/photos/input-1074.webp",
+        "label": "Property photo 9"
+      },
+      {
+        "url": "./assets/tours/input-1186.jpg",
+        "label": "Property photo 10"
+      }
+    ],
+    "inputMode": "shoot",
+    "rating": 4.2,
+    "ratingCount": 15
+  },
+  {
+    "id": "film-i-had-to-tell-ya",
+    "kind": "templates",
+    "title": "I Had to Tell Ya",
+    "summary": "A rhythmic property tour with precisely timed lighting changes.",
+    "poster": "./assets/photos/film-i-had-to-tell-ya.webp",
+    "video": "./assets/tours/film-i-had-to-tell-ya.mp4",
+    "aspect": "16:9",
+    "creator": "Matt Gia",
+    "categories": [
+      "Luxury Homes",
+      "Cinematic",
+      "Trendy Reels"
+    ],
+    "requirements": [],
+    "inputs": [
+      {
+        "url": "./assets/photos/input-1129.webp",
+        "label": "Property photo 1"
+      },
+      {
+        "url": "./assets/photos/input-1133.webp",
+        "label": "Property photo 2"
+      },
+      {
+        "url": "./assets/photos/input-1141.webp",
+        "label": "Property photo 3"
+      },
+      {
+        "url": "./assets/photos/input-1139.webp",
+        "label": "Property photo 4"
+      },
+      {
+        "url": "./assets/photos/input-1140.webp",
+        "label": "Property photo 5"
+      },
+      {
+        "url": "./assets/photos/input-1132.webp",
+        "label": "Property photo 6"
+      },
+      {
+        "url": "./assets/photos/input-1131.webp",
+        "label": "Property photo 7"
+      },
+      {
+        "url": "./assets/photos/input-1128.webp",
+        "label": "Property photo 8"
+      },
+      {
+        "url": "./assets/photos/input-1130.webp",
+        "label": "Property photo 9"
+      },
+      {
+        "url": "./assets/photos/input-1134.webp",
+        "label": "Property photo 10"
+      },
+      {
+        "url": "./assets/photos/input-1138.webp",
+        "label": "Property photo 11"
+      },
+      {
+        "url": "./assets/photos/input-1127.webp",
+        "label": "Property photo 12"
+      },
+      {
+        "url": "./assets/photos/input-1136.webp",
+        "label": "Property photo 13"
+      },
+      {
+        "url": "./assets/photos/input-1137.webp",
+        "label": "Property photo 14"
+      },
+      {
+        "url": "./assets/photos/input-1135.webp",
+        "label": "Property photo 15"
+      }
+    ],
+    "inputMode": "shoot",
+    "rating": 4.9,
+    "ratingCount": 35
+  },
+  {
+    "id": "film-lumiere",
+    "kind": "templates",
+    "title": "Lumière",
+    "summary": "A warm, resort-inspired property showcase with elegant architectural details.",
+    "poster": "./assets/photos/film-lumiere.webp",
+    "video": "./assets/tours/film-lumiere.mp4",
+    "aspect": "16:9",
+    "creator": "Clarenz Michael Ignacio",
+    "categories": [
+      "Luxury Homes",
+      "Cinematic",
+      "Trendy Reels"
+    ],
+    "requirements": [],
+    "inputs": [
+      {
+        "url": "./assets/photos/input-1120.webp",
+        "label": "Property photo 1"
+      },
+      {
+        "url": "./assets/photos/input-1117.webp",
+        "label": "Property photo 2"
+      },
+      {
+        "url": "./assets/photos/input-1100.webp",
+        "label": "Property photo 3"
+      },
+      {
+        "url": "./assets/photos/input-1112.webp",
+        "label": "Property photo 4"
+      },
+      {
+        "url": "./assets/photos/input-1105.webp",
+        "label": "Property photo 5"
+      },
+      {
+        "url": "./assets/photos/input-1106.webp",
+        "label": "Property photo 6"
+      },
+      {
+        "url": "./assets/photos/input-1119.webp",
+        "label": "Property photo 7"
+      },
+      {
+        "url": "./assets/photos/input-1089.webp",
+        "label": "Property photo 8"
+      },
+      {
+        "url": "./assets/photos/input-1091.webp",
+        "label": "Property photo 9"
+      },
+      {
+        "url": "./assets/photos/input-1092.webp",
+        "label": "Property photo 10"
+      },
+      {
+        "url": "./assets/photos/input-1093.webp",
+        "label": "Property photo 11"
+      },
+      {
+        "url": "./assets/photos/input-1088.webp",
+        "label": "Property photo 12"
+      },
+      {
+        "url": "./assets/photos/input-1086.webp",
+        "label": "Property photo 13"
+      },
+      {
+        "url": "./assets/photos/input-1095.webp",
+        "label": "Property photo 14"
+      },
+      {
+        "url": "./assets/photos/input-1098.webp",
+        "label": "Property photo 15"
+      },
+      {
+        "url": "./assets/photos/input-1115.webp",
+        "label": "Property photo 16"
+      },
+      {
+        "url": "./assets/photos/input-1116.webp",
+        "label": "Property photo 17"
+      },
+      {
+        "url": "./assets/photos/input-1097.webp",
+        "label": "Property photo 18"
+      },
+      {
+        "url": "./assets/photos/input-1121.webp",
+        "label": "Property photo 19"
+      },
+      {
+        "url": "./assets/photos/input-1124.webp",
+        "label": "Property photo 20"
+      },
+      {
+        "url": "./assets/photos/input-1125.webp",
+        "label": "Property photo 21"
+      },
+      {
+        "url": "./assets/photos/input-1126.webp",
+        "label": "Property photo 22"
+      },
+      {
+        "url": "./assets/photos/input-1123.webp",
+        "label": "Property photo 23"
+      },
+      {
+        "url": "./assets/photos/input-1102.webp",
+        "label": "Property photo 24"
+      },
+      {
+        "url": "./assets/photos/input-1108.webp",
+        "label": "Property photo 25"
+      },
+      {
+        "url": "./assets/photos/input-1104.webp",
+        "label": "Property photo 26"
+      },
+      {
+        "url": "./assets/photos/input-1103.webp",
+        "label": "Property photo 27"
+      },
+      {
+        "url": "./assets/photos/input-1110.webp",
+        "label": "Property photo 28"
+      },
+      {
+        "url": "./assets/photos/input-1113.webp",
+        "label": "Property photo 29"
+      },
+      {
+        "url": "./assets/photos/input-1118.webp",
+        "label": "Property photo 30"
+      },
+      {
+        "url": "./assets/photos/input-1090.webp",
+        "label": "Property photo 31"
+      }
+    ],
+    "inputMode": "shoot",
+    "rating": 2.5,
+    "ratingCount": 10
+  },
+  {
+    "id": "film-modern-hype",
+    "kind": "templates",
+    "title": "Modern Hype",
+    "summary": "An energetic cinematic tour through architecture, interiors and outdoor spaces.",
+    "poster": "./assets/photos/film-modern-hype.webp",
+    "video": "./assets/tours/film-modern-hype.mp4",
+    "aspect": "16:9",
+    "creator": "Matt Gia",
+    "categories": [
+      "Luxury Homes",
+      "Cinematic",
+      "Trendy Reels"
+    ],
+    "requirements": [],
+    "inputs": [
+      {
+        "url": "./assets/photos/input-1077.webp",
+        "label": "Property photo 1"
+      },
+      {
+        "url": "./assets/photos/input-1033.webp",
+        "label": "Property photo 2"
+      },
+      {
+        "url": "./assets/tours/input-1179.jpg",
+        "label": "Property photo 3"
+      },
+      {
+        "url": "./assets/photos/input-1040.webp",
+        "label": "Property photo 4"
+      },
+      {
+        "url": "./assets/photos/input-1041.webp",
+        "label": "Property photo 5"
+      },
+      {
+        "url": "./assets/photos/input-1054.webp",
+        "label": "Property photo 6"
+      },
+      {
+        "url": "./assets/photos/input-1031.webp",
+        "label": "Property photo 7"
+      },
+      {
+        "url": "./assets/photos/input-1058.webp",
+        "label": "Property photo 8"
+      },
+      {
+        "url": "./assets/photos/input-1050.webp",
+        "label": "Property photo 9"
+      },
+      {
+        "url": "./assets/photos/input-1056.webp",
+        "label": "Property photo 10"
+      },
+      {
+        "url": "./assets/photos/input-1053.webp",
+        "label": "Property photo 11"
+      },
+      {
+        "url": "./assets/tours/input-1186.jpg",
+        "label": "Property photo 12"
+      },
+      {
+        "url": "./assets/photos/input-1057.webp",
+        "label": "Property photo 13"
+      },
+      {
+        "url": "./assets/tours/input-1182.jpg",
+        "label": "Property photo 14"
+      },
+      {
+        "url": "./assets/photos/input-1038.webp",
+        "label": "Property photo 15"
+      },
+      {
+        "url": "./assets/photos/input-1046.webp",
+        "label": "Property photo 16"
+      },
+      {
+        "url": "./assets/tours/input-1185.jpg",
+        "label": "Property photo 17"
+      },
+      {
+        "url": "./assets/photos/input-1042.webp",
+        "label": "Property photo 18"
+      },
+      {
+        "url": "./assets/tours/input-1183.jpg",
+        "label": "Property photo 19"
+      },
+      {
+        "url": "./assets/tours/input-1197.jpg",
+        "label": "Property photo 20"
+      },
+      {
+        "url": "./assets/photos/input-1039.webp",
+        "label": "Property photo 21"
+      },
+      {
+        "url": "./assets/tours/input-1187.jpg",
+        "label": "Property photo 22"
+      },
+      {
+        "url": "./assets/photos/input-1066.webp",
+        "label": "Property photo 23"
+      },
+      {
+        "url": "./assets/photos/input-1072.webp",
+        "label": "Property photo 24"
+      },
+      {
+        "url": "./assets/photos/input-1073.webp",
+        "label": "Property photo 25"
+      },
+      {
+        "url": "./assets/photos/input-1074.webp",
+        "label": "Property photo 26"
+      },
+      {
+        "url": "./assets/photos/input-1069.webp",
+        "label": "Property photo 27"
+      },
+      {
+        "url": "./assets/photos/input-1075.webp",
+        "label": "Property photo 28"
+      },
+      {
+        "url": "./assets/tours/input-1189.jpg",
+        "label": "Property photo 29"
+      },
+      {
+        "url": "./assets/tours/input-1188.jpg",
+        "label": "Property photo 30"
+      },
+      {
+        "url": "./assets/photos/input-1076.webp",
+        "label": "Property photo 31"
+      },
+      {
+        "url": "./assets/photos/input-1079.webp",
+        "label": "Property photo 32"
+      },
+      {
+        "url": "./assets/tours/input-1200.jpg",
+        "label": "Property photo 33"
+      },
+      {
+        "url": "./assets/photos/input-1035.webp",
+        "label": "Property photo 34"
+      },
+      {
+        "url": "./assets/photos/input-1037.webp",
+        "label": "Property photo 35"
+      },
+      {
+        "url": "./assets/photos/input-1078.webp",
+        "label": "Property photo 36"
+      },
+      {
+        "url": "./assets/photos/input-1068.webp",
+        "label": "Property photo 37"
+      },
+      {
+        "url": "./assets/photos/input-1067.webp",
+        "label": "Property photo 38"
+      },
+      {
+        "url": "./assets/photos/input-1045.webp",
+        "label": "Property photo 39"
+      },
+      {
+        "url": "./assets/photos/input-1044.webp",
+        "label": "Property photo 40"
+      },
+      {
+        "url": "./assets/photos/input-1030.webp",
+        "label": "Property photo 41"
+      },
+      {
+        "url": "./assets/photos/input-1043.webp",
+        "label": "Property photo 42"
+      },
+      {
+        "url": "./assets/photos/input-1070.webp",
+        "label": "Property photo 43"
+      },
+      {
+        "url": "./assets/photos/input-1081.webp",
+        "label": "Property photo 44"
+      },
+      {
+        "url": "./assets/tours/input-1190.jpg",
+        "label": "Property photo 45"
+      },
+      {
+        "url": "./assets/tours/input-1193.jpg",
+        "label": "Property photo 46"
+      },
+      {
+        "url": "./assets/tours/input-1181.jpg",
+        "label": "Property photo 47"
+      },
+      {
+        "url": "./assets/tours/input-1180.jpg",
+        "label": "Property photo 48"
+      }
+    ],
+    "inputMode": "shoot",
+    "rating": 3.1,
+    "ratingCount": 20
+  },
+  {
+    "id": "film-morning-veil",
+    "kind": "templates",
+    "title": "Morning Veil",
+    "summary": "A cinematic property tour with soft morning light and warm, inviting interiors.",
+    "poster": "./assets/photos/film-morning-veil.webp",
+    "video": "./assets/tours/film-morning-veil.mp4",
+    "aspect": "16:9",
+    "creator": "Clarenz Michael Ignacio",
+    "categories": [
+      "Luxury Homes",
+      "Cinematic"
+    ],
+    "requirements": [],
+    "inputs": [
+      {
+        "url": "./assets/photos/input-1039.webp",
+        "label": "Property photo 1"
+      },
+      {
+        "url": "./assets/photos/input-1055.webp",
+        "label": "Property photo 2"
+      },
+      {
+        "url": "./assets/photos/input-1035.webp",
+        "label": "Property photo 3"
+      },
+      {
+        "url": "./assets/photos/input-1027.webp",
+        "label": "Property photo 4"
+      },
+      {
+        "url": "./assets/tours/input-1178.jpg",
+        "label": "Property photo 5"
+      },
+      {
+        "url": "./assets/tours/input-1196.jpg",
+        "label": "Property photo 6"
+      },
+      {
+        "url": "./assets/tours/input-1197.jpg",
+        "label": "Property photo 7"
+      },
+      {
+        "url": "./assets/tours/input-1195.jpg",
+        "label": "Property photo 8"
+      },
+      {
+        "url": "./assets/tours/input-1177.jpg",
+        "label": "Property photo 9"
+      },
+      {
+        "url": "./assets/tours/input-1176.jpg",
+        "label": "Property photo 10"
+      },
+      {
+        "url": "./assets/photos/input-1029.webp",
+        "label": "Property photo 11"
+      },
+      {
+        "url": "./assets/photos/input-1028.webp",
+        "label": "Property photo 12"
+      },
+      {
+        "url": "./assets/tours/input-1182.jpg",
+        "label": "Property photo 13"
+      },
+      {
+        "url": "./assets/tours/input-1186.jpg",
+        "label": "Property photo 14"
+      },
+      {
+        "url": "./assets/photos/input-1052.webp",
+        "label": "Property photo 15"
+      },
+      {
+        "url": "./assets/tours/input-1191.jpg",
+        "label": "Property photo 16"
+      },
+      {
+        "url": "./assets/tours/input-1194.jpg",
+        "label": "Property photo 17"
+      },
+      {
+        "url": "./assets/photos/input-1048.webp",
+        "label": "Property photo 18"
+      },
+      {
+        "url": "./assets/tours/input-1199.jpg",
+        "label": "Property photo 19"
+      },
+      {
+        "url": "./assets/tours/input-1190.jpg",
+        "label": "Property photo 20"
+      },
+      {
+        "url": "./assets/tours/input-1187.jpg",
+        "label": "Property photo 21"
+      },
+      {
+        "url": "./assets/photos/input-1073.webp",
+        "label": "Property photo 22"
+      },
+      {
+        "url": "./assets/photos/input-1072.webp",
+        "label": "Property photo 23"
+      },
+      {
+        "url": "./assets/tours/input-1189.jpg",
+        "label": "Property photo 24"
+      },
+      {
+        "url": "./assets/tours/input-1188.jpg",
+        "label": "Property photo 25"
+      },
+      {
+        "url": "./assets/photos/input-1077.webp",
+        "label": "Property photo 26"
+      },
+      {
+        "url": "./assets/photos/input-1067.webp",
+        "label": "Property photo 27"
+      },
+      {
+        "url": "./assets/photos/input-1071.webp",
+        "label": "Property photo 28"
+      },
+      {
+        "url": "./assets/photos/input-1059.webp",
+        "label": "Property photo 29"
+      },
+      {
+        "url": "./assets/tours/input-1200.jpg",
+        "label": "Property photo 30"
+      },
+      {
+        "url": "./assets/photos/input-1084.webp",
+        "label": "Property photo 31"
+      },
+      {
+        "url": "./assets/photos/input-1083.webp",
+        "label": "Property photo 32"
+      },
+      {
+        "url": "./assets/photos/input-1060.webp",
+        "label": "Property photo 33"
+      },
+      {
+        "url": "./assets/photos/input-1061.webp",
+        "label": "Property photo 34"
+      },
+      {
+        "url": "./assets/photos/input-1075.webp",
+        "label": "Property photo 35"
+      },
+      {
+        "url": "./assets/photos/input-1082.webp",
+        "label": "Property photo 36"
+      }
+    ],
+    "inputMode": "shoot",
+    "rating": 4.8,
+    "ratingCount": 20
+  },
+  {
+    "id": "film-swift-tour",
+    "kind": "templates",
+    "title": "Swift Tour",
+    "summary": "A fast-paced property showcase with clean colors, quick cuts and smooth transitions.",
+    "poster": "./assets/photos/film-swift-tour.webp",
+    "video": "./assets/tours/film-swift-tour.mp4",
+    "aspect": "16:9",
+    "creator": "Clarenz Michael Ignacio",
+    "categories": [
+      "Basic Homes",
+      "Luxury Homes",
+      "Trendy Reels"
+    ],
+    "requirements": [],
+    "inputs": [
+      {
+        "url": "./assets/tours/input-1179.jpg",
+        "label": "Property photo 1"
+      },
+      {
+        "url": "./assets/tours/input-1182.jpg",
+        "label": "Property photo 2"
+      },
+      {
+        "url": "./assets/tours/input-1192.jpg",
+        "label": "Property photo 3"
+      },
+      {
+        "url": "./assets/photos/input-1068.webp",
+        "label": "Property photo 4"
+      },
+      {
+        "url": "./assets/photos/input-1082.webp",
+        "label": "Property photo 5"
+      },
+      {
+        "url": "./assets/photos/input-1032.webp",
+        "label": "Property photo 6"
+      },
+      {
+        "url": "./assets/photos/input-1039.webp",
+        "label": "Property photo 7"
+      },
+      {
+        "url": "./assets/photos/input-1057.webp",
+        "label": "Property photo 8"
+      },
+      {
+        "url": "./assets/photos/input-1052.webp",
+        "label": "Property photo 9"
+      },
+      {
+        "url": "./assets/photos/input-1058.webp",
+        "label": "Property photo 10"
+      },
+      {
+        "url": "./assets/photos/input-1053.webp",
+        "label": "Property photo 11"
+      },
+      {
+        "url": "./assets/photos/input-1027.webp",
+        "label": "Property photo 12"
+      },
+      {
+        "url": "./assets/tours/input-1176.jpg",
+        "label": "Property photo 13"
+      },
+      {
+        "url": "./assets/photos/input-1047.webp",
+        "label": "Property photo 14"
+      },
+      {
+        "url": "./assets/photos/input-1048.webp",
+        "label": "Property photo 15"
+      },
+      {
+        "url": "./assets/tours/input-1199.jpg",
+        "label": "Property photo 16"
+      },
+      {
+        "url": "./assets/tours/input-1198.jpg",
+        "label": "Property photo 17"
+      },
+      {
+        "url": "./assets/tours/input-1196.jpg",
+        "label": "Property photo 18"
+      },
+      {
+        "url": "./assets/tours/input-1187.jpg",
+        "label": "Property photo 19"
+      },
+      {
+        "url": "./assets/photos/input-1066.webp",
+        "label": "Property photo 20"
+      },
+      {
+        "url": "./assets/tours/input-1188.jpg",
+        "label": "Property photo 21"
+      },
+      {
+        "url": "./assets/photos/input-1077.webp",
+        "label": "Property photo 22"
+      },
+      {
+        "url": "./assets/tours/input-1189.jpg",
+        "label": "Property photo 23"
+      },
+      {
+        "url": "./assets/photos/input-1070.webp",
+        "label": "Property photo 24"
+      },
+      {
+        "url": "./assets/photos/input-1072.webp",
+        "label": "Property photo 25"
+      },
+      {
+        "url": "./assets/photos/input-1061.webp",
+        "label": "Property photo 26"
+      },
+      {
+        "url": "./assets/tours/input-1180.jpg",
+        "label": "Property photo 27"
+      }
+    ],
+    "inputMode": "shoot",
+    "rating": 4.8,
+    "ratingCount": 20
+  },
+  {
+    "id": "preset-flash-fire",
+    "kind": "photo",
+    "title": "Flash Fire",
+    "poster": "./assets/presets/preset-flash-fire-output.webp",
+    "before": "./assets/presets/preset-flash-fire-input.webp",
+    "after": "./assets/presets/preset-flash-fire-output.webp",
+    "creator": "Matt Gia",
+    "categories": [],
+    "requirements": [
+      "An interior image with window views containing visible sky"
+    ],
+    "inputs": [
+      {
+        "url": "./assets/presets/preset-flash-fire-input.webp",
+        "label": "Original photo"
+      }
+    ],
+    "inputMode": "photo-batch",
+    "credits": 7,
+    "rating": 0,
+    "ratingCount": 0,
+    "catalogCard": {
+      "credits": 7,
+      "rating": 0,
+      "reviewCount": 0,
+      "isPreview": false
+    }
+  },
+  {
+    "id": "preset-midnight-in-aspen",
+    "kind": "photo",
+    "title": "Midnight in Aspen",
+    "poster": "./assets/presets/preset-midnight-in-aspen-output.webp",
+    "before": "./assets/presets/preset-midnight-in-aspen-input.webp",
+    "after": "./assets/presets/preset-midnight-in-aspen-output.webp",
+    "creator": "Matt Gia",
+    "categories": [],
+    "requirements": [
+      "Interior shots showing large windows with a view of the mountains and sky."
+    ],
+    "inputs": [
+      {
+        "url": "./assets/presets/preset-midnight-in-aspen-input.webp",
+        "label": "Original photo"
+      }
+    ],
+    "inputMode": "photo-batch",
+    "credits": 5,
+    "rating": 0,
+    "ratingCount": 0,
+    "catalogCard": {
+      "credits": 5,
+      "rating": 0,
+      "reviewCount": 0,
+      "isPreview": false
+    }
+  }
+]

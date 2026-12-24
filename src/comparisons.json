@@ -1,0 +1,841 @@
+[
+  {
+    "id": "example-01",
+    "type": "video-presets",
+    "name": "Twilight Conversion (video to video)",
+    "sampleName": "Juniper House",
+    "comparison": true,
+    "description": "",
+    "inputs": [
+      {
+        "name": "Video"
+      }
+    ],
+    "examples": [],
+    "sampleShares": [],
+    "creator": {
+      "id": "example-01-result",
+      "toolId": "example-01",
+      "shootId": null,
+      "inputs": [
+        {
+          "name": "Video",
+          "alt": "Video",
+          "kind": "video",
+          "src": "media/comparisons/preview-019.mp4",
+          "poster": "media/comparisons/preview-018.jpg",
+          "width": 1280,
+          "height": 720,
+          "durationSeconds": 3.033333
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Video",
+          "alt": "Video",
+          "kind": "video",
+          "src": "media/comparisons/preview-066.mp4",
+          "poster": "media/comparisons/preview-065.jpg",
+          "width": 1920,
+          "height": 1080,
+          "durationSeconds": 3.041667
+        }
+      ]
+    },
+    "style": "Twilight",
+    "demoProperty": true
+  },
+  {
+    "id": "example-02",
+    "type": "video-presets",
+    "name": "Season Conversion (video to video)",
+    "sampleName": "The Orchard",
+    "comparison": true,
+    "description": "",
+    "inputs": [
+      {
+        "name": "Video"
+      }
+    ],
+    "examples": [],
+    "sampleShares": [],
+    "creator": {
+      "id": "example-02-result",
+      "toolId": "example-02",
+      "shootId": null,
+      "inputs": [
+        {
+          "name": "Video",
+          "alt": "Video",
+          "kind": "video",
+          "src": "media/comparisons/preview-002.mp4",
+          "poster": "media/comparisons/preview-001.jpg",
+          "width": 1280,
+          "height": 720,
+          "durationSeconds": 7.666667
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Video",
+          "alt": "Video",
+          "kind": "video",
+          "src": "media/comparisons/preview-063.mp4",
+          "poster": "media/comparisons/preview-062.jpg",
+          "width": 1920,
+          "height": 1080,
+          "durationSeconds": 8.041667
+        },
+        {
+          "name": "Photo",
+          "alt": "Photo",
+          "kind": "photo",
+          "src": "media/comparisons/preview-061.jpg"
+        }
+      ]
+    },
+    "style": "Seasonal",
+    "demoProperty": true
+  },
+  {
+    "id": "example-03",
+    "type": "video-presets",
+    "name": "Relight Overcast to Sun",
+    "sampleName": "Lakeview House",
+    "comparison": true,
+    "description": "",
+    "inputs": [
+      {
+        "name": "Video"
+      }
+    ],
+    "examples": [],
+    "sampleShares": [],
+    "creator": {
+      "id": "example-03-result",
+      "toolId": "example-03",
+      "shootId": null,
+      "inputs": [
+        {
+          "name": "Video",
+          "alt": "Video",
+          "kind": "video",
+          "src": "media/comparisons/preview-027.mp4",
+          "poster": "media/comparisons/preview-026.jpg",
+          "width": 960,
+          "height": 1280,
+          "durationSeconds": 5.0
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Video",
+          "alt": "Video",
+          "kind": "video",
+          "src": "media/comparisons/preview-059.mp4",
+          "poster": "media/comparisons/preview-058.jpg",
+          "width": 1244,
+          "height": 1660,
+          "durationSeconds": 5.041667
+        }
+      ]
+    },
+    "style": "Sunny",
+    "demoProperty": true
+  },
+  {
+    "id": "example-04",
+    "type": "video-presets",
+    "name": "Photo Storyboard",
+    "sampleName": "Garden House",
+    "comparison": true,
+    "description": "",
+    "inputs": [
+      {
+        "name": "Photo"
+      }
+    ],
+    "examples": [],
+    "sampleShares": [],
+    "creator": {
+      "id": "example-04-result",
+      "toolId": "example-04",
+      "shootId": null,
+      "inputs": [
+        {
+          "name": "Photo",
+          "alt": "Photo",
+          "kind": "photo",
+          "src": "media/m04-025.jpg"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Video",
+          "alt": "Video",
+          "kind": "video",
+          "src": "media/comparisons/preview-033.mp4",
+          "poster": "media/comparisons/preview-032.jpg",
+          "width": 1152,
+          "height": 766,
+          "durationSeconds": 6.0
+        },
+        {
+          "name": "Photo 1",
+          "alt": "Photo 1",
+          "kind": "photo",
+          "src": "media/comparisons/preview-029.png"
+        },
+        {
+          "name": "Photo 2",
+          "alt": "Photo 2",
+          "kind": "photo",
+          "src": "media/comparisons/preview-030.png"
+        },
+        {
+          "name": "Photo 3",
+          "alt": "Photo 3",
+          "kind": "photo",
+          "src": "media/comparisons/preview-028.png"
+        },
+        {
+          "name": "Photo 4",
+          "alt": "Photo 4",
+          "kind": "photo",
+          "src": "media/comparisons/preview-031.png"
+        }
+      ]
+    },
+    "style": "Storyboard"
+  },
+  {
+    "id": "example-05",
+    "type": "video-presets",
+    "name": "Video Boomerang",
+    "sampleName": "Harbor House",
+    "comparison": true,
+    "description": "",
+    "inputs": [
+      {
+        "name": "Video"
+      }
+    ],
+    "examples": [],
+    "sampleShares": [],
+    "creator": {
+      "id": "example-05-result",
+      "toolId": "example-05",
+      "shootId": null,
+      "inputs": [
+        {
+          "name": "Video",
+          "alt": "Video",
+          "kind": "video",
+          "src": "media/c10.mp4",
+          "poster": "media/c10.jpg",
+          "width": 750,
+          "height": 422,
+          "durationSeconds": 3.041678
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Video",
+          "alt": "Video",
+          "kind": "video",
+          "src": "media/comparisons/preview-040.mp4",
+          "poster": "media/comparisons/preview-039.jpg",
+          "width": 640,
+          "height": 360,
+          "durationSeconds": 4.0
+        },
+        {
+          "name": "Photo 1",
+          "alt": "Photo 1",
+          "kind": "photo",
+          "src": "media/comparisons/preview-038.jpg"
+        },
+        {
+          "name": "Photo 2",
+          "alt": "Photo 2",
+          "kind": "photo",
+          "src": "media/comparisons/preview-034.jpg"
+        },
+        {
+          "name": "Photo 3",
+          "alt": "Photo 3",
+          "kind": "photo",
+          "src": "media/comparisons/preview-035.jpg"
+        },
+        {
+          "name": "Photo 4",
+          "alt": "Photo 4",
+          "kind": "photo",
+          "src": "media/comparisons/preview-036.jpg"
+        },
+        {
+          "name": "Photo 5",
+          "alt": "Photo 5",
+          "kind": "photo",
+          "src": "media/comparisons/preview-037.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "example-06",
+    "type": "video-presets",
+    "name": "Voiceover",
+    "sampleName": "The Courtyard",
+    "comparison": true,
+    "description": "",
+    "inputs": [
+      {
+        "name": "Video"
+      }
+    ],
+    "examples": [],
+    "sampleShares": [],
+    "creator": {
+      "id": "example-06-result",
+      "toolId": "example-06",
+      "shootId": null,
+      "inputs": [
+        {
+          "name": "Video",
+          "alt": "Video",
+          "kind": "video",
+          "src": "media/c04.mp4",
+          "poster": "media/c04.jpg",
+          "width": 750,
+          "height": 422,
+          "durationSeconds": 7.041678
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Video",
+          "alt": "Video",
+          "kind": "video",
+          "src": "media/comparisons/preview-043.mp4",
+          "poster": "media/comparisons/preview-042.jpg",
+          "width": 750,
+          "height": 422,
+          "durationSeconds": 5.525
+        },
+        {
+          "name": "Audio",
+          "alt": "Audio",
+          "kind": "audio",
+          "src": "media/comparisons/preview-041.wav"
+        }
+      ]
+    },
+    "style": "Narrated"
+  },
+  {
+    "id": "example-07",
+    "type": "video-presets",
+    "name": "Photo and Audio Slideshow",
+    "sampleName": "Parkview House",
+    "comparison": true,
+    "description": "",
+    "inputs": [
+      {
+        "name": "Photo 1"
+      },
+      {
+        "name": "Photo 2"
+      },
+      {
+        "name": "Audio"
+      }
+    ],
+    "examples": [],
+    "sampleShares": [],
+    "creator": {
+      "id": "example-07-result",
+      "toolId": "example-07",
+      "shootId": null,
+      "inputs": [
+        {
+          "name": "Photo 1",
+          "alt": "Photo 1",
+          "kind": "photo",
+          "src": "media/m03-028.jpg"
+        },
+        {
+          "name": "Photo 2",
+          "alt": "Photo 2",
+          "kind": "photo",
+          "src": "media/m03-073.jpg"
+        },
+        {
+          "name": "Audio",
+          "alt": "Audio",
+          "kind": "audio",
+          "src": "media/comparisons/preview-060.mp3"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Video 1",
+          "alt": "Video 1",
+          "kind": "video",
+          "src": "media/comparisons/preview-051.mp4",
+          "poster": "media/comparisons/preview-050.jpg",
+          "width": 1152,
+          "height": 766,
+          "durationSeconds": 3.5
+        },
+        {
+          "name": "Video 2",
+          "alt": "Video 2",
+          "kind": "video",
+          "src": "media/comparisons/preview-048.mp4",
+          "poster": "media/comparisons/preview-047.jpg",
+          "width": 1152,
+          "height": 766,
+          "durationSeconds": 12.0
+        },
+        {
+          "name": "Photo 1",
+          "alt": "Photo 1",
+          "kind": "photo",
+          "src": "media/comparisons/preview-049.jpg"
+        },
+        {
+          "name": "Photo 2",
+          "alt": "Photo 2",
+          "kind": "photo",
+          "src": "media/comparisons/preview-045.jpg"
+        },
+        {
+          "name": "Photo 3",
+          "alt": "Photo 3",
+          "kind": "photo",
+          "src": "media/comparisons/preview-046.jpg"
+        },
+        {
+          "name": "Audio",
+          "alt": "Audio",
+          "kind": "audio",
+          "src": "media/comparisons/preview-044.wav"
+        }
+      ]
+    },
+    "style": "Slideshow"
+  },
+  {
+    "id": "example-08",
+    "type": "video-presets",
+    "name": "Video Composite",
+    "sampleName": "Aspen House",
+    "comparison": true,
+    "description": "",
+    "inputs": [
+      {
+        "name": "Video"
+      }
+    ],
+    "examples": [],
+    "sampleShares": [],
+    "creator": {
+      "id": "example-08-result",
+      "toolId": "example-08",
+      "shootId": null,
+      "inputs": [
+        {
+          "name": "Video",
+          "alt": "Video",
+          "kind": "video",
+          "src": "media/c09.mp4",
+          "poster": "media/c09.jpg",
+          "width": 750,
+          "height": 422,
+          "durationSeconds": 5.041678
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Video 1",
+          "alt": "Video 1",
+          "kind": "video",
+          "src": "media/comparisons/preview-057.mp4",
+          "poster": "media/comparisons/preview-056.jpg",
+          "width": 640,
+          "height": 360,
+          "durationSeconds": 6.0
+        },
+        {
+          "name": "Video 2",
+          "alt": "Video 2",
+          "kind": "video",
+          "src": "media/comparisons/preview-053.mp4",
+          "poster": "media/comparisons/preview-052.jpg",
+          "width": 640,
+          "height": 360,
+          "durationSeconds": 2.0
+        },
+        {
+          "name": "Video 3",
+          "alt": "Video 3",
+          "kind": "video",
+          "src": "media/comparisons/preview-055.mp4",
+          "poster": "media/comparisons/preview-054.jpg",
+          "width": 640,
+          "height": 360,
+          "durationSeconds": 4.0
+        }
+      ]
+    }
+  },
+  {
+    "id": "example-09",
+    "type": "video-presets",
+    "name": "Commercial Property Tour",
+    "sampleName": "Cedar Commons",
+    "comparison": true,
+    "description": "",
+    "inputs": [
+      {
+        "name": "Photo 1"
+      },
+      {
+        "name": "Photo 2"
+      },
+      {
+        "name": "Photo 3"
+      },
+      {
+        "name": "Photo 4"
+      },
+      {
+        "name": "Photo 5"
+      },
+      {
+        "name": "Photo 6"
+      }
+    ],
+    "examples": [],
+    "sampleShares": [],
+    "creator": {
+      "id": "example-09-result",
+      "toolId": "example-09",
+      "shootId": null,
+      "inputs": [
+        {
+          "name": "Photo 1",
+          "alt": "Photo 1",
+          "kind": "photo",
+          "src": "media/comparisons/preview-020.jpg"
+        },
+        {
+          "name": "Photo 2",
+          "alt": "Photo 2",
+          "kind": "photo",
+          "src": "media/comparisons/preview-021.jpg"
+        },
+        {
+          "name": "Photo 3",
+          "alt": "Photo 3",
+          "kind": "photo",
+          "src": "media/comparisons/preview-022.jpg"
+        },
+        {
+          "name": "Photo 4",
+          "alt": "Photo 4",
+          "kind": "photo",
+          "src": "media/comparisons/preview-023.jpg"
+        },
+        {
+          "name": "Photo 5",
+          "alt": "Photo 5",
+          "kind": "photo",
+          "src": "media/comparisons/preview-024.jpg"
+        },
+        {
+          "name": "Photo 6",
+          "alt": "Photo 6",
+          "kind": "photo",
+          "src": "media/comparisons/preview-025.jpg"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Video 1",
+          "alt": "Video 1",
+          "kind": "video",
+          "src": "media/comparisons/preview-014.mp4",
+          "poster": "media/comparisons/preview-013.jpg",
+          "width": 1920,
+          "height": 1080,
+          "durationSeconds": 53.4
+        },
+        {
+          "name": "Video 2",
+          "alt": "Video 2",
+          "kind": "video",
+          "src": "media/comparisons/preview-017.mp4",
+          "poster": "media/comparisons/preview-016.jpg",
+          "width": 1920,
+          "height": 1080,
+          "durationSeconds": 53.366667
+        },
+        {
+          "name": "Photo",
+          "alt": "Photo",
+          "kind": "photo",
+          "src": "media/comparisons/preview-015.png"
+        }
+      ]
+    },
+    "style": "Property tour",
+    "demoProperty": true
+  },
+  {
+    "id": "example-10",
+    "type": "video-presets",
+    "name": "Commercial Property Highlights",
+    "sampleName": "Cedar Commons",
+    "comparison": true,
+    "description": "",
+    "inputs": [
+      {
+        "name": "Photo 1"
+      },
+      {
+        "name": "Photo 2"
+      },
+      {
+        "name": "Photo 3"
+      },
+      {
+        "name": "Photo 4"
+      },
+      {
+        "name": "Photo 5"
+      },
+      {
+        "name": "Photo 6"
+      }
+    ],
+    "examples": [],
+    "sampleShares": [],
+    "creator": {
+      "id": "example-10-result",
+      "toolId": "example-10",
+      "shootId": null,
+      "inputs": [
+        {
+          "name": "Photo 1",
+          "alt": "Photo 1",
+          "kind": "photo",
+          "src": "media/comparisons/preview-020.jpg"
+        },
+        {
+          "name": "Photo 2",
+          "alt": "Photo 2",
+          "kind": "photo",
+          "src": "media/comparisons/preview-021.jpg"
+        },
+        {
+          "name": "Photo 3",
+          "alt": "Photo 3",
+          "kind": "photo",
+          "src": "media/comparisons/preview-022.jpg"
+        },
+        {
+          "name": "Photo 4",
+          "alt": "Photo 4",
+          "kind": "photo",
+          "src": "media/comparisons/preview-023.jpg"
+        },
+        {
+          "name": "Photo 5",
+          "alt": "Photo 5",
+          "kind": "photo",
+          "src": "media/comparisons/preview-024.jpg"
+        },
+        {
+          "name": "Photo 6",
+          "alt": "Photo 6",
+          "kind": "photo",
+          "src": "media/comparisons/preview-025.jpg"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Video 1",
+          "alt": "Video 1",
+          "kind": "video",
+          "src": "media/comparisons/preview-009.mp4",
+          "poster": "media/comparisons/preview-008.jpg",
+          "width": 1914,
+          "height": 1076,
+          "durationSeconds": 65.279184
+        },
+        {
+          "name": "Video 2",
+          "alt": "Video 2",
+          "kind": "video",
+          "src": "media/comparisons/preview-012.mp4",
+          "poster": "media/comparisons/preview-011.jpg",
+          "width": 1914,
+          "height": 1076,
+          "durationSeconds": 53.366667
+        },
+        {
+          "name": "Photo",
+          "alt": "Photo",
+          "kind": "photo",
+          "src": "media/comparisons/preview-010.png"
+        }
+      ]
+    },
+    "style": "Highlights",
+    "demoProperty": true
+  },
+  {
+    "id": "example-11",
+    "type": "video-presets",
+    "name": "Commercial Property Overview",
+    "sampleName": "Cedar Commons",
+    "comparison": true,
+    "description": "",
+    "inputs": [
+      {
+        "name": "Photo 1"
+      },
+      {
+        "name": "Photo 2"
+      },
+      {
+        "name": "Photo 3"
+      },
+      {
+        "name": "Photo 4"
+      },
+      {
+        "name": "Photo 5"
+      },
+      {
+        "name": "Photo 6"
+      }
+    ],
+    "examples": [],
+    "sampleShares": [],
+    "creator": {
+      "id": "example-11-result",
+      "toolId": "example-11",
+      "shootId": null,
+      "inputs": [
+        {
+          "name": "Photo 1",
+          "alt": "Photo 1",
+          "kind": "photo",
+          "src": "media/comparisons/preview-020.jpg"
+        },
+        {
+          "name": "Photo 2",
+          "alt": "Photo 2",
+          "kind": "photo",
+          "src": "media/comparisons/preview-021.jpg"
+        },
+        {
+          "name": "Photo 3",
+          "alt": "Photo 3",
+          "kind": "photo",
+          "src": "media/comparisons/preview-022.jpg"
+        },
+        {
+          "name": "Photo 4",
+          "alt": "Photo 4",
+          "kind": "photo",
+          "src": "media/comparisons/preview-023.jpg"
+        },
+        {
+          "name": "Photo 5",
+          "alt": "Photo 5",
+          "kind": "photo",
+          "src": "media/comparisons/preview-024.jpg"
+        },
+        {
+          "name": "Photo 6",
+          "alt": "Photo 6",
+          "kind": "photo",
+          "src": "media/comparisons/preview-025.jpg"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Video 1",
+          "alt": "Video 1",
+          "kind": "video",
+          "src": "media/comparisons/preview-004.mp4",
+          "poster": "media/comparisons/preview-003.jpg",
+          "width": 1914,
+          "height": 1076,
+          "durationSeconds": 63.920816
+        },
+        {
+          "name": "Video 2",
+          "alt": "Video 2",
+          "kind": "video",
+          "src": "media/comparisons/preview-007.mp4",
+          "poster": "media/comparisons/preview-006.jpg",
+          "width": 1914,
+          "height": 1076,
+          "durationSeconds": 53.366667
+        },
+        {
+          "name": "Photo",
+          "alt": "Photo",
+          "kind": "photo",
+          "src": "media/comparisons/preview-005.png"
+        }
+      ]
+    },
+    "style": "Overview",
+    "demoProperty": true
+  },
+  {
+    "id": "example-12",
+    "type": "photo-presets",
+    "name": "Source Detail Generator",
+    "sampleName": "Willow House",
+    "comparison": true,
+    "description": "",
+    "inputs": [
+      {
+        "name": "Photo"
+      }
+    ],
+    "examples": [],
+    "sampleShares": [],
+    "creator": {
+      "id": "example-12-result",
+      "toolId": "example-12",
+      "shootId": null,
+      "inputs": [
+        {
+          "name": "Photo",
+          "alt": "Photo",
+          "kind": "photo",
+          "src": "media/m01-013.jpg"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Photo",
+          "alt": "Photo",
+          "kind": "photo",
+          "src": "media/comparisons/preview-064.png",
+          "width": 5440,
+          "height": 3060
+        }
+      ]
+    },
+    "style": "Detail"
+  }
+]

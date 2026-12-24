@@ -1,0 +1,35 @@
+<svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="24"
+  viewBox="0 0 26 24"
+  fill="none"
+>
+  <g clip-path="url(#clip)">
+    <path
+      d="M7.53166 -9.77516e-05L0.00201416 4.91622L5.20833 9.08546L12.8005 4.39729L7.53166 -9.77516e-05ZM0.00201416 13.255L7.53166 18.1713L12.8005 13.7734L5.20833 9.08549L0.00201416 13.255ZM12.8005 13.7734L18.0694 18.1713L25.599 13.255L20.3927 9.08546L12.8005 13.7734Z"
+      fill="#30D4F1"
+    />
+    <path
+      d="M25.5982 4.91631L18.0685 0L12.7997 4.39742L20.3919 9.08559L25.5982 4.91631ZM12.8151 14.7197L7.5308 19.1047L5.26953 17.6282V19.2833L12.8151 23.808L20.3607 19.2833V17.6282L18.0995 19.1047L12.8151 14.7197Z"
+      fill="url(#p0)"
+    />
+  </g>
+  <defs>
+    <linearGradient
+      id="p0"
+      x1="13.2988"
+      y1="23.9041"
+      x2="3.41796"
+      y2="10.524"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#30D4F1" />
+      <stop offset="1" stop-color="#30D4F1" stop-opacity="0.1" />
+    </linearGradient>
+    <clipPath id="clip">
+      <rect width="25.6" height="23.808" fill="white" />
+    </clipPath>
+  </defs>
+</svg>

@@ -1,0 +1,25 @@
+[aria-disabled="true"] {
+  cursor: not-allowed;
+}
+
+[aria-disabled="true"]:focus-visible {
+  outline: 2px solid var(--mint, #30d4f1);
+  outline-offset: 2px;
+}
+
+#demo-hint {
+  position: fixed;
+  z-index: 10000;
+  pointer-events: none;
+  width: max-content;
+  max-width: calc(100vw - 24px);
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid #ffffff26;
+  box-shadow: 0 6px 22px #0008;
+  background: #1c1e20fa;
+  color: white;
+  font: 500 13px/18px Geist, "Helvetica Neue", Arial, sans-serif;
+  letter-spacing: -0.01em;
+  text-align: center;
+}

@@ -1,0 +1,102 @@
+/* Styles for the AI Elements ports (src/shared/design/ai). ds- classes, tokens only.
+   Ported from Vercel AI Elements, Apache License 2.0, see ./LICENSE. */
+
+.ds-sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* ---------- Prompt input ---------- */
+.ds-prompt { display: flex; flex-direction: column; width: 100%; border-radius: var(--radius-20, 20px); color: var(--text); font-family: var(--font-helvetica-neue, Geist, sans-serif); transition: border-color var(--ds-dur-micro) ease; }
+.ds-prompt.ds-glass { border-color: var(--line-strong); } /* an input: strong line at rest */
+.ds-prompt:focus-within { border-color: var(--accent); }
+.ds-prompt__body { padding: 14px 16px 6px; }
+.ds-prompt__text .ds-mention__input { min-height: 48px; max-height: 192px; overflow-y: auto; }
+.ds-prompt__header { order: -1; }
+.ds-prompt__footer { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 10px 10px; }
+.ds-prompt__tools { display: flex; align-items: center; gap: 4px; }
+.ds-prompt__btn { display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 9999px; background: transparent; color: var(--text-2); cursor: pointer; transition: color var(--ds-dur-micro) ease, background-color var(--ds-dur-micro) ease; }
+.ds-prompt__btn:hover { color: var(--text); background: var(--white-8); }
+.ds-prompt__btn:focus-visible, .ds-prompt__submit:focus-visible, .ds-attach__main:focus-visible, .ds-attach__remove:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.ds-prompt__submit { display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 9999px; background: var(--accent); color: #000; cursor: pointer; box-shadow: none; transition: transform var(--ds-dur-micro) ease, opacity var(--ds-dur-micro) ease; }
+.ds-prompt__submit:hover { background: var(--accent-hi); }
+.ds-prompt__submit:active { transform: scale(0.95); }
+.ds-prompt__submit:disabled { opacity: 0.4; box-shadow: none; pointer-events: none; }
+.ds-prompt__submit .ds-loader { color: #000; }
+
+.ds-attach__row { display: flex; flex-wrap: wrap; gap: 8px; padding: 12px 12px 0; }
+.ds-attach { display: inline-flex; align-items: center; height: 32px; border-radius: 9999px; border: 1px solid var(--line); background: var(--white-4); max-width: 100%; }
+.ds-attach__main { display: inline-flex; align-items: center; gap: 6px; min-width: 0; height: 100%; padding: 0 4px 0 4px; border: 0; background: transparent; color: var(--text); font: 500 14px/1 var(--font-helvetica-neue, Geist, sans-serif); cursor: pointer; border-radius: 9999px 0 0 9999px; }
+.ds-attach__main img { width: 24px; height: 24px; border-radius: 9999px; object-fit: cover; }
+.ds-attach__main svg { margin-left: 6px; }
+.ds-attach__label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 180px; }
+.ds-attach__remove { display: grid; place-items: center; width: 28px; height: 28px; margin-right: 2px; border: 0; border-radius: 9999px; background: transparent; color: var(--text-2); cursor: pointer; }
+.ds-attach__remove:hover { color: var(--text); background: var(--white-8); }
+
+/* ---------- Task ---------- */
+.ds-task { color: var(--text); font-family: var(--font-helvetica-neue, Geist, sans-serif); }
+.ds-task__trigger { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 44px; padding: 0; border: 0; background: transparent; color: var(--text-2); font: 500 14px/1.3 var(--font-helvetica-neue, Geist, sans-serif); text-align: left; cursor: pointer; transition: color var(--ds-dur-micro) ease; }
+.ds-task__trigger:hover { color: var(--text); }
+.ds-task__trigger:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+.ds-task__meta { margin-left: auto; margin-right: 4px; font-size: 13px; color: var(--accent); }
+.ds-task__chev { transition: transform 250ms var(--ease-pop, ease); }
+.ds-task__trigger[data-state="open"] .ds-task__chev { transform: rotate(180deg); }
+.ds-task__content { overflow: hidden; }
+.ds-task__content[data-state="open"] { animation: ds-collapse-down 250ms var(--ease-pop, ease); }
+.ds-task__content[data-state="closed"] { animation: ds-collapse-up 200ms ease-in; }
+.ds-task__list { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; padding-left: 14px; border-left: 2px solid var(--line); }
+.ds-task__item { display: flex; align-items: flex-start; gap: 10px; min-height: 24px; font-size: 14px; line-height: 1.4; color: var(--text-2); transition: color var(--ds-dur-micro) ease; }
+.ds-task__item[data-status="active"] { color: var(--text); }
+.ds-task__item[data-status="done"] { color: var(--text-2); }
+.ds-task__text { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.ds-task__mark { margin-top: 3px; display: grid; place-items: center; width: 18px; height: 18px; flex: none; }
+.ds-task__dot { width: 8px; height: 8px; border-radius: 9999px; border: 1.5px solid var(--line-strong); }
+.ds-task__done { display: grid; place-items: center; width: 18px; height: 18px; border-radius: 9999px; background: var(--accent); color: #000; }
+.ds-task__file { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 9999px; border: 1px solid var(--line); background: var(--white-4); color: var(--text); font-size: 13px; }
+
+/* ---------- Reasoning ---------- */
+.ds-reason { color: var(--text); font-family: var(--font-helvetica-neue, Geist, sans-serif); }
+.ds-reason__trigger { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0; border: 0; background: transparent; color: var(--text-2); font: 500 14px/1.3 var(--font-helvetica-neue, Geist, sans-serif); cursor: pointer; transition: color var(--ds-dur-micro) ease; }
+.ds-reason__trigger:hover { color: var(--text); }
+.ds-reason__trigger:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+.ds-reason__chev { transition: transform 250ms var(--ease-pop, ease); }
+.ds-reason__chev[data-open="true"] { transform: rotate(180deg); }
+.ds-reason__content { overflow: hidden; }
+.ds-reason__content[data-state="open"] { animation: ds-collapse-down 250ms var(--ease-pop, ease); }
+.ds-reason__content[data-state="closed"] { animation: ds-collapse-up 200ms ease-in; }
+.ds-reason__content p { margin: 8px 0 0; padding-left: 12px; border-left: 2px solid var(--mint-50); font-size: 14px; line-height: 1.5; color: var(--text-2); max-width: 60ch; }
+
+/* ---------- Suggestion ---------- */
+.ds-suggest__scroll { width: 100%; overflow-x: auto; scrollbar-width: none; }
+.ds-suggest__scroll::-webkit-scrollbar { display: none; }
+.ds-suggest__row { display: flex; flex-wrap: nowrap; align-items: center; gap: 8px; width: max-content; padding: 2px 0; }
+.ds-suggest { display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 16px; border-radius: 9999px; border: 1px solid var(--line); background: var(--white-4); color: var(--text-2); font: 500 14px/1 var(--font-helvetica-neue, Geist, sans-serif); letter-spacing: var(--tracking-1, -0.01em); white-space: nowrap; text-decoration: none; cursor: pointer; transition: background-color var(--ds-dur-micro) ease, color var(--ds-dur-micro) ease, border-color var(--ds-dur-micro) ease, transform var(--ds-dur-micro) ease; }
+.ds-suggest:hover { color: var(--text); background: var(--white-8); }
+.ds-suggest:active { transform: scale(0.97); }
+.ds-suggest:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.ds-suggest[data-kind="tool"] { color: var(--accent); background: var(--accent-tint); border-color: var(--mint-50); }
+.ds-suggest[data-kind="tool"]:hover { background: var(--mint-20); }
+
+/* ---------- Image ---------- */
+.ds-ai-image { position: relative; width: 100%; border-radius: 20px; overflow: hidden; background: #000; }
+.ds-ai-image img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.ds-ai-image__ba { position: absolute !important; inset: 0; width: 100%; height: 100%; }
+
+/* ---------- Actions ---------- */
+.ds-actions { display: flex; align-items: center; gap: 4px; }
+.ds-action { display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 9999px; background: transparent; color: var(--text-2); cursor: pointer; transition: color var(--ds-dur-micro) ease, background-color var(--ds-dur-micro) ease, transform var(--ds-dur-micro) ease; }
+.ds-action:hover { color: var(--text); background: var(--white-8); }
+.ds-action:active { transform: scale(0.95); }
+.ds-action:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.ds-result-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+
+/* ---------- Ask ISO Room demo ---------- */
+.ds-ask { display: flex; flex-direction: column; gap: 16px; max-width: 720px; }
+.ds-ask__reply { display: flex; flex-direction: column; gap: 12px; }
+.ds-ask__label { margin: 0; font-size: 13px; font-weight: 500; color: var(--text-2); }
+
+@keyframes ds-collapse-down { from { height: 0; opacity: 0; } to { height: var(--radix-collapsible-content-height); opacity: 1; } }
+@keyframes ds-collapse-up { from { height: var(--radix-collapsible-content-height); opacity: 1; } to { height: 0; opacity: 0; } }
+
+@media (hover: none) { .ds-attach__remove { width: 32px; height: 32px; } }
+@media (prefers-reduced-motion: reduce) {
+  .ds-task__content[data-state], .ds-reason__content[data-state] { animation: none !important; }
+  .ds-task__chev, .ds-reason__chev, .ds-prompt__submit, .ds-suggest, .ds-action, .ds-task__item { transition-duration: 0.01ms !important; }
+}

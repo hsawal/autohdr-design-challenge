@@ -1,0 +1,450 @@
+[
+  {
+    "id": "afternoon-rain",
+    "name": "Afternoon Rain",
+    "type": "video-templates",
+    "description": "A property tour made from still photos, with slow movement and a soft afternoon palette.",
+    "inputs": [
+      {
+        "name": "Listing photos",
+        "description": "Choose a mix of interior and exterior photos."
+      }
+    ],
+    "creator": {
+      "id": "creator-afternoon-rain",
+      "shootId": null,
+      "toolId": "afternoon-rain",
+      "output": {
+        "src": "./src/feed/media/film-afternoon-rain.mp4",
+        "poster": "./src/feed/media/film-afternoon-rain.webp",
+        "alt": "Afternoon Rain",
+        "durationSeconds": 47.333333,
+        "timeline": [
+          {
+            "inputIndex": 0,
+            "startSeconds": 0,
+            "endSeconds": 0.866666667
+          },
+          {
+            "inputIndex": 1,
+            "startSeconds": 0.866666667,
+            "endSeconds": 1.966666667
+          },
+          {
+            "inputIndex": 2,
+            "startSeconds": 1.966666667,
+            "endSeconds": 3.8
+          },
+          {
+            "inputIndex": 3,
+            "startSeconds": 3.8,
+            "endSeconds": 6
+          },
+          {
+            "inputIndex": 4,
+            "startSeconds": 6,
+            "endSeconds": 7.466666667
+          },
+          {
+            "inputIndex": 5,
+            "startSeconds": 7.466666667,
+            "endSeconds": 9.633333333
+          },
+          {
+            "inputIndex": 6,
+            "startSeconds": 9.633333333,
+            "endSeconds": 11.833333333
+          },
+          {
+            "inputIndex": 7,
+            "startSeconds": 11.833333333,
+            "endSeconds": 14.433333333
+          },
+          {
+            "inputIndex": 8,
+            "startSeconds": 14.433333333,
+            "endSeconds": 17.666666667
+          },
+          {
+            "inputIndex": 9,
+            "startSeconds": 17.666666667,
+            "endSeconds": 19.866666667
+          },
+          {
+            "inputIndex": 10,
+            "startSeconds": 19.866666667,
+            "endSeconds": 21.833333333
+          },
+          {
+            "inputIndex": 11,
+            "startSeconds": 21.833333333,
+            "endSeconds": 23.533333333
+          },
+          {
+            "inputIndex": 12,
+            "startSeconds": 23.533333333,
+            "endSeconds": 25.366666667
+          },
+          {
+            "inputIndex": 13,
+            "startSeconds": 25.366666667,
+            "endSeconds": 26.066666667
+          },
+          {
+            "inputIndex": 14,
+            "startSeconds": 26.066666667,
+            "endSeconds": 28.633333333
+          },
+          {
+            "inputIndex": 15,
+            "startSeconds": 28.633333333,
+            "endSeconds": 31.866666667
+          },
+          {
+            "inputIndex": 16,
+            "startSeconds": 31.866666667,
+            "endSeconds": 34.033333333
+          },
+          {
+            "inputIndex": 17,
+            "startSeconds": 34.033333333,
+            "endSeconds": 35.133333333
+          },
+          {
+            "inputIndex": 18,
+            "startSeconds": 35.133333333,
+            "endSeconds": 35.866666667
+          },
+          {
+            "inputIndex": 19,
+            "startSeconds": 35.866666667,
+            "endSeconds": 37.266666667
+          },
+          {
+            "inputIndex": 20,
+            "startSeconds": 37.266666667,
+            "endSeconds": 39.366666667
+          },
+          {
+            "inputIndex": 21,
+            "startSeconds": 39.366666667,
+            "endSeconds": 40.966666667
+          },
+          {
+            "inputIndex": 22,
+            "startSeconds": 40.966666667,
+            "endSeconds": 42.8
+          },
+          {
+            "inputIndex": 0,
+            "startSeconds": 42.8,
+            "endSeconds": 43.866666667
+          },
+          {
+            "inputIndex": 23,
+            "startSeconds": 43.866666667,
+            "endSeconds": 47.333333
+          }
+        ],
+        "timingSource": "reference"
+      },
+      "inputs": [
+        {
+          "src": "./src/feed/media/input-1287.webp",
+          "alt": "Property photo 1",
+          "timeRanges": [
+            {
+              "startSeconds": 0,
+              "endSeconds": 0.866666667
+            },
+            {
+              "startSeconds": 42.8,
+              "endSeconds": 43.866666667
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1275.webp",
+          "alt": "Property photo 2",
+          "timeRanges": [
+            {
+              "startSeconds": 0.866666667,
+              "endSeconds": 1.966666667
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1286.webp",
+          "alt": "Property photo 3",
+          "timeRanges": [
+            {
+              "startSeconds": 1.966666667,
+              "endSeconds": 3.8
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1289.webp",
+          "alt": "Property photo 4",
+          "timeRanges": [
+            {
+              "startSeconds": 3.8,
+              "endSeconds": 6
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1276.webp",
+          "alt": "Property photo 5",
+          "timeRanges": [
+            {
+              "startSeconds": 6,
+              "endSeconds": 7.466666667
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1288.webp",
+          "alt": "Property photo 6",
+          "timeRanges": [
+            {
+              "startSeconds": 7.466666667,
+              "endSeconds": 9.633333333
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1291.webp",
+          "alt": "Property photo 7",
+          "timeRanges": [
+            {
+              "startSeconds": 9.633333333,
+              "endSeconds": 11.833333333
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1279.webp",
+          "alt": "Property photo 8",
+          "timeRanges": [
+            {
+              "startSeconds": 11.833333333,
+              "endSeconds": 14.433333333
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1273.webp",
+          "alt": "Property photo 9",
+          "timeRanges": [
+            {
+              "startSeconds": 14.433333333,
+              "endSeconds": 17.666666667
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1290.webp",
+          "alt": "Property photo 10",
+          "timeRanges": [
+            {
+              "startSeconds": 17.666666667,
+              "endSeconds": 19.866666667
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1271.webp",
+          "alt": "Property photo 11",
+          "timeRanges": [
+            {
+              "startSeconds": 19.866666667,
+              "endSeconds": 21.833333333
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1278.webp",
+          "alt": "Property photo 12",
+          "timeRanges": [
+            {
+              "startSeconds": 21.833333333,
+              "endSeconds": 23.533333333
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1277.webp",
+          "alt": "Property photo 13",
+          "timeRanges": [
+            {
+              "startSeconds": 23.533333333,
+              "endSeconds": 25.366666667
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1269.webp",
+          "alt": "Property photo 14",
+          "timeRanges": [
+            {
+              "startSeconds": 25.366666667,
+              "endSeconds": 26.066666667
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1270.webp",
+          "alt": "Property photo 15",
+          "timeRanges": [
+            {
+              "startSeconds": 26.066666667,
+              "endSeconds": 28.633333333
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1272.webp",
+          "alt": "Property photo 16",
+          "timeRanges": [
+            {
+              "startSeconds": 28.633333333,
+              "endSeconds": 31.866666667
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1274.webp",
+          "alt": "Property photo 17",
+          "timeRanges": [
+            {
+              "startSeconds": 31.866666667,
+              "endSeconds": 34.033333333
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1282.webp",
+          "alt": "Property photo 18",
+          "timeRanges": [
+            {
+              "startSeconds": 34.033333333,
+              "endSeconds": 35.133333333
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1281.webp",
+          "alt": "Property photo 19",
+          "timeRanges": [
+            {
+              "startSeconds": 35.133333333,
+              "endSeconds": 35.866666667
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1283.webp",
+          "alt": "Property photo 20",
+          "timeRanges": [
+            {
+              "startSeconds": 35.866666667,
+              "endSeconds": 37.266666667
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1284.webp",
+          "alt": "Property photo 21",
+          "timeRanges": [
+            {
+              "startSeconds": 37.266666667,
+              "endSeconds": 39.366666667
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1280.webp",
+          "alt": "Property photo 22",
+          "timeRanges": [
+            {
+              "startSeconds": 39.366666667,
+              "endSeconds": 40.966666667
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1285.webp",
+          "alt": "Property photo 23",
+          "timeRanges": [
+            {
+              "startSeconds": 40.966666667,
+              "endSeconds": 42.8
+            }
+          ]
+        },
+        {
+          "src": "./src/feed/media/input-1292.webp",
+          "alt": "Property photo 24",
+          "timeRanges": [
+            {
+              "startSeconds": 43.866666667,
+              "endSeconds": 47.333333
+            }
+          ]
+        }
+      ]
+    },
+    "featuredLabel": "Featured Example",
+    "examples": [],
+    "sampleShares": []
+  },
+  {
+    "id": "snow-to-summer-orbit",
+    "name": "Snow to Summer Orbit",
+    "type": "video-presets",
+    "description": "Turn a snowy exterior into a summer scene as the camera circles the home.",
+    "inputs": [
+      {
+        "name": "Original video",
+        "description": "Use a short exterior orbit filmed in winter."
+      }
+    ],
+    "creator": {
+      "id": "creator-snow-to-summer-orbit",
+      "shootId": null,
+      "toolId": "snow-to-summer-orbit",
+      "output": {
+        "src": "./src/feed/media/snow-to-summer.mp4",
+        "poster": "./src/feed/media/snow-to-summer-poster.webp",
+        "alt": "Snow to Summer Orbit",
+        "durationSeconds": 2.75275,
+        "timeline": [
+          {
+            "inputIndex": 0,
+            "startSeconds": 0,
+            "endSeconds": 2.75275
+          }
+        ],
+        "timingSource": "reference"
+      },
+      "inputs": [
+        {
+          "src": "./src/feed/media/snow-to-summer-input.mp4",
+          "alt": "Original video",
+          "kind": "video",
+          "poster": "./src/feed/media/snow-to-summer-input-poster.webp",
+          "timeRanges": [
+            {
+              "startSeconds": 0,
+              "endSeconds": 2.75275
+            }
+          ]
+        }
+      ]
+    },
+    "featuredLabel": "Featured Example",
+    "examples": [],
+    "sampleShares": []
+  }
+]

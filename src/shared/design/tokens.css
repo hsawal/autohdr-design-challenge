@@ -1,0 +1,125 @@
+/* Design tokens. Semantic layer over the brand tokens compiled into editor-base.css
+   (--color-*, --radius-*, --tracking-*, --ease-*, --glass-shadow-*). Nothing here
+   restyles an existing element. Components read these through var(). */
+:root {
+  /* Semantic color (brand guidelines section 2) */
+  --surface-1: rgb(255 255 255 / 4%); /* DESIGN.md: page chrome, nav, side panel */
+  --surface-2: rgb(255 255 255 / 7%); /* DESIGN.md: cards, stat cards, inputs */
+  --surface-3: rgb(255 255 255 / 11%); /* DESIGN.md: popovers, sheets, menus */
+  --mint-60: rgb(48 212 241 / 60%); /* DESIGN.md: focus ring */
+  --text-muted: var(--text-3); /* meta and quiet icons, such as the Ask field Sparkles */
+  --bg: var(--color-black, #000);
+  --bg-raised: var(--color-black-alt, #0a0a0a);
+  --surface: #1a1a1a;
+  --surface-tint: var(--color-teal, #1a2f33);
+  --text: var(--color-white, #fff);
+  --text-2: rgb(255 255 255 / 66%);
+  --text-3: var(--color-grey, #909090);
+  --line: rgb(255 255 255 / 9%); /* DESIGN.md: hairlines and dividers */
+  --line-strong: rgb(255 255 255 / 16%); /* DESIGN.md: input borders, hover borders */
+  --accent: var(--color-mint, #30d4f1);
+  --accent-hi: var(--color-blue, #96effe);
+  --accent-tint: rgb(48 212 241 / 12%);
+  --danger: var(--color-red, #f13030);
+  --success: var(--color-mint, #30d4f1); /* success is mint, no green */
+
+  /* Alpha helpers. Use these instead of new greys. */
+  --white-4: rgb(255 255 255 / 4%);
+  --white-8: rgb(255 255 255 / 8%);
+  --white-40: rgb(255 255 255 / 40%);
+  --mint-8: rgb(48 212 241 / 8%);
+  --mint-20: rgb(48 212 241 / 20%);
+  --mint-50: rgb(48 212 241 / 50%);
+  --scrim: linear-gradient(to top, rgb(0 0 0 / 70%), rgb(0 0 0 / 40%) 55%, transparent);
+
+  /* Gradient for ranked and active borders, mint to light blue */
+  --accent-gradient: linear-gradient(var(--angle, 45deg), var(--color-mint, #30d4f1), var(--color-blue, #96effe));
+
+  /* Mono numerals: ranks, ratings, votes, timecodes, slot numbers, credit costs */
+  /* Geist Mono, bundled in assets/fonts (OFL). Overrides the Tailwind default in editor-base.css. */
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-numeric: var(--font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
+  /* Editorial serif: Instrument Serif, bundled in assets/fonts (OFL). Titles only. */
+  --font-serif: "Instrument Serif", ui-serif, Georgia, serif;
+
+  /* Glass: anything floating over photography */
+  --glass-bg: rgb(10 10 10 / 72%);
+  --glass-filter: blur(24px) saturate(1.4);
+  --glass-border: 1px solid var(--line);
+
+  /* Mint glow: primary action and chosen state only. No drop shadows on dark. */
+  --glow-mint: 0 0 24px rgb(48 212 241 / 35%);
+  --glow-mint-strong: 0 0 32px rgb(48 212 241 / 50%);
+
+  /* Controls */
+  --control-h: 44px;
+  --control-h-chip: 32px;
+  --ds-dur-micro: 150ms;
+  --ds-dur-ui: 300ms;
+  --ds-dur-reveal: 800ms;
+
+  /* Face-safe zone: top-right region on vertical screens. Keep controls and
+     focal points out of it. Debug outline: add ?facesafe=1 to the URL. */
+  --face-safe-w: 34vw;
+  --face-safe-h: 26svh;
+
+  /* Thumb zone: Upload, Generate and Recreate live in the bottom 30% on mobile. */
+  --thumb-zone-h: 30svh;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-top: env(safe-area-inset-top, 0px);
+  --action-bar-bottom: var(--mobile-nav-height, 0px);
+}
+
+@media (max-width: 767px) {
+  :root { --control-h: 48px; }
+}
+
+/* Utilities that need no component. Prefixed to avoid clashing with compiled Tailwind. */
+.ds-mono {
+  font-family: var(--font-numeric);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+}
+
+.ds-glass {
+  background: var(--glass-bg);
+  -webkit-backdrop-filter: var(--glass-filter);
+  backdrop-filter: var(--glass-filter);
+  border: var(--glass-border);
+  box-shadow: var(--glass-shadow-7, inset 6px 6px 6px -5px #00000059, inset -6px -6px 6px -5px #ffffff14);
+}
+
+
+/* Thumb zone helpers */
+.ds-thumb-zone { min-height: var(--thumb-zone-h); display: flex; flex-direction: column; justify-content: flex-end; }
+.ds-thumb-bar {
+  position: sticky;
+  bottom: calc(var(--action-bar-bottom) + var(--safe-bottom));
+  z-index: 30;
+  padding: 12px 16px;
+}
+@media (min-width: 768px) {
+  .ds-thumb-bar { bottom: 0; }
+}
+
+/* Face-safe debug overlay (see faceSafe.js). Vertical screens only. */
+.ds-facesafe-debug {
+  display: none;
+  position: fixed;
+  top: var(--safe-top);
+  right: 0;
+  width: var(--face-safe-w);
+  height: var(--face-safe-h);
+  z-index: 2147483000;
+  pointer-events: none;
+  box-sizing: border-box;
+  border: 1.5px dashed var(--accent);
+  background: var(--mint-8);
+  color: var(--accent);
+  font: 500 12px/1 var(--font-numeric);
+  padding: 6px;
+  text-align: right;
+}
+@media (orientation: portrait) {
+  .ds-facesafe-debug { display: block; }
+}

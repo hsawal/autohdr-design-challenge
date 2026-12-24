@@ -1,0 +1,23 @@
+# Dependencies (reinstall with npm ci)
+node_modules/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Logs and local output
+*.log
+npm-debug.log*
+/tmp/
+/shots/
+/screenshots/
+/audit/
+/.cache/
+build.log
+
+# Local environment files
+.env
+.env.*

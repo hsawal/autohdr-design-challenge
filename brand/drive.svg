@@ -1,0 +1,61 @@
+<svg
+  aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="23"
+  viewBox="0 0 26 23"
+  fill="none"
+>
+  <g clip-path="url(#clip)">
+    <path
+      d="M4.26758 22.1778L8.53392 14.7861H25.6007L21.3339 22.1778H4.26758Z"
+      fill="url(#p0)"
+    />
+    <path
+      d="M17.0669 14.7853H25.5999L17.0669 0.00195312H8.5332L17.0669 14.7853Z"
+      fill="url(#p1)"
+    />
+    <path
+      d="M0 14.7853L4.26693 22.1769L12.8 7.39362L8.53327 0.00195312L0 14.7853Z"
+      fill="url(#p2)"
+    />
+  </g>
+  <defs>
+    <linearGradient
+      id="p0"
+      x1="25.3008"
+      y1="14.5902"
+      x2="24.6432"
+      y2="23.547"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#30D4F1" stop-opacity="0.1" />
+      <stop offset="1" stop-color="#30D4F1" />
+    </linearGradient>
+    <linearGradient
+      id="p1"
+      x1="21.3008"
+      y1="15.0894"
+      x2="6.50679"
+      y2="10.3314"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#30D4F1" />
+      <stop offset="1" stop-color="#30D4F1" stop-opacity="0.1" />
+    </linearGradient>
+    <linearGradient
+      id="p2"
+      x1="10.8008"
+      y1="4.08936"
+      x2="1.80078"
+      y2="17.5894"
+      gradientUnits="userSpaceOnUse"
+    >
+      <stop stop-color="#30D4F1" />
+      <stop offset="1" stop-color="#30D4F1" stop-opacity="0.1" />
+    </linearGradient>
+    <clipPath id="clip">
+      <rect width="25.6" height="22.1798" fill="white" />
+    </clipPath>
+  </defs>
+</svg>

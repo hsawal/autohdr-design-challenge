@@ -1,0 +1,1232 @@
+[
+  {
+    "id": "sample-complete",
+    "shootId": "sample-complete",
+    "title": "The complete collection",
+    "address": "840 Cedar Lane",
+    "creatorName": "Alex Morgan",
+    "avatar": "./src/feed/media/avatar-1215.webp",
+    "publishedAt": 1796576400000,
+    "likes": 128,
+    "rating": 4.8,
+    "ratingCount": 32,
+    "media": [
+      {
+        "id": "photo-001",
+        "src": "./src/feed/media/photo-001result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-001-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-true",
+        "assetName": "True",
+        "href": "./index.html#/photo-models/model-true"
+      },
+      {
+        "id": "photo-002",
+        "src": "./src/feed/media/photo-002result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-002-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-true",
+        "assetName": "True",
+        "href": "./index.html#/photo-models/model-true"
+      },
+      {
+        "id": "photo-003",
+        "src": "./src/feed/media/photo-003result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-003-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-true",
+        "assetName": "True",
+        "href": "./index.html#/photo-models/model-true"
+      },
+      {
+        "id": "photo-004",
+        "src": "./src/feed/media/photo-004result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-004-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-true",
+        "assetName": "True",
+        "href": "./index.html#/photo-models/model-true"
+      },
+      {
+        "id": "photo-005",
+        "src": "./src/feed/media/photo-005result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-005-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-true",
+        "assetName": "True",
+        "href": "./index.html#/photo-models/model-true"
+      },
+      {
+        "id": "photo-006",
+        "src": "./src/feed/media/photo-006result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-006-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-true",
+        "assetName": "True",
+        "href": "./index.html#/photo-models/model-true"
+      },
+      {
+        "id": "photo-007",
+        "src": "./src/feed/media/photo-007result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-007-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-aura",
+        "assetName": "Aura",
+        "href": "./index.html#/photo-models/model-aura"
+      },
+      {
+        "id": "photo-008",
+        "src": "./src/feed/media/photo-008result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-008-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-aura",
+        "assetName": "Aura",
+        "href": "./index.html#/photo-models/model-aura"
+      },
+      {
+        "id": "preset-pink-silk",
+        "src": "./assets/presets/preset-pink-silk-output.avif",
+        "poster": "./assets/presets/preset-pink-silk-output.avif",
+        "width": 1600,
+        "height": 900,
+        "type": "photo-preset",
+        "assetId": "preset-pink-silk",
+        "assetName": "Pink Silk",
+        "href": "./index.html#/photo-presets/preset-pink-silk",
+        "inputs": [
+          {
+            "src": "./assets/presets/preset-pink-silk-input.avif",
+            "label": "Original photo",
+            "video": false
+          }
+        ]
+      },
+      {
+        "id": "preset-skyfall",
+        "src": "./assets/presets/preset-skyfall-output.avif",
+        "poster": "./assets/presets/preset-skyfall-output.avif",
+        "width": 1600,
+        "height": 900,
+        "type": "photo-preset",
+        "assetId": "preset-skyfall",
+        "assetName": "Skyfall",
+        "href": "./index.html#/photo-presets/preset-skyfall",
+        "inputs": [
+          {
+            "src": "./assets/presets/preset-skyfall-input.avif",
+            "label": "Original photo",
+            "video": false
+          }
+        ]
+      },
+      {
+        "id": "film-aspirational-journey",
+        "src": "./assets/tours/film-aspirational-journey.jpg",
+        "poster": "./assets/tours/film-aspirational-journey.jpg",
+        "width": 1600,
+        "height": 900,
+        "video": "./assets/tours/film-aspirational-journey.mp4",
+        "type": "video-template",
+        "assetId": "film-aspirational-journey",
+        "assetName": "Aspirational Journey",
+        "href": "./index.html#/video-templates/film-aspirational-journey",
+        "inputs": [
+          {
+            "src": "./assets/images/edit/template-showcase/input-0251.jpg",
+            "label": "Property photo 1",
+            "startSeconds": 0
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0253.jpg",
+            "label": "Property photo 2",
+            "startSeconds": 1.166666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0270.jpg",
+            "label": "Property photo 3",
+            "startSeconds": 2.233333333
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0273.jpg",
+            "label": "Property photo 4",
+            "startSeconds": 3.2
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0249.jpg",
+            "label": "Property photo 5",
+            "startSeconds": 4.333333333
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0246.jpg",
+            "label": "Property photo 6",
+            "startSeconds": 6.2
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0245.jpg",
+            "label": "Property photo 7",
+            "startSeconds": 8.366666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0248.jpg",
+            "label": "Property photo 8",
+            "startSeconds": 10.733333333
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0269.jpg",
+            "label": "Property photo 9",
+            "startSeconds": 12.766666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0251.jpg",
+            "label": "Property photo 1",
+            "startSeconds": 16.9
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0252.jpg",
+            "label": "Property photo 10",
+            "startSeconds": 19.166666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0255.jpg",
+            "label": "Property photo 11",
+            "startSeconds": 21.1
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0257.jpg",
+            "label": "Property photo 12",
+            "startSeconds": 23.433333333
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0254.jpg",
+            "label": "Property photo 13",
+            "startSeconds": 25.5
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0256.jpg",
+            "label": "Property photo 14",
+            "startSeconds": 29.666666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0258.jpg",
+            "label": "Property photo 15",
+            "startSeconds": 31.866666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0259.jpg",
+            "label": "Property photo 16",
+            "startSeconds": 34
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0260.jpg",
+            "label": "Property photo 17",
+            "startSeconds": 38.233333333
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0261.jpg",
+            "label": "Property photo 18",
+            "startSeconds": 40.366666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0274.jpg",
+            "label": "Property photo 19",
+            "startSeconds": 42.3
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0273.jpg",
+            "label": "Property photo 4",
+            "startSeconds": 43.233333333
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0250.jpg",
+            "label": "Property photo 20",
+            "startSeconds": 44.466666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0247.jpg",
+            "label": "Property photo 21",
+            "startSeconds": 45.466666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0262.jpg",
+            "label": "Property photo 22",
+            "startSeconds": 46.566666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0267.jpg",
+            "label": "Property photo 23",
+            "startSeconds": 47.266666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0263.jpg",
+            "label": "Property photo 24",
+            "startSeconds": 48.866666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0266.jpg",
+            "label": "Property photo 25",
+            "startSeconds": 49.7
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0265.jpg",
+            "label": "Property photo 26",
+            "startSeconds": 51
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0275.jpg",
+            "label": "Property photo 27",
+            "startSeconds": 53.1
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0268.jpg",
+            "label": "Property photo 28",
+            "startSeconds": 55.233333333
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0264.jpg",
+            "label": "Property photo 29",
+            "startSeconds": 57.366666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0272.jpg",
+            "label": "Property photo 30",
+            "startSeconds": 59.3
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0271.jpg",
+            "label": "Property photo 31",
+            "startSeconds": 61.433333333
+          }
+        ]
+      },
+      {
+        "id": "afternoon-rain",
+        "src": "./src/feed/media/film-afternoon-rain.webp",
+        "poster": "./src/feed/media/film-afternoon-rain.webp",
+        "width": 1600,
+        "height": 900,
+        "video": "./src/feed/media/film-afternoon-rain.mp4",
+        "type": "video-template",
+        "assetId": "afternoon-rain",
+        "assetName": "Afternoon Rain",
+        "href": "?sample=1#/video-templates/afternoon-rain",
+        "inputs": [
+          {
+            "src": "./src/feed/media/input-1287.webp",
+            "label": "Property photo 1",
+            "startSeconds": 0
+          },
+          {
+            "src": "./src/feed/media/input-1275.webp",
+            "label": "Property photo 2",
+            "startSeconds": 0.866666667
+          },
+          {
+            "src": "./src/feed/media/input-1286.webp",
+            "label": "Property photo 3",
+            "startSeconds": 1.966666667
+          },
+          {
+            "src": "./src/feed/media/input-1289.webp",
+            "label": "Property photo 4",
+            "startSeconds": 3.8
+          },
+          {
+            "src": "./src/feed/media/input-1276.webp",
+            "label": "Property photo 5",
+            "startSeconds": 6
+          },
+          {
+            "src": "./src/feed/media/input-1288.webp",
+            "label": "Property photo 6",
+            "startSeconds": 7.466666667
+          },
+          {
+            "src": "./src/feed/media/input-1291.webp",
+            "label": "Property photo 7",
+            "startSeconds": 9.633333333
+          },
+          {
+            "src": "./src/feed/media/input-1279.webp",
+            "label": "Property photo 8",
+            "startSeconds": 11.833333333
+          },
+          {
+            "src": "./src/feed/media/input-1273.webp",
+            "label": "Property photo 9",
+            "startSeconds": 14.433333333
+          },
+          {
+            "src": "./src/feed/media/input-1290.webp",
+            "label": "Property photo 10",
+            "startSeconds": 17.666666667
+          },
+          {
+            "src": "./src/feed/media/input-1271.webp",
+            "label": "Property photo 11",
+            "startSeconds": 19.866666667
+          },
+          {
+            "src": "./src/feed/media/input-1278.webp",
+            "label": "Property photo 12",
+            "startSeconds": 21.833333333
+          },
+          {
+            "src": "./src/feed/media/input-1277.webp",
+            "label": "Property photo 13",
+            "startSeconds": 23.533333333
+          },
+          {
+            "src": "./src/feed/media/input-1269.webp",
+            "label": "Property photo 14",
+            "startSeconds": 25.366666667
+          },
+          {
+            "src": "./src/feed/media/input-1270.webp",
+            "label": "Property photo 15",
+            "startSeconds": 26.066666667
+          },
+          {
+            "src": "./src/feed/media/input-1272.webp",
+            "label": "Property photo 16",
+            "startSeconds": 28.633333333
+          },
+          {
+            "src": "./src/feed/media/input-1274.webp",
+            "label": "Property photo 17",
+            "startSeconds": 31.866666667
+          },
+          {
+            "src": "./src/feed/media/input-1282.webp",
+            "label": "Property photo 18",
+            "startSeconds": 34.033333333
+          },
+          {
+            "src": "./src/feed/media/input-1281.webp",
+            "label": "Property photo 19",
+            "startSeconds": 35.133333333
+          },
+          {
+            "src": "./src/feed/media/input-1283.webp",
+            "label": "Property photo 20",
+            "startSeconds": 35.866666667
+          },
+          {
+            "src": "./src/feed/media/input-1284.webp",
+            "label": "Property photo 21",
+            "startSeconds": 37.266666667
+          },
+          {
+            "src": "./src/feed/media/input-1280.webp",
+            "label": "Property photo 22",
+            "startSeconds": 39.366666667
+          },
+          {
+            "src": "./src/feed/media/input-1285.webp",
+            "label": "Property photo 23",
+            "startSeconds": 40.966666667
+          },
+          {
+            "src": "./src/feed/media/input-1287.webp",
+            "label": "Property photo 1",
+            "startSeconds": 42.8
+          },
+          {
+            "src": "./src/feed/media/input-1292.webp",
+            "label": "Property photo 24",
+            "startSeconds": 43.866666667
+          }
+        ]
+      },
+      {
+        "id": "clip-lamborghini-arrival-v1",
+        "src": "./assets/presets/arrival-poster.jpg",
+        "poster": "./assets/presets/arrival-poster.jpg",
+        "width": 1600,
+        "height": 900,
+        "video": "./assets/presets/arrival-native.mp4",
+        "type": "video-preset",
+        "assetId": "clip-lamborghini-arrival-v1",
+        "assetName": "Lamborghini Arrival V1",
+        "href": "./index.html#/video-presets/clip-lamborghini-arrival-v1",
+        "inputs": [
+          {
+            "src": "./assets/presets/arrival-living-room.jpg",
+            "label": "Living room",
+            "video": false
+          },
+          {
+            "src": "./assets/presets/arrival-neighborhood-aerial.jpg",
+            "label": "Neighborhood aerial",
+            "video": false
+          },
+          {
+            "src": "./assets/presets/arrival-driveway.jpg",
+            "label": "Driveway toward house",
+            "video": false
+          },
+          {
+            "src": "./assets/presets/arrival-exterior-entrance.jpg",
+            "label": "Front entrance from outside",
+            "video": false
+          },
+          {
+            "src": "./assets/presets/arrival-interior-entrance.jpg",
+            "label": "Inside facing front door",
+            "video": false
+          },
+          {
+            "src": "./assets/presets/arrival-inward-view.jpg",
+            "label": "Entrance looking into home",
+            "video": false
+          }
+        ]
+      },
+      {
+        "id": "snow-to-summer-orbit",
+        "src": "./src/feed/media/snow-to-summer-poster.webp",
+        "poster": "./src/feed/media/snow-to-summer-poster.webp",
+        "width": 1600,
+        "height": 900,
+        "video": "./src/feed/media/snow-to-summer.mp4",
+        "type": "video-preset",
+        "assetId": "snow-to-summer-orbit",
+        "assetName": "Snow to Summer Orbit",
+        "href": "?sample=1#/video-presets/snow-to-summer-orbit",
+        "inputs": [
+          {
+            "src": "./src/feed/media/snow-to-summer-input.mp4",
+            "label": "Original video",
+            "video": true,
+            "poster": "./src/feed/media/snow-to-summer-input-poster.webp"
+          }
+        ]
+      }
+    ],
+    "sample": true
+  },
+  {
+    "id": "sample-single",
+    "shootId": "sample-single",
+    "title": "A different perspective",
+    "address": "120 Oak View Drive",
+    "creatorName": "Jamie Brooks",
+    "avatar": "./src/feed/media/avatar-1214.webp",
+    "publishedAt": 1796508000000,
+    "likes": 86,
+    "rating": 4.6,
+    "ratingCount": 43,
+    "media": [
+      {
+        "id": "photo-009",
+        "src": "./src/feed/media/photo-009result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-009-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-aura",
+        "assetName": "Aura",
+        "href": "./index.html#/photo-models/model-aura"
+      }
+    ],
+    "sample": true
+  },
+  {
+    "id": "sample-pair",
+    "shootId": "sample-pair",
+    "title": "A different perspective",
+    "address": "36 Oak View Drive",
+    "creatorName": "Jordan Lee",
+    "avatar": "./src/feed/media/avatar-1216.webp",
+    "publishedAt": 1796439600000,
+    "likes": 243,
+    "rating": 4.9,
+    "ratingCount": 54,
+    "media": [
+      {
+        "id": "photo-010",
+        "src": "./src/feed/media/photo-010result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-010-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-kasl",
+        "assetName": "Kasl Balanced",
+        "href": "./index.html#/photo-models/model-kasl"
+      },
+      {
+        "id": "photo-011",
+        "src": "./src/feed/media/photo-011result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-011-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-kasl",
+        "assetName": "Kasl Balanced",
+        "href": "./index.html#/photo-models/model-kasl"
+      }
+    ],
+    "sample": true
+  },
+  {
+    "id": "sample-four",
+    "shootId": "sample-four",
+    "title": "A different perspective",
+    "address": "910 Oak View Drive",
+    "creatorName": "Taylor Reed",
+    "avatar": "./src/feed/media/avatar-1213.webp",
+    "publishedAt": 1796371200000,
+    "likes": 54,
+    "rating": 4.5,
+    "ratingCount": 65,
+    "media": [
+      {
+        "id": "photo-012",
+        "src": "./src/feed/media/photo-012result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-012-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-true",
+        "assetName": "True",
+        "href": "./index.html#/photo-models/model-true"
+      },
+      {
+        "id": "photo-013",
+        "src": "./src/feed/media/photo-013result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-013-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-true",
+        "assetName": "True",
+        "href": "./index.html#/photo-models/model-true"
+      },
+      {
+        "id": "photo-014",
+        "src": "./src/feed/media/photo-014result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-014-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-true",
+        "assetName": "True",
+        "href": "./index.html#/photo-models/model-true"
+      },
+      {
+        "id": "photo-015",
+        "src": "./src/feed/media/photo-015result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-015-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-true",
+        "assetName": "True",
+        "href": "./index.html#/photo-models/model-true"
+      }
+    ],
+    "sample": true
+  },
+  {
+    "id": "sample-six",
+    "shootId": "sample-six",
+    "title": "A different perspective",
+    "address": "64 Oak View Drive",
+    "creatorName": "Alex Morgan",
+    "avatar": "./src/feed/media/avatar-1215.webp",
+    "publishedAt": 1796302800000,
+    "likes": 390,
+    "rating": 4.7,
+    "ratingCount": 76,
+    "media": [
+      {
+        "id": "photo-016",
+        "src": "./src/feed/media/photo-016result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-016-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-luxe",
+        "assetName": "Luxe",
+        "href": "./index.html#/photo-models/model-luxe"
+      },
+      {
+        "id": "photo-017",
+        "src": "./src/feed/media/photo-017result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-017-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-luxe",
+        "assetName": "Luxe",
+        "href": "./index.html#/photo-models/model-luxe"
+      },
+      {
+        "id": "photo-018",
+        "src": "./src/feed/media/photo-018result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-018-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-luxe",
+        "assetName": "Luxe",
+        "href": "./index.html#/photo-models/model-luxe"
+      },
+      {
+        "id": "photo-019",
+        "src": "./src/feed/media/photo-019result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-019-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-luxe",
+        "assetName": "Luxe",
+        "href": "./index.html#/photo-models/model-luxe"
+      },
+      {
+        "id": "photo-020",
+        "src": "./src/feed/media/photo-020result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-020-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-luxe",
+        "assetName": "Luxe",
+        "href": "./index.html#/photo-models/model-luxe"
+      },
+      {
+        "id": "photo-021",
+        "src": "./src/feed/media/photo-021result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-021-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-luxe",
+        "assetName": "Luxe",
+        "href": "./index.html#/photo-models/model-luxe"
+      }
+    ],
+    "sample": true
+  },
+  {
+    "id": "sample-mixed",
+    "shootId": "sample-mixed",
+    "title": "A different perspective",
+    "address": "48 Oak View Drive",
+    "creatorName": "Jamie Brooks",
+    "avatar": "./src/feed/media/avatar-1214.webp",
+    "publishedAt": 1795784400000,
+    "likes": 175,
+    "rating": 4.9,
+    "ratingCount": 87,
+    "media": [
+      {
+        "id": "photo-022",
+        "src": "./src/feed/media/photo-022result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-022-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-aura",
+        "assetName": "Aura",
+        "href": "./index.html#/photo-models/model-aura"
+      },
+      {
+        "id": "photo-023",
+        "src": "./src/feed/media/photo-023result.webp",
+        "width": 1600,
+        "height": 1067,
+        "inputs": [
+          {
+            "src": "./src/feed/media/photo-023-input.webp",
+            "label": "Original photo"
+          }
+        ],
+        "type": "photo-model",
+        "assetId": "model-aura",
+        "assetName": "Aura",
+        "href": "./index.html#/photo-models/model-aura"
+      },
+      {
+        "id": "preset-nantucket-summer-hosting",
+        "src": "./assets/presets/preset-nantucket-summer-hosting-output.avif",
+        "poster": "./assets/presets/preset-nantucket-summer-hosting-output.avif",
+        "width": 1600,
+        "height": 900,
+        "type": "photo-preset",
+        "assetId": "preset-nantucket-summer-hosting",
+        "assetName": "Nantucket Summer Hosting",
+        "href": "./index.html#/photo-presets/preset-nantucket-summer-hosting",
+        "inputs": [
+          {
+            "src": "./assets/presets/preset-nantucket-summer-hosting-input.avif",
+            "label": "Original photo",
+            "video": false
+          }
+        ]
+      },
+      {
+        "id": "preset-melt-descent",
+        "src": "./assets/presets/preset-melt-descent-output.avif",
+        "poster": "./assets/presets/preset-melt-descent-output.avif",
+        "width": 1600,
+        "height": 900,
+        "type": "photo-preset",
+        "assetId": "preset-melt-descent",
+        "assetName": "Melt Descent",
+        "href": "./index.html#/photo-presets/preset-melt-descent",
+        "inputs": [
+          {
+            "src": "./assets/presets/preset-melt-descent-input.avif",
+            "label": "Original photo",
+            "video": false
+          }
+        ]
+      },
+      {
+        "id": "film-aspirational-journey",
+        "src": "./assets/tours/film-aspirational-journey.jpg",
+        "poster": "./assets/tours/film-aspirational-journey.jpg",
+        "width": 1600,
+        "height": 900,
+        "video": "./assets/tours/film-aspirational-journey.mp4",
+        "type": "video-template",
+        "assetId": "film-aspirational-journey",
+        "assetName": "Aspirational Journey",
+        "href": "./index.html#/video-templates/film-aspirational-journey",
+        "inputs": [
+          {
+            "src": "./assets/images/edit/template-showcase/input-0251.jpg",
+            "label": "Property photo 1",
+            "startSeconds": 0
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0253.jpg",
+            "label": "Property photo 2",
+            "startSeconds": 1.166666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0270.jpg",
+            "label": "Property photo 3",
+            "startSeconds": 2.233333333
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0273.jpg",
+            "label": "Property photo 4",
+            "startSeconds": 3.2
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0249.jpg",
+            "label": "Property photo 5",
+            "startSeconds": 4.333333333
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0246.jpg",
+            "label": "Property photo 6",
+            "startSeconds": 6.2
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0245.jpg",
+            "label": "Property photo 7",
+            "startSeconds": 8.366666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0248.jpg",
+            "label": "Property photo 8",
+            "startSeconds": 10.733333333
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0269.jpg",
+            "label": "Property photo 9",
+            "startSeconds": 12.766666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0251.jpg",
+            "label": "Property photo 1",
+            "startSeconds": 16.9
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0252.jpg",
+            "label": "Property photo 10",
+            "startSeconds": 19.166666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0255.jpg",
+            "label": "Property photo 11",
+            "startSeconds": 21.1
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0257.jpg",
+            "label": "Property photo 12",
+            "startSeconds": 23.433333333
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0254.jpg",
+            "label": "Property photo 13",
+            "startSeconds": 25.5
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0256.jpg",
+            "label": "Property photo 14",
+            "startSeconds": 29.666666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0258.jpg",
+            "label": "Property photo 15",
+            "startSeconds": 31.866666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0259.jpg",
+            "label": "Property photo 16",
+            "startSeconds": 34
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0260.jpg",
+            "label": "Property photo 17",
+            "startSeconds": 38.233333333
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0261.jpg",
+            "label": "Property photo 18",
+            "startSeconds": 40.366666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0274.jpg",
+            "label": "Property photo 19",
+            "startSeconds": 42.3
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0273.jpg",
+            "label": "Property photo 4",
+            "startSeconds": 43.233333333
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0250.jpg",
+            "label": "Property photo 20",
+            "startSeconds": 44.466666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0247.jpg",
+            "label": "Property photo 21",
+            "startSeconds": 45.466666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0262.jpg",
+            "label": "Property photo 22",
+            "startSeconds": 46.566666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0267.jpg",
+            "label": "Property photo 23",
+            "startSeconds": 47.266666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0263.jpg",
+            "label": "Property photo 24",
+            "startSeconds": 48.866666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0266.jpg",
+            "label": "Property photo 25",
+            "startSeconds": 49.7
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0265.jpg",
+            "label": "Property photo 26",
+            "startSeconds": 51
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0275.jpg",
+            "label": "Property photo 27",
+            "startSeconds": 53.1
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0268.jpg",
+            "label": "Property photo 28",
+            "startSeconds": 55.233333333
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0264.jpg",
+            "label": "Property photo 29",
+            "startSeconds": 57.366666667
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0272.jpg",
+            "label": "Property photo 30",
+            "startSeconds": 59.3
+          },
+          {
+            "src": "./assets/images/edit/template-showcase/input-0271.jpg",
+            "label": "Property photo 31",
+            "startSeconds": 61.433333333
+          }
+        ]
+      },
+      {
+        "id": "afternoon-rain",
+        "src": "./src/feed/media/film-afternoon-rain.webp",
+        "poster": "./src/feed/media/film-afternoon-rain.webp",
+        "width": 1600,
+        "height": 900,
+        "video": "./src/feed/media/film-afternoon-rain.mp4",
+        "type": "video-template",
+        "assetId": "afternoon-rain",
+        "assetName": "Afternoon Rain",
+        "href": "?sample=1#/video-templates/afternoon-rain",
+        "inputs": [
+          {
+            "src": "./src/feed/media/input-1287.webp",
+            "label": "Property photo 1",
+            "startSeconds": 0
+          },
+          {
+            "src": "./src/feed/media/input-1275.webp",
+            "label": "Property photo 2",
+            "startSeconds": 0.866666667
+          },
+          {
+            "src": "./src/feed/media/input-1286.webp",
+            "label": "Property photo 3",
+            "startSeconds": 1.966666667
+          },
+          {
+            "src": "./src/feed/media/input-1289.webp",
+            "label": "Property photo 4",
+            "startSeconds": 3.8
+          },
+          {
+            "src": "./src/feed/media/input-1276.webp",
+            "label": "Property photo 5",
+            "startSeconds": 6
+          },
+          {
+            "src": "./src/feed/media/input-1288.webp",
+            "label": "Property photo 6",
+            "startSeconds": 7.466666667
+          },
+          {
+            "src": "./src/feed/media/input-1291.webp",
+            "label": "Property photo 7",
+            "startSeconds": 9.633333333
+          },
+          {
+            "src": "./src/feed/media/input-1279.webp",
+            "label": "Property photo 8",
+            "startSeconds": 11.833333333
+          },
+          {
+            "src": "./src/feed/media/input-1273.webp",
+            "label": "Property photo 9",
+            "startSeconds": 14.433333333
+          },
+          {
+            "src": "./src/feed/media/input-1290.webp",
+            "label": "Property photo 10",
+            "startSeconds": 17.666666667
+          },
+          {
+            "src": "./src/feed/media/input-1271.webp",
+            "label": "Property photo 11",
+            "startSeconds": 19.866666667
+          },
+          {
+            "src": "./src/feed/media/input-1278.webp",
+            "label": "Property photo 12",
+            "startSeconds": 21.833333333
+          },
+          {
+            "src": "./src/feed/media/input-1277.webp",
+            "label": "Property photo 13",
+            "startSeconds": 23.533333333
+          },
+          {
+            "src": "./src/feed/media/input-1269.webp",
+            "label": "Property photo 14",
+            "startSeconds": 25.366666667
+          },
+          {
+            "src": "./src/feed/media/input-1270.webp",
+            "label": "Property photo 15",
+            "startSeconds": 26.066666667
+          },
+          {
+            "src": "./src/feed/media/input-1272.webp",
+            "label": "Property photo 16",
+            "startSeconds": 28.633333333
+          },
+          {
+            "src": "./src/feed/media/input-1274.webp",
+            "label": "Property photo 17",
+            "startSeconds": 31.866666667
+          },
+          {
+            "src": "./src/feed/media/input-1282.webp",
+            "label": "Property photo 18",
+            "startSeconds": 34.033333333
+          },
+          {
+            "src": "./src/feed/media/input-1281.webp",
+            "label": "Property photo 19",
+            "startSeconds": 35.133333333
+          },
+          {
+            "src": "./src/feed/media/input-1283.webp",
+            "label": "Property photo 20",
+            "startSeconds": 35.866666667
+          },
+          {
+            "src": "./src/feed/media/input-1284.webp",
+            "label": "Property photo 21",
+            "startSeconds": 37.266666667
+          },
+          {
+            "src": "./src/feed/media/input-1280.webp",
+            "label": "Property photo 22",
+            "startSeconds": 39.366666667
+          },
+          {
+            "src": "./src/feed/media/input-1285.webp",
+            "label": "Property photo 23",
+            "startSeconds": 40.966666667
+          },
+          {
+            "src": "./src/feed/media/input-1287.webp",
+            "label": "Property photo 1",
+            "startSeconds": 42.8
+          },
+          {
+            "src": "./src/feed/media/input-1292.webp",
+            "label": "Property photo 24",
+            "startSeconds": 43.866666667
+          }
+        ]
+      }
+    ],
+    "sample": true
+  }
+]
