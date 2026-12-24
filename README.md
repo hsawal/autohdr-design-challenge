@@ -2,7 +2,7 @@
 
 ISO Room is a clickable prototype for the AutoHDR design challenge. Real estate photographers find a photo model, preset or video tool, see exactly which photos it needs and what each one contributes to the result, recreate a look from someone else's post, and publish their own photos, videos and whole shoots to a feed with credits for the photographer and the tool creator. It's a static React site that runs entirely in the browser on the included example media. Uploads, generation, accounts and billing are simulated, and your choices are kept in this browser's local storage.
 
-**Live site:** coming soon (GitHub Pages)
+**Live site:** https://hsawal.github.io/autohdr-design-challenge/
 
 ## Run locally
 
