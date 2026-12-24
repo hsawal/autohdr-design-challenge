@@ -9,7 +9,7 @@ import { tools, TYPE_BY_ID, shooterNames, handleOf, toolHref, ME } from "./data"
 import { PEOPLE } from "./people";
 import { usePosts } from "./posts";
 import { Avatar } from "./ui";
-import { ActivityBell, openActivity } from "./Activity";
+import { ActivityBell, ActivityHost, openActivity } from "./Activity";
 import { SUBPAGES, backFor, labelOf } from "./nav";
 import { usePost } from "./posts";
 
@@ -211,8 +211,8 @@ export function Shell({ route, children, onSearch }) {
   useEffect(() => {
     if (!route.openActivity) return;
     history.replaceState(history.state, "", "#/feed");
-    const t = setTimeout(openActivity, 350);
-    return () => clearTimeout(t);
+    // No timer to cancel: the request stays pending until the visible bell picks it up.
+    openActivity();
   }, [route.openActivity]);
   const sub = SUBPAGES.has(route.name);
   const back = sub ? backFor(route) : null;
@@ -265,6 +265,7 @@ export function Shell({ route, children, onSearch }) {
         <button type="button" className="iso-iconbtn iso-topbar__gear" aria-label="Settings" onClick={() => setSettings(true)}><Icon icon={Settings} /></button>
       </header>
 
+      <ActivityHost />
       <main className="iso-main" id="main" tabIndex={-1}>
         {sub && (
           <div className="iso-backbar">

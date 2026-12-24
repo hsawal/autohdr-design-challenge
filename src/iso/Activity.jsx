@@ -188,7 +188,9 @@ function Panel({ onClose, closeRef }) {
 // calls openActivity(); the bell that is on screen opens.
 export const OPEN_ACTIVITY = "iso:open-activity";
 // Deferred a tick so the click that asked for it doesn't count as a click outside the new popover.
-export function openActivity() { setTimeout(() => window.dispatchEvent(new CustomEvent(OPEN_ACTIVITY)), 0); }
+// It also stays pending until a visible bell picks it up, for cold loads where no bell has mounted yet.
+let pending = false;
+export function openActivity() { pending = true; setTimeout(() => window.dispatchEvent(new CustomEvent(OPEN_ACTIVITY)), 0); }
 // The bell: a mint unread count, no pulse. Desktop opens a popover to the right of the sidebar, phones a sheet.
 export function ActivityBell({ className, variant = "nav" }) {
   const { unread } = useActivity();
@@ -196,8 +198,9 @@ export function ActivityBell({ className, variant = "nav" }) {
   const [open, setOpen] = useState(false);
   const [anchor, setAnchor] = useState(null);
   useEffect(() => {
-    const on = () => { if (anchor && anchor.offsetParent !== null) setOpen(true); };
+    const on = () => { if (anchor && anchor.offsetParent !== null) { pending = false; setOpen(true); } };
     window.addEventListener(OPEN_ACTIVITY, on);
+    if (pending) on();
     return () => window.removeEventListener(OPEN_ACTIVITY, on);
   }, [anchor]);
   const label = unread ? `Activity, ${unread} unread` : "Activity";
@@ -211,6 +214,24 @@ export function ActivityBell({ className, variant = "nav" }) {
       {(!desktop || variant === "top") && <Sheet open={open && !desktop} onOpenChange={setOpen} title="Activity" fit className="iso-act-sheet"><Panel onClose={() => setOpen(false)} /></Sheet>}
     </>
   );
+}
+
+// Phones on a page without a visible bell (the feed hides the top bar): the same sheet opens from here.
+export function ActivityHost() {
+  const desktop = useMediaQuery("(min-width: 600px)");
+  const [open, setOpen] = useState(false);
+  useEffect(() => {
+    if (desktop) return undefined;
+    const on = () => {
+      const visibleBell = [...document.querySelectorAll(".iso-bell")].some((b) => b.offsetParent !== null);
+      if (!visibleBell) { pending = false; setOpen(true); }
+    };
+    window.addEventListener(OPEN_ACTIVITY, on);
+    if (pending) setTimeout(on, 0);
+    return () => window.removeEventListener(OPEN_ACTIVITY, on);
+  }, [desktop]);
+  if (desktop) return null;
+  return <Sheet open={open} onOpenChange={setOpen} title="Activity" fit className="iso-act-sheet"><Panel onClose={() => setOpen(false)} /></Sheet>;
 }
 
 export function ActivityPopover({ open, onOpenChange, anchor }) {
