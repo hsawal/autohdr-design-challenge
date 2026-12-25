@@ -2924,7 +2924,7 @@ h1, h2, h3, .iso-h1, .iso-h2, .iso-h3 { text-wrap: balance; }
 .iso-feed__top { position: relative; top: auto; left: auto; right: auto; flex: none; height: var(--bar); z-index: 12; background: var(--bg, #000); pointer-events: auto; }
 .iso-feed__top .iso-feedtabs { top: 12px; }
 .iso-feed__main > .iso-feedscroll { flex: 1 1 auto; height: auto; min-height: 0; }
-.iso-post { height: calc(100% - var(--peek)); padding-top: 0; box-sizing: border-box; }
+.iso-post { height: auto; min-height: calc(100% - var(--peek)); padding-top: 0; box-sizing: border-box; } /* height comes from content; short posts leave exactly the peek */
 .iso-post--empty { height: 100%; }
 @media (max-width: 599px) {
   .iso-feed__main { --bar: 56px; --peek: 64px; }
@@ -3051,3 +3051,24 @@ p.iso-locmeta { display: flex; }
 .iso-rail__recbtn .btn-stars__field { position: absolute; inset: 0; }
 .iso-rail__recbtn:focus-visible { outline: 2px solid var(--mint-50); outline-offset: 2px; }
 @media (min-width: 600px) { .iso-post__stage > .iso-rail { width: 64px; } }
+
+/* Feed post sizing (Harold, Dec 24). A post is as tall as its content, never fixed. The media gets a
+   height budget: the scroller minus the bar, the peek and what sits under the media (the hold line,
+   the video progress bar or shoot dots, the caption, the rail on phones). Its width follows its own
+   ratio inside that budget, so a portrait post with its caption always fits above the next post's
+   peek. On desktop the column keeps 360px for the caption, and the media inside it is capped and
+   centered, so the tabs, column and media share one center. */
+.iso-feed__main { --below: 260px; }
+.iso-post:has(video), .iso-post:has(.iso-dots) { --below: 300px; }
+@media (min-width: 600px) {
+  .iso-post__stage > .iso-post__col { width: min(100cqw - 176px, 920px, max(360px, calc((100dvh - var(--bar, 80px) - var(--peek, 96px) - var(--below)) * var(--ratio, 1.5)))); }
+  .iso-post__col > .iso-post__media { width: min(100%, calc((100dvh - var(--bar, 80px) - var(--peek, 96px) - var(--below)) * var(--ratio, 1.5))); margin-inline: auto; }
+}
+@media (max-width: 599px) {
+  .iso-feed__main { --below: 270px; }
+  .iso-post:has(video) { --below: 320px; }
+  .iso-post:has(.iso-dots) { --below: 340px; }
+}
+/* Phone top bar: icon buttons keep their 44px; the title takes the squeeze. */
+.iso-topbar .iso-iconbtn, .iso-topbar .iso-bell { flex: none; min-width: 44px; }
+.iso-topbar__credits { flex: none; }
