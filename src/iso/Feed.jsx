@@ -459,33 +459,33 @@ export function FeedPage({ route, openSearch }) {
   }, [active, items]);
 
   const current = items[active]?.card || items[active]?.ad ? null : items[active];
+  // While Comments or Share is open in the side panel, an ad or card on screen keeps the last post in the
+  // panel, so the column never changes width (and the tabs never move) because of scrolling.
+  const lastPost = useRef(null);
+  if (current) lastPost.current = current;
+  const panelPost = current || lastPost.current;
 
-  // Center the tabs over the current post's media. Media width changes with each post's ratio,
-  // and the column changes when the side panel shows or hides, so measure on both.
+  // The tabs are centered on the feed column, never on a post: every post's media is centered in the
+  // same column (CSS), so tabs and media share one center whatever the ratio. The center is recomputed
+  // only when the column itself changes size (window resize, side panel, sidebar collapse), never on
+  // scroll, snap or post change. The first placement doesn't animate; later ones slide (transform, 150ms).
   useLayoutEffect(() => {
     const main = mainRef.current;
     if (!main) return;
-    const media = () => scroller.current?.querySelector(`[data-index="${active}"] .iso-post__media`);
-    const place = () => {
-      const m = media();
-      if (!m) { main.style.setProperty("--tx", "50%"); return; }
-      const a = m.getBoundingClientRect(), b = main.getBoundingClientRect();
-      main.style.setProperty("--tx", `${Math.round(a.left - b.left + a.width / 2)}px`);
-    };
+    const place = () => main.style.setProperty("--cx", `${Math.round(main.clientWidth / 2)}px`);
     place();
+    const t = requestAnimationFrame(() => main.setAttribute("data-tabs-ready", ""));
     const ro = new ResizeObserver(place);
     ro.observe(main);
-    const m = media();
-    if (m) ro.observe(m);
-    return () => ro.disconnect();
-  }, [active, items]);
+    return () => { cancelAnimationFrame(t); ro.disconnect(); };
+  }, []);
 
   // Comments and Share share one panel slot. Wide screens show it in the side panel for whichever
   // post is on screen. Narrower screens use a right drawer (600px and up) or a bottom sheet (compact).
   const [panel, setPanel] = useState(null); // { kind, id }
   const pTrigger = useRef(null);
   const closeRef = useRef(null);
-  const panelId = panel ? (panelMode ? current?.id ?? null : panel.id) : null;
+  const panelId = panel ? (panelMode ? panelPost?.id ?? null : panel.id) : null;
   const closePanel = useCallback(() => {
     const kind = panel?.kind;
     setPanel(null);
@@ -552,7 +552,7 @@ export function FeedPage({ route, openSearch }) {
           {items.length > 0 && <p className="iso-feedend"><span>You're all caught up</span><span aria-hidden="true">·</span><a href="#/explore">Explore more<Icon icon={ChevronRight} size={16} /></a></p>}
         </div>
         </div>
-        <SidePanel open={panelMode && panel && current ? { kind: panel.kind, post: current, onClose: closePanel, closeRef } : null} />
+        <SidePanel open={panelMode && panel && panelPost ? { kind: panel.kind, post: panelPost, onClose: closePanel, closeRef } : null} />
       </div>
       {!panelMode && pPost && (compact
         ? (panel.kind === "share"

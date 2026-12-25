@@ -966,8 +966,8 @@ body { color: var(--text); }
 .iso-sugg__thumb .ds-split__lbl { display: none; }
 .iso-sugg__thumb.ds-split { position: relative; }
 
-/* Feed tabs, centered over the current post's media (--tx is set by FeedPage) */
-.iso-feedtabs { position: absolute; top: 0; left: var(--tx, 50%); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 216px; transform: translateX(-50%); transition: left 250ms ease-out; pointer-events: auto; }
+/* Feed tabs, centered on the feed column (--cx is the column's center, set by FeedPage on resize only) */
+.iso-feedtabs { position: absolute; top: 0; left: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 216px; transform: translateX(calc(var(--cx, 50vw) - 50%)); transition: none; pointer-events: auto; }
 .iso-app .iso-feedtabs__tab { position: relative; display: flex; align-items: center; justify-content: center; height: 44px; font-size: 16px; font-weight: 500; color: var(--text-2); transition: color 150ms ease-out; }
 .iso-app .iso-feedtabs__tab:hover, .iso-app .iso-feedtabs__tab[aria-selected="true"] { color: var(--text); }
 .iso-feedtabs__tab:focus-visible { outline: 2px solid var(--mint-50); outline-offset: -2px; border-radius: 10px; }
@@ -2778,18 +2778,14 @@ h1, h2, h3, .iso-h1, .iso-h2, .iso-h3 { text-wrap: balance; }
   .iso-post:has(.iso-dots) { --below: 276px; }
   /* Rail: Recreate takes the avatar's slot at the start; the caption avatar carries the follow +. */
   .iso-rail > .iso-rail__avatar { display: none; }
-  .iso-rail__recbtn.iso-rail__recbtn { background: var(--accent); border-color: transparent; color: var(--mint-ink, #04161a); text-decoration: none; }
-  .iso-rail__recbtn.iso-rail__recbtn:hover { transform: none; background: #2cc2dd; }
-  .iso-rail__recbtn .btn-stars__content { display: grid; place-items: center; }
-  .iso-rail__recbtn .btn-stars__field { position: absolute; inset: 0; }
-  .iso-rail__recbtn:focus-visible { outline: 2px solid var(--mint-50); outline-offset: 2px; }
   /* Compact card: its own short screen. */
   .iso-post--card { min-height: 100%; height: auto; align-items: center; padding: 56px 16px 16px; }
   .iso-fcard { width: 100%; }
   .iso-fcard__rank { display: inline-block; margin-right: 12px; }
 }
 @media (min-width: 600px) {
-  .iso-rail__recitem, .iso-caption__follow { display: none !important; }
+  .iso-caption__follow { display: none !important; }
+  .iso-rail__rec { display: none !important; }
   .iso-post--card { display: none; }
 }
 /* Caption avatar: opens the profile; on phones it carries the rail's follow badge and its animation. */
@@ -3036,3 +3032,22 @@ p.iso-locmeta { display: flex; }
 .iso-spec .iso-spec__bring li > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .iso-spec .iso-spec__bring li > svg { flex: none; }
 @media (max-width: 599px) { .iso-createdby::after { content: ""; position: absolute; inset: -10px -4px; } }
+
+/* Feed column geometry (Harold, Dec 24): tabs and media share the column's center at every ratio.
+   600px and up, each post's stage is a 3-column grid: empty | media column | rail. The media column is
+   centered by construction, and capped so the rail column (64px + 24px gap) fits on both sides. */
+.iso-feed__main[data-tabs-ready] .iso-feedtabs { transition: transform 150ms ease-out; }
+@media (prefers-reduced-motion: reduce) { .iso-feed__main[data-tabs-ready] .iso-feedtabs { transition: none; } }
+@media (min-width: 600px) {
+  .iso-post__stage { container-type: inline-size; display: grid !important; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); column-gap: 24px; justify-content: stretch; align-items: end; }
+  .iso-post__stage > .iso-post__col { grid-column: 2; align-self: start; width: min(100cqw - 176px, 920px, calc((100dvh - var(--bar, 80px) - var(--peek, 96px) - 236px) * var(--ratio, 1.5))); min-width: min(100cqw - 176px, 360px); }
+  .iso-post__stage > .iso-rail { grid-column: 3; justify-self: start; align-self: end; }
+}
+
+/* Recreate on the rail at every width: the round mint button (star field) with its recreation count. */
+.iso-rail__recbtn.iso-rail__recbtn { position: relative; overflow: hidden; background: var(--accent); border-color: transparent; color: var(--mint-ink, #04161a); text-decoration: none; }
+.iso-rail__recbtn.iso-rail__recbtn:hover { transform: none; background: #2cc2dd; }
+.iso-rail__recbtn .btn-stars__content { display: grid; place-items: center; }
+.iso-rail__recbtn .btn-stars__field { position: absolute; inset: 0; }
+.iso-rail__recbtn:focus-visible { outline: 2px solid var(--mint-50); outline-offset: 2px; }
+@media (min-width: 600px) { .iso-post__stage > .iso-rail { width: 64px; } }
