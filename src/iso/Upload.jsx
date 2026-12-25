@@ -83,7 +83,7 @@ function SuggestCard({ tool, i, reduce, on, tab, onPick, onKey }) {
         <span id={`pkd-${tool.id}`} className="iso-look__line">{oneLiner(tool)}</span>
         <span className="iso-look__foot">
           <CreatedBy tool={tool} />
-          <span className="iso-look__stats ds-mono">{tool.ratingCount ? <Rating value={tool.rating} /> : "New"}<i aria-hidden="true">·</i>{compactN(st.usedIn)} uses<i aria-hidden="true">·</i>{tool.cost} cr</span>
+          <span className="iso-look__stats ds-mono">{tool.ratingCount ? <Rating value={tool.rating} /> : "New"}<span className="iso-look__uses"><i aria-hidden="true">·</i>{compactN(st.usedIn)} uses</span><i aria-hidden="true">·</i>{tool.cost} cr</span>
         </span>
       </span>
       <span className="iso-look__check" aria-hidden="true">{on && <Icon icon={Check} size={16} />}</span>
@@ -240,7 +240,7 @@ export function UploadPage({ route }) {
             {/* The generate bar: the look on the left, then the photo action and Generate, primary last. */}
             <div className="iso-upbar" data-photo={photo ? "" : undefined}>
               <p className="iso-upbar__pick" aria-live="polite">
-                {sel ? <><ToolLogo tool={sel} size={24} /><span className="iso-upbar__name">{sel.name}</span><span className="ds-mono iso-upbar__cost">· {credit(cost)}</span></>
+                {sel ? <><ToolLogo tool={sel} size={24} /><span className="iso-upbar__label"><span className="iso-upbar__name">{sel.name}</span><span className="ds-mono iso-upbar__cost"><span className="iso-upbar__dot" aria-hidden="true">· </span>{credit(cost)}</span></span></>
                   : <span className="iso-upbar__none">Pick a look</span>}
               </p>
               <div className="iso-upbar__acts">

@@ -854,7 +854,7 @@ body { color: var(--text); }
 /* ----- Upload page: drop zone plus "What happens next" (Upload.jsx, UploadDrop.jsx) ----- */
 .iso-upwrap { width: 100%; max-width: 1180px; display: flex; flex-direction: column; gap: 24px; }
 .iso-upgrid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
-@media (min-width: 840px) { .iso-upgrid { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 32px; align-items: start; } }
+@media (min-width: 1024px) { .iso-upgrid { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 32px; align-items: start; } }
 .iso-upmain { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 .iso-upacts { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .iso-upnote { margin: 0; font-size: 13px; color: var(--text-3); }
@@ -2826,7 +2826,8 @@ h1, h2, h3, .iso-h1, .iso-h2, .iso-h3 { text-wrap: balance; }
 
 /* Upload: when "What happens next" stacks under the CTA group, a 1px divider with 32px either side
    separates them. */
-@media (max-width: 839px) {
+/* Two columns from 1024px: under that the side column was too narrow for the look cards. */
+@media (max-width: 1023px) {
   .iso-upgrid { gap: 32px; }
   .iso-upmain { padding-bottom: 32px; border-bottom: 1px solid var(--line); }
 }
@@ -3091,6 +3092,8 @@ p.iso-locmeta { display: flex; }
 .iso-look__line { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; line-height: 18px; color: var(--text-3); }
 .iso-look__foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 8px; min-width: 0; margin-top: 4px; container-type: inline-size; }
 .iso-look__foot .iso-createdby { flex: 1 1 auto; min-width: 96px; }
+.iso-look__uses { display: inline-flex; align-items: center; gap: 4px; }
+@container (max-width: 210px) { .iso-look__uses { display: none; } }
 .iso-look__stats { flex: none; display: inline-flex; align-items: center; gap: 4px; font-size: 12px; color: var(--text-2); white-space: nowrap; }
 .iso-look__stats i { font-style: normal; color: var(--text-3); }
 .iso-look__stats .iso-rating { font-size: inherit; }
@@ -3101,16 +3104,33 @@ p.iso-locmeta { display: flex; }
 .iso-upbrowse:hover { color: var(--color-blue, #96effe); text-decoration: underline; }
 .iso-upbrowse:focus-visible { outline: 2px solid var(--mint-50); outline-offset: 2px; border-radius: 6px; }
 
-.iso-upbar { container-type: inline-size; display: flex; align-items: center; justify-content: space-between; gap: 12px 16px; padding: 12px 12px 12px 16px; border: 1px solid var(--line); border-radius: 14px; background: rgb(255 255 255 / 7%); }
+.iso-upmain { container: upmain / inline-size; }
+.iso-upbar { display: flex; align-items: center; justify-content: space-between; gap: 12px 16px; padding: 12px 12px 12px 16px; border: 1px solid var(--line); border-radius: 14px; background: rgb(255 255 255 / 7%); }
 .iso-upbar__pick { display: inline-flex; align-items: center; gap: 8px; min-width: 0; margin: 0; font-size: 14px; color: var(--text); }
 .iso-upbar__pick .iso-tlogo { flex: none; }
 .iso-upbar__name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 500; }
-.iso-upbar__cost { flex: none; font-size: 13px; color: var(--text-2); }
+.iso-upbar__label { display: flex; align-items: baseline; gap: 4px; min-width: 0; }
+.iso-upbar__cost { flex: none; font-size: 13px; color: var(--text-2); white-space: nowrap; }
+/* Tight bars: the cost goes under the name instead of cutting the name off. */
+@container upmain (max-width: 760px) {
+  .iso-upbar__label { flex-direction: column; align-items: flex-start; gap: 0; }
+  .iso-upbar__label .iso-upbar__name { max-width: 100%; line-height: 18px; }
+  .iso-upbar__cost { font-size: 12px; line-height: 16px; }
+  .iso-upbar__dot { display: none; }
+}
 .iso-upbar__none { color: var(--text-3); }
 .iso-upbar__acts { display: flex; align-items: center; justify-content: flex-end; gap: 8px; flex: none; }
 .iso-upbar__credits { font-size: 13px; color: var(--text-3); white-space: nowrap; margin-right: 4px; }
-@container (max-width: 700px) { .iso-upbar__credits { display: none; } }
-@container (max-width: 520px) { .iso-upbar__cost { display: none; } }
+@container upmain (max-width: 760px) { .iso-upbar__credits { display: none; } }
+/* Narrow photo column (about 840 to 1200px windows): the look on its own row, the two actions share the next. */
+@container upmain (max-width: 600px) {
+  .iso-upbar { flex-wrap: wrap; }
+  .iso-upbar__acts { flex: 1 1 100%; min-width: 0; }
+  .iso-upbar__acts > .ds-btn { flex: 1 1 0; min-width: 0; }
+  .iso-upbar__label { flex-direction: row; align-items: baseline; gap: 4px; }
+  .iso-upbar__dot { display: inline; }
+}
+
 .iso-upbar .ds-btn { white-space: nowrap; }
 /* Disabled Generate stays readable: grey text at 4.5:1 on a flat surface, no mint. */
 .iso-upbar__go:disabled { opacity: 1; background: rgb(255 255 255 / 7%); color: var(--text-2); border: 1px solid var(--line-strong); box-shadow: none; cursor: not-allowed; }
