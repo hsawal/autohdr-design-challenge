@@ -55,7 +55,7 @@ export function EditPage({ route }) {
     );
   }
   const from = route.query.get("from");
-  return <EditorInner key={`${tool.id}|${from || ""}`} tool={tool} from={from} sample={route.query.get("sample") === "1"} />;
+  return <EditorInner key={`${tool.id}|${from || ""}`} tool={tool} from={from} sample={route.query.get("sample") === "1"} go={route.query.get("go") === "1"} />;
 }
 
 // ---------- input slots ----------
@@ -88,6 +88,13 @@ function slotSpecs(tool, count) {
   if (mode === "Just Start Frame") return [frame("Start frame", first?.example || tool.poster, "The frame the clip starts from.")];
   if (mode === "Start Frame + End Frame") return [frame("Start frame", first?.example, "The frame the clip starts from."), frame("End frame", last?.example, "The frame the clip ends on.")];
   return named.map((s) => ({ name: s.name, description: s.description, required: true, example: s.example || (named.length === 1 ? tool.before : undefined), kind: s.kind === "video" ? "video" : "photo" }));
+}
+// True when one photo is everything the tool needs, so Upload can start generating right away.
+// Brackets, collections and multi-photo tools open on Add photos instead.
+export function oneShot(tool) {
+  if (tool.collection || takesBrackets(tool)) return false;
+  const specs = slotSpecs(tool);
+  return specs.filter((s) => s.required).length === 1 && specs[0]?.kind === "photo";
 }
 const layoutOf = (tool, specs) => (tool.collection ? "grid" : takesBrackets(tool) ? "brackets" : specs.length === 1 ? "single" : "row");
 
@@ -206,7 +213,7 @@ function InputStage({ tool, specs, layout, slots, update, onPick, fromPost, read
   );
 }
 
-function EditorInner({ tool, from, sample }) {
+function EditorInner({ tool, from, sample, go = false }) {
   const toast = useToast();
   const share = useShare();
   const posts = usePosts();
@@ -304,6 +311,15 @@ function EditorInner({ tool, from, sample }) {
       setStage("refine");
     }, GEN_MS + 150));
   };
+  // Upload hands over a photo with ?go=1: start generating at once. The flag is dropped from the
+  // address so a reload never spends credits again.
+  const autoGo = useRef(go);
+  useEffect(() => {
+    if (!autoGo.current) return;
+    autoGo.current = false;
+    history.replaceState(history.state, "", location.hash.replace(/([?&])go=1(&|$)/, (m, a, b) => (b ? a : "")).replace(/[?&]$/, ""));
+    if (ready) generate();
+  }, []);
   const onPrompt = (text) => generate({ params: paramsFromPrompt(docRef.current.params, text), prompt: text });
   const saveVersion = (i = active ?? versions.length - 1) => {
     const v = versions[i];

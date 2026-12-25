@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { useMediaQuery } from "@/shared/hooks/useMediaQuery";
 import {
-  ArrowRight, ArrowUp, ChevronDown, ChevronRight, Clapperboard, CloudMoon, DoorOpen, Eraser, Film, House, Image as ImageIcon, Images, Layers, LayoutGrid,
+  ArrowLeft, ArrowRight, ArrowUp, ChevronDown, ChevronRight, Clapperboard, CloudMoon, DoorOpen, Eraser, Film, House, Image as ImageIcon, Images, Layers, LayoutGrid,
   ListOrdered, Music, Palette, Play, Plus, Route, Sofa, Sun, Tag, Trees, Video,
   Sparkles, // the only Sparkles in the app, per DESIGN.md: small and grey in the Ask ISO Room field
 } from "lucide-react";
@@ -82,7 +82,7 @@ export function CreatedBy({ tool, className }) {
 
 // The spec card: the tool's logo, what it does, what you bring, who made it and the numbers. The whole
 // card opens the Tool page (focus ring for keyboard only). The editor is reached from the Tool page.
-export function ToolCard({ tool, from }) {
+export function ToolCard({ tool, from, href }) {
   const st = toolStats(tool);
   const bring = bringOf(tool);
   const cat = catsOf(tool)[0];
@@ -90,7 +90,7 @@ export function ToolCard({ tool, from }) {
     <article className="iso-spec">
       <ToolLogo tool={tool} size={56} className="iso-spec__logo" />
       <div className="iso-spec__head">
-        <h3 className="iso-spec__name"><a className="iso-spec__link" href={toolHref(tool, from)}>{tool.name}</a></h3>
+        <h3 className="iso-spec__name"><a className="iso-spec__link" href={href || toolHref(tool, from)}>{tool.name}</a></h3>
         <span className="iso-spec__type"><ToolGlyph type={tool.type} size={14} />{TYPE_BY_ID[tool.type].single}{cat && <> · {cat.label}</>}</span>
         <p className="iso-spec__line" title={oneLiner(tool)}>{oneLiner(tool)}</p>
       </div>
@@ -162,14 +162,14 @@ function WorkflowsRow() {
 }
 
 // Ask matches tools of every type; the grid shows one type, so the other types get a link each.
-function AlsoIn({ words, type }) {
+function AlsoIn({ words, type, pickQ = "" }) {
   const other = TYPES.filter((t) => t.id !== type).map((t) => ({ t, n: tools.filter((x) => x.type === t.id && words.some((w) => `${x.name} ${x.summary} ${tagsOf(x).join(" ")}`.toLowerCase().includes(w))).length })).filter((x) => x.n);
   if (!other.length) return null;
-  return <p className="iso-sub iso-bench__also">Also matches in {other.map(({ t, n }, i) => <React.Fragment key={t.id}>{i > 0 && ", "}<a className="iso-link" href={`#/tools/${t.id}`}>{t.label} <span className="ds-mono">{n}</span></a></React.Fragment>)}</p>;
+  return <p className="iso-sub iso-bench__also">Also matches in {other.map(({ t, n }, i) => <React.Fragment key={t.id}>{i > 0 && ", "}<a className="iso-link" href={`#/tools/${t.id}${pickQ ? `?${pickQ}` : ""}`}>{t.label} <span className="ds-mono">{n}</span></a></React.Fragment>)}</p>;
 }
 
 // A job with one or two tools gets a quiet helper: the workflow that uses it, or related tools.
-function MoreFor({ cat, type, shown }) {
+function MoreFor({ cat, type, shown, pick = (t) => toolHref(t) }) {
   const ids = new Set(shown.map((t) => t.id));
   const flow = FLOWS.map((f) => ({ ...f, tools: f.steps.map((id) => findTool(id)).filter(Boolean) })).find((f) => f.tools.some((t) => ids.has(t.id)) && f.tools.length > 1);
   // Related: same type, sharing a starter category with what is shown, then the most used.
@@ -181,9 +181,9 @@ function MoreFor({ cat, type, shown }) {
     <section className="iso-morefor" aria-labelledby="iso-morefor-h">
       <h2 id="iso-morefor-h" className="iso-morefor__h">More for {cat.label}</h2>
       {flow && (
-        <p className="iso-morefor__flow"><span>{flow.title}:</span>{flow.tools.map((t, i) => <React.Fragment key={t.id}>{i > 0 && <Icon icon={ArrowRight} size={14} className="iso-flow__arrow" />}<a className="iso-link" href={toolHref(t)}>{t.name}</a></React.Fragment>)}</p>
+        <p className="iso-morefor__flow"><span>{flow.title}:</span>{flow.tools.map((t, i) => <React.Fragment key={t.id}>{i > 0 && <Icon icon={ArrowRight} size={14} className="iso-flow__arrow" />}<a className="iso-link" href={pick(t)}>{t.name}</a></React.Fragment>)}</p>
       )}
-      <div className="iso-specgrid">{extra.map((t) => <ToolCard key={t.id} tool={t} />)}</div>
+      <div className="iso-specgrid">{extra.map((t) => <ToolCard key={t.id} tool={t} href={pick(t)} />)}</div>
     </section>
   );
 }
@@ -265,6 +265,10 @@ export function ToolsPage({ route }) {
   // Starter categories per type, each with its "All …" entry. A tool can sit in more than one.
   // Address: #/tools/<type>?cat=<id> (also #/tools?type=<type>&cat=<id>).
   const type = route.type || (TYPE_BY_ID[route.query?.get("type")] ? route.query.get("type") : "photo-models");
+  // Picker mode (#/tools/<type>?pick=upload): Upload's "Browse all tools". A card picks the look and
+  // returns to Upload with it selected.
+  const picking = route.query?.get("pick") === "upload";
+  const pickQ = picking ? "pick=upload" : "";
   const [catId, setCatId] = useState(route.query?.get("cat") || null);
   useEffect(() => { setCatId(route.query?.get("cat") || null); }, [route.query?.toString(), type]);
   const [words, setWords] = useState(null);
@@ -291,7 +295,8 @@ export function ToolsPage({ route }) {
   // On phones the picked category's results always come into view under the sticky chips.
   const pickJob = (id) => (stuck || phone ? (fn) => { fn(); scrollUnder(jobsRef.current, mainRef.current); } : anchor)(() => {
     setCatId(id);
-    history.replaceState(history.state, "", `#/tools/${type}${id ? `?cat=${id}` : ""}`);
+    const q = [id ? `cat=${id}` : "", pickQ].filter(Boolean).join("&");
+    history.replaceState(history.state, "", `#/tools/${type}${q ? `?${q}` : ""}`);
     // Keep the picked chip in view when the categories are a horizontal scroller.
     requestAnimationFrame(() => {
       const nav = jobsRef.current, on = nav?.querySelector(".iso-job[data-on]");
@@ -302,24 +307,26 @@ export function ToolsPage({ route }) {
   const typeOptions = TYPES.map((t) => ({ value: t.id, label: <span className="iso-tabtrig"><ToolGlyph type={t.id} size={16} />{t.label}<span className="ds-mono iso-tabtrig__n">{tools.filter((x) => x.type === t.id).length}</span></span> }));
   const rail = [{ id: null, label: ALL_LABEL[type], icon: LayoutGrid, n: inType.length }, ...cats.map((c) => ({ id: c.id, label: c.label, icon: null, n: c.n }))];
   return (
-    <div className="iso-page iso-page--wide iso-toolspage">
+    <div className="iso-page iso-page--wide iso-toolspage" data-picking={picking || undefined}>
+      {picking && <a className="iso-back" href="#/upload"><Icon icon={ArrowLeft} size={16} /><span>Back to Upload</span></a>}
       <div className="iso-toolshead">
         <header className="iso-pagehead">
-          <h1 className="iso-h1">Tools</h1>
+          <h1 className="iso-h1">{picking ? "Pick a look" : "Tools"}</h1>
+          {picking && <p className="iso-sub">Pick a tool for your photo. You go back to Upload with it selected.</p>}
           <p className="iso-tools__stat ds-mono">{tools.length} tools · {TYPES.length} types · {minCost} to {maxCost} credits</p>
         </header>
         <div className="iso-toolshead__acts">
           <AskField onWords={setWords} />
-          <DsButton variant="secondary" as="a" href="#/create-tool" className="iso-toolshead__create"><Icon icon={Plus} size={18} />Create a tool</DsButton>
+          {!picking && <DsButton variant="secondary" as="a" href="#/create-tool" className="iso-toolshead__create"><Icon icon={Plus} size={18} />Create a tool</DsButton>}
         </div>
       </div>
       <div className="iso-bench">
         <div ref={rowRef} className="iso-bench__types">
-          <DsTabs slideId="tools-type" value={type} onValueChange={(v) => anchor(() => { setCatId(null); setWords(null); location.hash = `#/tools/${v}`; })}>
+          <DsTabs slideId="tools-type" value={type} onValueChange={(v) => anchor(() => { setCatId(null); setWords(null); location.hash = `#/tools/${v}${pickQ ? `?${pickQ}` : ""}`; })}>
             <DsTabsList aria-label="Tool type" className="iso-bench__tabs">{typeOptions.map((o) => <DsTabsTrigger key={o.value} value={o.value}>{o.label}</DsTabsTrigger>)}</DsTabsList>
           </DsTabs>
         </div>
-        {wide && <Workflows />}
+        {wide && !picking && <Workflows />}
         <div className="iso-bench__body">
           <div ref={jobsSentinel} className="iso-sticky__sentinel iso-jobs__sentinel" aria-hidden="true" />
           <nav ref={jobsRef} className="iso-jobs" aria-label="Categories" data-stuck={stuck || undefined}>
@@ -333,17 +340,17 @@ export function ToolsPage({ route }) {
               ))}
             </ul>
           </nav>
-          {!wide && <WorkflowsRow />}
+          {!wide && !picking && <WorkflowsRow />}
           <div ref={mainRef} className="iso-bench__main">
             {words && <p className="iso-sub iso-bench__note">Showing tools that match your description. <button type="button" className="iso-textbtn" onClick={() => setWords(null)}>Clear</button></p>}
-            {words && <AlsoIn words={words} type={type} />}
+            {words && <AlsoIn words={words} type={type} pickQ={pickQ} />}
             {sections.map((sct) => (
               <section key={sct.id} className="iso-jobsec" aria-labelledby={`iso-job-${sct.id}`}>
                 <h2 id={`iso-job-${sct.id}`} className="iso-jobsec__h">{sct.label}<span className="ds-mono">· {sct.tools.length} {sct.tools.length === 1 ? "tool" : "tools"}</span></h2>
-                <div className="iso-specgrid">{sct.tools.map((t) => <ToolCard key={t.id} tool={t} />)}</div>
+                <div className="iso-specgrid">{sct.tools.map((t) => <ToolCard key={t.id} tool={t} href={picking ? `#/upload?tool=${t.id}` : undefined} />)}</div>
               </section>
             ))}
-            {cat && !words && list.length > 0 && list.length <= 2 && <MoreFor cat={cat} type={type} shown={list} />}
+            {cat && !words && list.length > 0 && list.length <= 2 && <MoreFor cat={cat} type={type} shown={list} pick={picking ? (t) => `#/upload?tool=${t.id}` : undefined} />}
             {list.length === 0 && <p className="iso-sub">No tools match. <button type="button" className="iso-textbtn" onClick={() => { setWords(null); pickJob(null); }}>Clear the filters</button> to see all {inType.length}.</p>}
           </div>
         </div>

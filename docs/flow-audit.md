@@ -7,7 +7,7 @@ Walked in headless Chrome at 1440 and 390 on the demo clock (Wed Dec 23, 2026, 1
 | Flow | Clicks before | Clicks after | Notes |
 |---|---|---|---|
 | P1 Discover, Recreate, Post | Blocked at 9 (about 14 with the workaround) | 10 | Post to feed from the editor raised "Leave the editor?" |
-| P2 Upload a shoot, post the best | 14 (the photo had to be added again) | 12 | The uploaded photo now reaches the editor |
+| P2 Upload a shoot, post the best | 14 (the photo had to be added again) | 10 (11 to pick a look other than the first) | Upload picks the look and generates: the editor opens on Refine with v1 (Dec 23) |
 | P3 Find the right tool for a job | 11 | 11 | Comparing tools still means going back and forth (proposal) |
 | P4 Compete and progress | 15 | 15 | Weekly challenge enter + 10 Rate pairs + rank checks |
 | P5 Social loop | 11 | 11 | Activity → recreation → follow back → reply → share |
@@ -34,7 +34,11 @@ Steps: `P1_01` feed · `P1_02` hold to compare · `P1_03` tool disc → Made wit
 
 ## P2. Upload a shoot, post the best
 
-Steps: `P2_01` Upload · `P2_02` photo dropped · `P2_03` suggested tool · `P2_04` Use this tool · `P2_05` Generate · `P2_06` Save to gallery · `P2_07`–`P2_11` Post to feed steps (whole shoot) · `P2_12` live in Your feed · `P2_13` profile.
+Steps (Dec 23): `P2_01` Upload · `P2_02` photo dropped · `P2_03` look picked (the first suggestion is preselected, so this click is optional) · `P2_04` Generate under the photo, which opens the editor and generates v1 at once (Stage 3 Refine) · `P2_05` Save to gallery · `P2_06`–`P2_10` Post to feed steps (whole shoot) · `P2_11` live in Your feed · `P2_12` profile. Tools that need more photos (brackets, Five Shot) open on Add photos with the photo in slot 01 and "Add N more photos".
+
+Earlier steps: Upload · photo dropped · suggested tool · Use this tool · Generate · Save to gallery · Post to feed steps · live in Your feed · profile.
+
+0. [HIGH] Dead end (Harold, Dec 23). After a photo was added, Upload had no way to pick a look or generate: the suggestions were links to Tool pages and "Replace photo" was the only primary. Fix: the suggestions are a "Pick a look" radio group (tool card rules, first one selected, arrow keys), "Browse all tools ›" opens Tools in picker mode and returns with the pick, and a generate bar under the photo carries "Replace photo ▾" and the primary "Generate · N credits". "What happens next" checks off live.
 
 1. [HIGH] Feedback. The Tool page consumed the uploaded photo, so the editor opened with empty slots ("Add 1 more photo") and Generate stayed disabled. Fix: the editor takes the photo. Before `P2_05_before_1440.png`, after `P2_05_after_1440.png`.
 2. [MEDIUM] Labels. Upload's note read "Stays in your browser. Nothing is uploaded or sent anywhere." and the shared drop zone said "Stays in your browser." Fix: "Private until you post it. RAW, JPEG, HEIC and DNG up to 200 MB." The copy audit now also bans "your browser", "in the browser" and "sent anywhere".

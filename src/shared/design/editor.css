@@ -123,6 +123,14 @@
 /* Contained variant for the design-system showcase */
 .ds-ed--inline { position: relative; inset: auto; z-index: auto; height: 560px; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
 .ds-ed--inline .ds-ed__dock { position: absolute; }
+/* The design system demo on phones: canvas, then the panel under it, so the sheet never covers the toolbar. */
+@media (max-width: 599px) {
+  .ds-ed--inline { height: auto; }
+  .ds-ed--inline .ds-ed__canvas { height: 320px; }
+  .ds-ed--inline .ds-ed__dock { position: static; height: auto; transform: none; border-radius: 0; }
+  .ds-ed--inline .ds-ed__handle { display: none; }
+  .ds-ed--inline .ds-ed__panel { padding-bottom: 16px; }
+}
 
 /* Stages. Add photos and Generate: the canvas takes the whole body. Refine: rail, panel and Versions slide in. */
 .ds-ed[data-stage="add"] .ds-ed__body, .ds-ed[data-stage="gen"] .ds-ed__body { grid-template-columns: minmax(0, 1fr); }

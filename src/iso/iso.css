@@ -3072,3 +3072,59 @@ p.iso-locmeta { display: flex; }
 /* Phone top bar: icon buttons keep their 44px; the title takes the squeeze. */
 .iso-topbar .iso-iconbtn, .iso-topbar .iso-bell { flex: none; min-width: 44px; }
 .iso-topbar__credits { flex: none; }
+
+/* Upload: "Pick a look" radio cards, the generate bar under the photo, and live steps.
+   Mint on this screen: the selected look (trace + check), Generate, "Browse all tools". */
+.iso-steps li[data-on="true"] .ds-mono { color: var(--text); }
+.iso-steps li[data-done="true"] { color: var(--text-2); }
+.iso-steps__n { display: inline-flex; align-items: center; }
+.iso-steps li[data-done="true"] .iso-steps__n { color: var(--text-2); }
+.iso-sugglist[role="radiogroup"] { gap: 8px; }
+.iso-look { position: relative; display: grid; grid-template-columns: 40px minmax(0, 1fr) 16px; align-items: start; column-gap: 12px; padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: rgb(255 255 255 / 7%); transition: border-color 150ms ease-out; }
+.iso-look:hover { border-color: var(--line-strong); }
+.iso-look[data-on] { border-color: var(--accent); }
+.iso-look:has(.iso-look__btn:focus-visible) { outline: 2px solid var(--mint-50); outline-offset: 2px; }
+.iso-look__text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.iso-look__btn { all: unset; cursor: pointer; position: absolute; inset: 0; z-index: 1; border-radius: inherit; }
+.iso-look__name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 14px; line-height: 20px; font-weight: 500; color: var(--text); }
+.iso-look__btn:focus-visible { outline: none; }
+.iso-look__line { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; line-height: 18px; color: var(--text-3); }
+.iso-look__foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 8px; min-width: 0; margin-top: 4px; container-type: inline-size; }
+.iso-look__foot .iso-createdby { flex: 1 1 auto; min-width: 96px; }
+.iso-look__stats { flex: none; display: inline-flex; align-items: center; gap: 4px; font-size: 12px; color: var(--text-2); white-space: nowrap; }
+.iso-look__stats i { font-style: normal; color: var(--text-3); }
+.iso-look__stats .iso-rating { font-size: inherit; }
+@container (max-width: 240px) { .iso-look__foot .iso-createdby__lbl { display: none; } }
+.iso-look__check { display: flex; align-items: center; justify-content: center; width: 16px; height: 20px; color: var(--accent); }
+.iso-upbrowse { all: unset; cursor: pointer; }
+.iso-app .iso-next .iso-upbrowse { display: inline-flex !important; flex-direction: row; flex-wrap: nowrap; white-space: nowrap; width: max-content; padding: 0; box-sizing: border-box; align-items: center; gap: 4px; align-self: flex-start; min-height: 44px; font-size: 14px; font-weight: 500; color: var(--accent); }
+.iso-upbrowse:hover { color: var(--color-blue, #96effe); text-decoration: underline; }
+.iso-upbrowse:focus-visible { outline: 2px solid var(--mint-50); outline-offset: 2px; border-radius: 6px; }
+
+.iso-upbar { container-type: inline-size; display: flex; align-items: center; justify-content: space-between; gap: 12px 16px; padding: 12px 12px 12px 16px; border: 1px solid var(--line); border-radius: 14px; background: rgb(255 255 255 / 7%); }
+.iso-upbar__pick { display: inline-flex; align-items: center; gap: 8px; min-width: 0; margin: 0; font-size: 14px; color: var(--text); }
+.iso-upbar__pick .iso-tlogo { flex: none; }
+.iso-upbar__name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 500; }
+.iso-upbar__cost { flex: none; font-size: 13px; color: var(--text-2); }
+.iso-upbar__none { color: var(--text-3); }
+.iso-upbar__acts { display: flex; align-items: center; justify-content: flex-end; gap: 8px; flex: none; }
+.iso-upbar__credits { font-size: 13px; color: var(--text-3); white-space: nowrap; margin-right: 4px; }
+@container (max-width: 700px) { .iso-upbar__credits { display: none; } }
+@container (max-width: 520px) { .iso-upbar__cost { display: none; } }
+.iso-upbar .ds-btn { white-space: nowrap; }
+/* Disabled Generate stays readable: grey text at 4.5:1 on a flat surface, no mint. */
+.iso-upbar__go:disabled { opacity: 1; background: rgb(255 255 255 / 7%); color: var(--text-2); border: 1px solid var(--line-strong); box-shadow: none; cursor: not-allowed; }
+.iso-upbar__go:disabled .btn-stars__content { color: var(--text-2); }
+
+@media (max-width: 599px) {
+  /* Phones: the bar is the solid sticky bottom bar, one row. Replace is an icon; Generate takes the room. */
+  /* Upload keeps the tab bar, so the bar sits right above it. */
+  .iso-uppage { padding-bottom: 76px; }
+  .iso-upbar { position: fixed; left: 0; right: 0; bottom: var(--tabs-h); z-index: 35; min-height: 60px; padding: 8px 16px; box-sizing: border-box;
+    background: rgb(10 10 10); border: 0; border-top: 1px solid var(--line); border-radius: 0; }
+  .iso-upbar__pick { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .iso-upbar__acts { flex: 1; min-width: 0; }
+  .iso-upbar__acts > .ds-btn { flex: 1 1 0; min-width: 0; height: 44px; }
+  .iso-upbar .iso-addphotos--replace { flex: none; width: 44px; padding: 0; justify-content: center; }
+  .iso-addphotos--replace .iso-addphotos__lbl, .iso-addphotos--replace .iso-addphotos__chev { display: none; }
+}
